@@ -1,7 +1,7 @@
 
 export const profile = {
   name: "Ahmad Nouval Alvino",
-  firstName: "Ahmad Nouval",
+  firstName: "Ahmad Nouval Alvino",
   lastName: "Alvino",
   role: "Junior Web Developer",
   school: "SMK PGRI Wlingi",
