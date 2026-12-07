@@ -12,6 +12,7 @@ export const profile = {
   phone: "087761825645",
   github: "https://github.com/ahmadnouvalalvino2611-alvizione",
   instagram: "https://www.instagram.com/",
+  tiktok: "https://www.tiktok.com/@kalivaro67",
   copyrightYear: "2026",
 
   description:

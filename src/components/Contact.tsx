@@ -1,4 +1,4 @@
-import { Mail, MapPin, Phone } from "lucide-react";
+import { Mail, MapPin, Music2, Phone } from "lucide-react";
 import { content, profile } from "../data/portfolio";
 
 function GithubMark() {
@@ -41,6 +41,7 @@ export default function Contact() {
           <div className="flex gap-4">
             <a href={profile.github} target="_blank" rel="noreferrer" aria-label="GitHub" className="grid size-12 place-items-center rounded-xl border border-white/10 bg-[#202a3a] text-[#a5a39b] transition hover:border-[#ff6b3d] hover:text-[#ff6b3d]"><GithubMark /></a>
             <a href={profile.instagram} target="_blank" rel="noreferrer" aria-label="Instagram" className="grid size-12 place-items-center rounded-xl border border-white/10 bg-[#202a3a] text-[#a5a39b] transition hover:border-[#ff6b3d] hover:text-[#ff6b3d]"><InstagramMark /></a>
+            <a href={profile.tiktok} target="_blank" rel="noreferrer" aria-label="TikTok" className="grid size-12 place-items-center rounded-xl border border-white/10 bg-[#202a3a] text-[#a5a39b] transition hover:border-[#ff6b3d] hover:text-[#ff6b3d]"><Music2 size={21} /></a>
           </div>
         </div>
       </div>
