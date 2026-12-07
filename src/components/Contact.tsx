@@ -38,10 +38,19 @@ export default function Contact() {
 
         <div className="rounded-2xl border border-white/10 bg-[#151d2d] p-8 md:p-10">
           <h3 className="mb-8 text-2xl font-bold text-[#f8fafc]">{content.sections.contact.followTitle}</h3>
-          <div className="flex gap-4">
-            <a href={profile.github} target="_blank" rel="noreferrer" aria-label="GitHub" className="grid size-12 place-items-center rounded-xl border border-white/10 bg-[#202a3a] text-[#a5a39b] transition hover:border-[#ff6b3d] hover:text-[#ff6b3d]"><GithubMark /></a>
-            <a href={profile.instagram} target="_blank" rel="noreferrer" aria-label="Instagram" className="grid size-12 place-items-center rounded-xl border border-white/10 bg-[#202a3a] text-[#a5a39b] transition hover:border-[#ff6b3d] hover:text-[#ff6b3d]"><InstagramMark /></a>
-            <a href={profile.tiktok} target="_blank" rel="noreferrer" aria-label="TikTok" className="grid size-12 place-items-center rounded-xl border border-white/10 bg-[#202a3a] text-[#a5a39b] transition hover:border-[#ff6b3d] hover:text-[#ff6b3d]"><Music2 size={21} /></a>
+          <div className="space-y-6">
+            <a href={profile.github} target="_blank" rel="noreferrer" aria-label="GitHub" className="flex items-center gap-4 rounded-xl transition hover:text-[#ff6b3d]">
+              <span className="grid size-12 shrink-0 place-items-center rounded-xl border border-cyan-400/30 bg-cyan-400/10 text-cyan-300"><GithubMark /></span>
+              <span><strong className="block text-sm font-normal text-[#a5a39b]">GitHub</strong><span className="text-sm text-[#f8fafc]">ahmadnouvalalvino-alvizione</span></span>
+            </a>
+            <a href={profile.instagram} target="_blank" rel="noreferrer" aria-label="Instagram" className="flex items-center gap-4 rounded-xl transition hover:text-[#ff6b3d]">
+              <span className="grid size-12 shrink-0 place-items-center rounded-xl border border-cyan-400/30 bg-cyan-400/10 text-cyan-300"><InstagramMark /></span>
+              <span><strong className="block text-sm font-normal text-[#a5a39b]">Instagram</strong><span className="text-sm text-[#f8fafc]">@ahmadnouvalalvino</span></span>
+            </a>
+            <a href={profile.tiktok} target="_blank" rel="noreferrer" aria-label="TikTok" className="flex items-center gap-4 rounded-xl transition hover:text-[#ff6b3d]">
+              <span className="grid size-12 shrink-0 place-items-center rounded-xl border border-cyan-400/30 bg-cyan-400/10 text-cyan-300"><Music2 size={21} /></span>
+              <span><strong className="block text-sm font-normal text-[#a5a39b]">TikTok</strong><span className="text-sm text-[#f8fafc]">@kalivaro67</span></span>
+            </a>
           </div>
         </div>
       </div>
