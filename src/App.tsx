@@ -9,7 +9,7 @@ import Footer from "./components/Footer";
 
 function App() {
   return (
-    <div className="min-h-screen overflow-hidden bg-[#080d1c] text-[#f8fafc]">
+    <div className="min-h-screen overflow-y-auto bg-[#080d1c] text-[#f8fafc]">
       <Navbar />
       <main>
         <Hero />

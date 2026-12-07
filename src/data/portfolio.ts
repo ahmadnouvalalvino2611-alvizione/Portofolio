@@ -1,23 +1,26 @@
 
 export const profile = {
   name: "Ahmad Nouval Alvino",
-  firstName: "Ahmad Nouval",
+  firstName: "Ahmad Nouval Alvino",
   lastName: "Alvino",
   role: "Junior Web Developer",
   school: "SMK PGRI Wlingi",
   class: "XI RPL 1",
   major: "Rekayasa Perangkat Lunak",
   location: "Indonesia, Jawa Timur, Blitar",
-  email: "ahmadnouvalalvino2611@gmail.com",
+  birthDate: "26-11-2009",
+  email: "ahmadnouvalalvino2611@gmail.com", 
+  phone: "087761825645",
   github: "https://github.com/ahmadnouvalalvino2611-alvizione",
   instagram: "https://www.instagram.com/",
+  tiktok: "https://www.tiktok.com/@kalivaro67",
   copyrightYear: "2026",
 
   description:
     "Saya siswa Rekayasa Perangkat Lunak yang senang mengubah ide menjadi website modern, responsif, dan bermanfaat.",
   about: [
-    "Saya sedang membangun fondasi sebagai web developer dengan fokus pada frontend dan pengalaman pengguna.",
-    "Buat saya, setiap proyek adalah ruang untuk belajar: dari menyusun tampilan sampai memahami bagaimana sebuah produk membantu orang lain."
+    "    Saya Ahmad Nouval Alvino, siswa jurusan Rekayasa Perangkat Lunak (RPL) di SMK PGRI Wlingi yang memiliki minat dalam pengembangan web. Saat ini, saya sedang memperkuat dasar-dasar HTML, CSS, dan MySQL sambil aktif mendalami framework Laravel untuk membangun aplikasi web yang dinamis, rapi, dan fungsional.",
+    "Perjalanan saya di dunia pemrograman berawal dari rasa penasaran tentang bagaimana sebuah situs web bekerja di balik layar. Melalui tugas sekolah dan latihan mandiri yang rutin, saya terus mengasah kemampuan mulai dari mengatur routing, merancang tampilan dengan Blade, hingga mengelola database untuk mempersiapkan diri menghadapi tantangan di dunia kerja nyata."
   ]
 };
 
@@ -36,22 +39,22 @@ export const content = {
     learningCaption: "Building New Things"
   },
   sections: {
-    about: { label: "01 / TENTANG", title: "Belajar, membuat,", highlight: "mengulang.", description: "Perjalanan kecil saya di dunia pengembangan web." },
+    about: { label: "01 / TENTANG", title: "Tentang", highlight: "Saya", description: "Deskripsi Mengenai Perjalanan Saya dalam Jurusan Rekayasa Perangkat Lunak." },
     skills: { label: "02 / KEAHLIAN", title: "Keahlian", highlight: "Saya", description: "Teknologi yang sedang saya pelajari dan gunakan." },
     projects: { label: "03 / PROYEK TERPILIH", title: "Hal-hal yang", highlight: "pernah saya buat.", description: "Eksperimen kecil yang terus berkembang menjadi pengalaman." },
-    education: { label: "04 / PENDIDIKAN", title: "Pendidikan", highlight: "Saya" },
-    contact: { label: "05 / KONTAK", title: "Mari Terhubung bersama.", description: "Punya pertanyaan, peluang kerja sama, atau ingin berdiskusi? Silakan hubungi saya melalui email.", cta: "Kirim Email" }
+    education: { label: "04 / PENDIDIKAN", title: "Riwayat Pendidikan", highlight: "Saya" },
+    contact: { label: "05 / KONTAK", title: "Mari Terhubung bersama.", description: "Punya pertanyaan, peluang kerja sama, atau ingin berdiskusi? Silakan hubungi saya melalui email.", cta: "Kirim Email", informationTitle: "Contact Information", followTitle: "Follow Me", emailLabel: "Email", phoneLabel: "Phone", locationLabel: "Location" }
   },
   projects: { filterAll: "All", caseStudy: "VIEW CASE STUDY ↗", source: "Source code", demo: "Live demo", modal: "CASE STUDY" },
-  aboutHeading: "Memulai dari rasa penasaran."
+  aboutHeading: ""
 };
 
 export const navigation = [
   { label: "Home", href: "#home" },
-  { label: "About", href: "#about" },
-  { label: "Skills", href: "#skills" },
-  { label: "Projects", href: "#projects" },
-  { label: "Contact", href: "#contact" }
+  { label: "Tentang", href: "#about" },
+  { label: "Keahlian", href: "#skills" },
+  { label: "Proyek", href: "#projects" },
+  { label: "Kontak", href: "#contact" }
 ];
 
 export const services = [
@@ -61,9 +64,10 @@ export const services = [
 ];
 
 export const hobbies = [
-  { title: "Running", image: "" },
-  { title: "Bemain Game", image: "" },
-  { title: "Futsal", image: "" }
+  { title: "Berlari" },
+  { title: "Bermain Game" },
+  { title: "Bermain Sepak Bola" },
+  { title: "Voli" }
 ];
 
 const devIcon = (name: string) =>

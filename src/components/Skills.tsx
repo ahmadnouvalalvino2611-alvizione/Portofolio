@@ -1,6 +1,12 @@
 import { content, skills } from "../data/portfolio";
 
-export default function Skills() {
+const skillGroups = [
+  { number: "01", title: "Frontend", description: "Membangun tampilan web yang rapi dan responsif.", names: ["HTML", "CSS", "JavaScript", "TypeScript", "React"] },
+  { number: "02", title: "Backend & data", description: "Mengolah logika aplikasi dan data di balik layar.", names: ["Adonis.js", "PHP", "Laravel", "MySQL"] },
+  { number: "03", title: "Tools & eksplorasi", description: "Tools yang membantu proses belajar dan pengembangan.", names: ["Python", "Git"] },
+];
+
+export function LegacySkills() {
   return (
     <section id="skills" className="mx-auto w-full px-6 py-16 md:px-[6vw] md:py-20">
       <div className="mb-12 text-left">
@@ -19,6 +25,31 @@ export default function Skills() {
               <p className="text-xs text-[#a5a39b]">{skill.category} · {skill.level}</p>
             </div>
           </div>
+        ))}
+      </div>
+    </section>
+  );
+}
+
+export default function Skills() {
+  return (
+    <section id="skills" className="mx-auto w-full px-6 py-16 md:px-[6vw] md:py-20">
+      <div className="mb-12 text-left">
+        <span className="font-mono text-xs tracking-[.2em] text-[#a5a39b]">{content.sections.skills.label}</span>
+        <h2 className="mt-4 font-serif text-5xl font-medium tracking-tight md:text-7xl">{content.sections.skills.title} <span className="text-[#ff6b3d]">{content.sections.skills.highlight}</span></h2>
+        <p className="mt-4 text-[#a5a39b]">{content.sections.skills.description}</p>
+      </div>
+      <div className="grid grid-cols-1 gap-4 md:grid-cols-3">
+        {skillGroups.map((group) => (
+          <article className="rounded-xl border border-white/10 bg-[#151d2d] p-6 transition hover:-translate-y-1 hover:border-[#ff6b3d]/50" key={group.number}>
+            <span className="font-mono text-sm font-bold tracking-[.15em] text-[#ff6b3d]">{group.number}</span>
+            <h3 className="mt-5 text-xl font-bold text-[#f8fafc]">{group.title}</h3>
+            <div className="mt-5 flex flex-wrap gap-2">
+              {group.names.map((name) => (
+                <span className="rounded-full border border-white/15 px-3 py-1.5 text-sm text-[#cbd5e1]" key={name}>{name}</span>
+              ))}
+            </div>
+          </article>
         ))}
       </div>
     </section>
