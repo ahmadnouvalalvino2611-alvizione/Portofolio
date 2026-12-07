@@ -28,7 +28,6 @@ export default function Projects() {
               {project.image && <img src={project.image} alt={project.title} className="absolute inset-0 h-full w-full object-cover transition duration-500 group-hover:scale-105" loading="lazy" />}
               <div className="absolute inset-0 bg-gradient-to-t from-[#080d1c]/90 via-transparent to-transparent" />
               <span className="absolute right-6 top-6 font-mono text-xs">0{index + 1}</span>
-              <span className="relative z-10 text-7xl font-bold">{"</>"}</span>
               <span className="text-xs tracking-widest">VIEW CASE STUDY ↗</span>
             </div>
 
