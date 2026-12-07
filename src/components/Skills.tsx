@@ -2,10 +2,10 @@ import { content, skills } from "../data/portfolio";
 
 export default function Skills() {
   return (
-    <section id="skills" className="mx-auto w-full px-6 py-24 md:px-[6vw]">
+    <section id="skills" className="mx-auto w-full px-6 py-16 md:px-[6vw] md:py-20">
       <div className="mb-12 text-left">
         <span className="font-mono text-xs tracking-[.2em] text-[#a5a39b]">{content.sections.skills.label}</span>
-        <h2 className="mt-4 text-5xl font-bold tracking-tight md:text-7xl">{content.sections.skills.title} <span className="text-[#ff6b3d]">{content.sections.skills.highlight}</span></h2>
+        <h2 className="mt-4 font-serif text-5xl font-medium tracking-tight md:text-7xl">{content.sections.skills.title} <span className="text-[#ff6b3d]">{content.sections.skills.highlight}</span></h2>
         <p className="mt-4 text-[#a5a39b]">{content.sections.skills.description}</p>
       </div>
       <div className="grid grid-cols-2 border-t border-white/10 md:grid-cols-4">

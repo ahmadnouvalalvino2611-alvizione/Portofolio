@@ -3,12 +3,13 @@ import { content, profile } from "../data/portfolio";
 
 export default function Contact() {
   return (
-    <section id="contact" className="mx-auto w-full px-6 py-24 md:px-[6vw]">
-      <div className="bg-[#ff6b3d] p-8 text-[#080d1c] md:p-16">
+    <section id="contact" className="mx-auto w-full px-6 py-16 md:px-[6vw] md:py-20">
+      <div className="flex flex-col items-center border border-[#ff6b3d]/30 bg-[#151d2d] p-8 text-center shadow-[0_20px_60px_rgba(0,0,0,.2)] md:p-16">
         <span className="font-mono text-xs tracking-[.2em]">{content.sections.contact.label}</span>
-        <h2 className="mt-4 text-5xl font-bold tracking-tight md:text-7xl">{content.sections.contact.title}</h2>
-        <p className="my-6 max-w-xl">{content.sections.contact.description}</p>
-        <a href={`mailto:${profile.email}`} className="inline-flex items-center gap-2 bg-[#080d1c] px-5 py-3 text-sm text-[#f1f0eb]"><Mail size={18} /> {content.sections.contact.cta} <Send size={17} /></a>
+        <h2 className="mx-auto mt-4 max-w-3xl font-serif text-5xl font-medium tracking-tight text-[#f8fafc] md:text-7xl">{content.sections.contact.title}</h2>
+        <p className="mx-auto my-6 max-w-xl text-[#a5a39b]">{content.sections.contact.description}</p>
+        <p className="mb-6 font-mono text-sm text-[#ff6b3d]">{profile.email}</p>
+        <a href={`mailto:${profile.email}`} className="mx-auto inline-flex items-center gap-2 rounded-lg bg-[#ff6b3d] px-5 py-3 text-sm font-semibold text-[#080d1c] transition hover:bg-white"><Mail size={18} /> {content.sections.contact.cta} <Send size={17} /></a>
       </div>
     </section>
   );
