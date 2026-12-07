@@ -6,7 +6,7 @@ export default function About() {
     <section id="about" className="mx-auto w-full px-6 py-24 md:px-[6vw]">
       <div className="mb-12 text-left">
         <span className="font-mono text-xs tracking-[.2em] text-[#a5a39b]">{content.sections.about.label}</span>
-        <h2 className="mt-4 text-5xl font-bold leading-none tracking-tight md:text-7xl">{content.sections.about.title}<br /><span className="text-[#c9f31d]">{content.sections.about.highlight}</span></h2>
+        <h2 className="mt-4 text-5xl font-bold leading-none tracking-tight md:text-7xl">{content.sections.about.title}<br /><span className="text-[#ff6b3d]">{content.sections.about.highlight}</span></h2>
         <p className="mt-4 text-[#a5a39b]">{content.sections.about.description}</p>
       </div>
 
