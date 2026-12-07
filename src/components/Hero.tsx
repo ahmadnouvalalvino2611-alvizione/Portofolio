@@ -1,8 +1,6 @@
 
-import { Activity, ArrowUpRight, CircleDot, Code2, Gamepad2, MapPin, Trophy } from "lucide-react";
+import { ArrowUpRight, Code2, MapPin } from "lucide-react";
 import { content, hobbies, profile } from "../data/portfolio";
-
-const hobbyIcons = [Activity, Gamepad2, Trophy, CircleDot];
 
 export default function Hero() {
   return (
@@ -60,16 +58,11 @@ export default function Hero() {
         <div className="mt-8 w-full">
           <h2 className="mb-4 font-serif text-2xl font-medium text-[#f8fafc]">Hobi Saya</h2>
           <div className="flex flex-wrap justify-center gap-3">
-            {hobbies.map((hobby, index) => {
-              const Icon = hobbyIcons[index % hobbyIcons.length];
-
-              return (
-                <span className="inline-flex items-center gap-2 rounded-full border border-[#ff6b3d]/40 bg-[#151d2d] px-4 py-3 text-sm font-semibold text-[#f8fafc] transition hover:-translate-y-1 hover:border-[#ff6b3d] hover:text-[#ff6b3d]" key={hobby.title}>
-                  <Icon size={17} aria-hidden="true" />
-                  {hobby.title}
-                </span>
-              );
-            })}
+            {hobbies.map((hobby) => (
+              <span className="inline-flex items-center justify-center rounded-full border border-[#ff6b3d]/40 bg-[#151d2d] px-4 py-3 text-sm font-semibold text-[#f8fafc] transition hover:-translate-y-1 hover:border-[#ff6b3d] hover:text-[#ff6b3d]" key={hobby.title}>
+                {hobby.title}
+              </span>
+            ))}
           </div>
         </div>
       </div>
