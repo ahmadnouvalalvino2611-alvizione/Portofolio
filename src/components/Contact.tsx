@@ -23,15 +23,15 @@ export default function Contact() {
           <div className="space-y-6">
             <a href={`mailto:${profile.email}`} className="flex items-center gap-4 rounded-xl transition hover:text-[#ff6b3d]">
               <span className="grid size-12 shrink-0 place-items-center rounded-xl border border-cyan-400/30 bg-cyan-400/10 text-cyan-300"><Mail size={21} /></span>
-              <span><strong className="block text-sm font-normal text-[#a5a39b]">{content.sections.contact.emailLabel}</strong><span className="text-sm text-[#f8fafc]">{profile.email}</span></span>
+              <span className="text-left"><strong className="block text-sm font-normal text-[#a5a39b]">{content.sections.contact.emailLabel}</strong><span className="text-sm text-[#f8fafc]">{profile.email}</span></span>
             </a>
             <a href={`https://wa.me/62${profile.phone.slice(1)}`} target="_blank" rel="noreferrer" className="flex items-center gap-4 rounded-xl transition hover:text-[#ff6b3d]">
               <span className="grid size-12 shrink-0 place-items-center rounded-xl border border-cyan-400/30 bg-cyan-400/10 text-cyan-300"><Phone size={21} /></span>
-              <span><strong className="block text-sm font-normal text-[#a5a39b]">{content.sections.contact.phoneLabel}</strong><span className="text-sm text-[#f8fafc]">{profile.phone}</span></span>
+              <span className="text-left"><strong className="block text-sm font-normal text-[#a5a39b]">{content.sections.contact.phoneLabel}</strong><span className="text-sm text-[#f8fafc]">{profile.phone}</span></span>
             </a>
             <div className="flex items-center gap-4">
               <span className="grid size-12 shrink-0 place-items-center rounded-xl border border-cyan-400/30 bg-cyan-400/10 text-cyan-300"><MapPin size={21} /></span>
-              <span><strong className="block text-sm font-normal text-[#a5a39b]">{content.sections.contact.locationLabel}</strong><span className="text-sm text-[#f8fafc]">{profile.location}</span></span>
+              <span className="text-left"><strong className="block text-sm font-normal text-[#a5a39b]">{content.sections.contact.locationLabel}</strong><span className="text-sm text-[#f8fafc]">{profile.location}</span></span>
             </div>
           </div>
         </div>
@@ -41,15 +41,15 @@ export default function Contact() {
           <div className="space-y-6">
             <a href={profile.github} target="_blank" rel="noreferrer" aria-label="GitHub" className="flex items-center gap-4 rounded-xl transition hover:text-[#ff6b3d]">
               <span className="grid size-12 shrink-0 place-items-center rounded-xl border border-cyan-400/30 bg-cyan-400/10 text-cyan-300"><GithubMark /></span>
-              <span><strong className="block text-sm font-normal text-[#a5a39b]">GitHub</strong><span className="text-sm text-[#f8fafc]">ahmadnouvalalvino-alvizione</span></span>
+              <span className="text-left"><strong className="block text-sm font-normal text-[#a5a39b]">GitHub</strong><span className="text-sm text-[#f8fafc]">ahmadnouvalalvino-alvizione</span></span>
             </a>
             <a href={profile.instagram} target="_blank" rel="noreferrer" aria-label="Instagram" className="flex items-center gap-4 rounded-xl transition hover:text-[#ff6b3d]">
               <span className="grid size-12 shrink-0 place-items-center rounded-xl border border-cyan-400/30 bg-cyan-400/10 text-cyan-300"><InstagramMark /></span>
-              <span><strong className="block text-sm font-normal text-[#a5a39b]">Instagram</strong><span className="text-sm text-[#f8fafc]">@ahmadnouvalalvino</span></span>
+              <span className="text-left"><strong className="block text-sm font-normal text-[#a5a39b]">Instagram</strong><span className="text-sm text-[#f8fafc]">@ahmadnouvalalvino</span></span>
             </a>
             <a href={profile.tiktok} target="_blank" rel="noreferrer" aria-label="TikTok" className="flex items-center gap-4 rounded-xl transition hover:text-[#ff6b3d]">
               <span className="grid size-12 shrink-0 place-items-center rounded-xl border border-cyan-400/30 bg-cyan-400/10 text-cyan-300"><Music2 size={21} /></span>
-              <span><strong className="block text-sm font-normal text-[#a5a39b]">TikTok</strong><span className="text-sm text-[#f8fafc]">@kalivaro67</span></span>
+              <span className="text-left"><strong className="block text-sm font-normal text-[#a5a39b]">TikTok</strong><span className="text-sm text-[#f8fafc]">@kalivaro67</span></span>
             </a>
           </div>
         </div>
