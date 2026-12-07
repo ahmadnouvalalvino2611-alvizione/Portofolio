@@ -1,0 +1,26 @@
+import { GraduationCap } from "lucide-react";
+import { content, education } from "../data/portfolio";
+
+export default function Education() {
+  return (
+    <section id="education" className="mx-auto w-full px-6 py-24 md:px-[6vw]">
+      <div className="mb-12 text-left">
+        <span className="font-mono text-xs tracking-[.2em] text-[#a5a39b]">{content.sections.education.label}</span>
+        <h2 className="mt-4 text-5xl font-bold tracking-tight md:text-7xl">{content.sections.education.title} <span className="text-[#c9f31d]">{content.sections.education.highlight}</span></h2>
+      </div>
+      <div className="border-t border-white/10">
+        {education.map((item) => (
+          <article className="flex items-center gap-5 border-b border-white/10 py-6" key={`${item.school}-${item.year}`}>
+            <div className="grid size-12 shrink-0 place-items-center rounded-full bg-[#c9f31d] text-[#151515]" aria-hidden="true"><GraduationCap /></div>
+            <div>
+              <span className="font-mono text-xs text-[#a5a39b]">{item.year}</span>
+              <h3 className="mt-1 font-bold">{item.school}</h3>
+              <p className="text-sm text-[#a5a39b]">{item.major}</p>
+              {item.description && <p>{item.description}</p>}
+            </div>
+          </article>
+        ))}
+      </div>
+    </section>
+  );
+}

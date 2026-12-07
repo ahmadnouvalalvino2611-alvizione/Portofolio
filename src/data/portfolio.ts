@@ -1,0 +1,136 @@
+
+export const profile = {
+  name: "Ahmad Nouval Alvino",
+  firstName: "Ahmad",
+  lastName: "Alvino",
+  role: "Junior Web Developer",
+  school: "SMK PGRI Wlingi",
+  class: "XI RPL 1",
+  major: "Rekayasa Perangkat Lunak",
+  location: "Indonesia, Jawa Timur, Blitar",
+  email: "ahmadnouvalalvino2611@gmail.com",
+  github: "https://github.com/ahmadnouvalalvino2611-alvizione",
+  instagram: "https://www.instagram.com/",
+  copyrightYear: "2026",
+
+  description:
+    "Saya siswa Rekayasa Perangkat Lunak yang senang mengubah ide menjadi website modern, responsif, dan bermanfaat.",
+  about: [
+    "Saya sedang membangun fondasi sebagai web developer dengan fokus pada frontend dan pengalaman pengguna.",
+    "Buat saya, setiap proyek adalah ruang untuk belajar: dari menyusun tampilan sampai memahami bagaimana sebuah produk membantu orang lain."
+  ]
+};
+
+export const content = {
+  hero: {
+    availability: "Available for learning & collaboration",
+    greeting: "Halo, saya",
+    tagline: "yang suka membuat hal sederhana terasa lebih baik.",
+    projectsCta: "Lihat Proyek",
+    contactCta: "Hubungi Saya",
+    githubCta: "Lihat GitHub",
+    avatarLabel: "RPL / 01",
+    developerLabel: "Developer",
+    developerCaption: "Creative & Curious",
+    learningLabel: "Always Learning",
+    learningCaption: "Building New Things"
+  },
+  sections: {
+    about: { label: "01 / TENTANG", title: "Belajar, membuat,", highlight: "mengulang.", description: "Perjalanan kecil saya di dunia pengembangan web." },
+    skills: { label: "02 / KEAHLIAN", title: "Keahlian", highlight: "Saya", description: "Teknologi yang sedang saya pelajari dan gunakan." },
+    projects: { label: "03 / PROYEK TERPILIH", title: "Hal-hal yang", highlight: "pernah saya buat.", description: "Eksperimen kecil yang terus berkembang menjadi pengalaman." },
+    education: { label: "04 / PENDIDIKAN", title: "Pendidikan", highlight: "Saya" },
+    contact: { label: "05 / KONTAK", title: "Mari Terhubung bersama.", description: "Punya pertanyaan, peluang kerja sama, atau ingin berdiskusi? Silakan hubungi saya melalui email.", cta: "Kirim Email" }
+  },
+  projects: { filterAll: "All", caseStudy: "VIEW CASE STUDY ↗", source: "Source code", demo: "Live demo", modal: "CASE STUDY" },
+  aboutHeading: "Memulai dari rasa penasaran."
+};
+
+export const navigation = [
+  { label: "Home", href: "#home" },
+  { label: "About", href: "#about" },
+  { label: "Skills", href: "#skills" },
+  { label: "Projects", href: "#projects" },
+  { label: "Contact", href: "#contact" }
+];
+
+export const services = [
+  { number: "01", title: "Website Development", description: "Membangun website yang rapi, responsif, dan mudah digunakan." },
+  { number: "02", title: "Interface Design", description: "Menyusun tampilan dengan hierarki visual yang jelas dan terasa personal." },
+  { number: "03", title: "Continuous Learning", description: "Terus bereksperimen dengan teknologi untuk menghasilkan solusi yang lebih baik." }
+];
+
+const devIcon = (name: string) =>
+  `https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/${name}/${name}-original.svg`;
+
+export const skills = [
+  { name: "HTML", category: "Frontend", level: "Learning", icon: devIcon("html5") },
+  { name: "CSS", category: "Frontend", level: "Learning", icon: devIcon("css3") },
+  { name: "JavaScript", category: "Frontend", level: "Learning", icon: devIcon("javascript") },
+  { name: "TypeScript", category: "Frontend", level: "Learning", icon: devIcon("typescript") },
+  { name: "React", category: "Frontend", level: "Learning", icon: devIcon("react") },
+  { name: "Adonis.js", category: "Backend", level: "Learning", icon: devIcon("adonisjs") },
+  { name: "PHP", category: "Backend", level: "Learning", icon: devIcon("php") },
+  { name: "Laravel", category: "Backend", level: "Learning", icon: devIcon("laravel") },
+  { name: "MySQL", category: "Database", level: "Learning", icon: devIcon("mysql") },
+  { name: "Python", category: "Programming", level: "Learning", icon: devIcon("python") },
+  { name: "Git", category: "Tools", level: "Learning", icon: devIcon("git") }
+];
+
+export const projects = [
+  {
+    id: 1,
+    title: "Web Pengingat Tugas",
+    description:
+      "Aplikasi web untuk mengingat dan mengelola daftar tugas agar lebih terorganisir.",
+    detail: "Dibuat untuk membantu pelajar melihat prioritas tugas dalam satu tempat dengan alur yang sederhana.",
+    image: "/projects/pengingat-tugas.png",
+    tech: ["Adonis.js", "CSS", "JavaScript","EdgeDB"],
+    status: "Dalam Pengembangan",
+    github: "https://github.com/ahmadnouvalalvino2611-alvizione/WebPengingatTugas",
+    demo: "https://web-pengingat-tugas-psi.vercel.app/"
+  },
+  {
+    id: 2,
+    title: "Web Buku Tamu",
+    description:
+      "Aplikasi web untuk mengelola data buku tamu.",
+    detail: "Project latihan Laravel dan Blade untuk belajar mengelola input, data, serta tampilan admin sederhana.",
+    image: "/projects/buku-tamu.png",
+    tech: ["Laravel", "Blade","PHP"],
+    status: "Project Latihan",
+    github: "https://github.com/ahmadnouvalalvino2611-alvizione/TugasWebSekolah",
+    demo: ""
+  },
+  {
+    id: 3,
+    title: "Game Susun Kata",
+    description:
+      "Game edukasi sederhana untuk melatih kemampuan menyusun huruf menjadi sebuah kata.",
+    detail: "Eksperimen game edukasi yang menekankan interaksi singkat, feedback langsung, dan pengalaman bermain yang ringan.",
+    image: "/projects/game-susun-kata.png",
+    tech: ["Construct 3"],
+    status: "Project Latihan",
+    github: "",
+    demo: ""
+  }
+];
+
+export const education = [
+  {
+    school: "SD Negeri Jugo 03",
+    major: "Kelas : 1-6",
+    year: "2016-2022",
+  },
+  {
+    school: "SMP Negeri 1 Kesamben",
+    major: "Kelas : 7-9",
+    year: "2022-2025",
+  },
+  {
+    school: "SMK PGRI Wlingi",
+    major: "Kelas XI",
+    year: "2025 - Saat Ini",
+    description: "Jurusan : Rekayasa Perangkat Lunak 1",
+  }
+];
