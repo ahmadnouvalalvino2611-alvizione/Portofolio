@@ -18,8 +18,8 @@ export const profile = {
   description:
     "Saya siswa Rekayasa Perangkat Lunak yang senang mengubah ide menjadi website modern, responsif, dan bermanfaat.",
   about: [
-    "Saya sedang membangun fondasi sebagai web developer dengan fokus pada frontend dan pengalaman pengguna.",
-    "Buat saya, setiap proyek adalah ruang untuk belajar: dari menyusun tampilan sampai memahami bagaimana sebuah produk membantu orang lain."
+    "Saya Ahmad Nouval Alvino, siswa jurusan Rekayasa Perangkat Lunak (RPL) di SMK PGRI Wlingi yang memiliki minat dalam pengembangan web. Saat ini, saya sedang memperkuat dasar-dasar HTML, CSS, dan MySQL sambil aktif mendalami framework Laravel untuk membangun aplikasi web yang dinamis, rapi, dan fungsional.",
+    "Perjalanan saya di dunia pemrograman berawal dari rasa penasaran tentang bagaimana sebuah situs web bekerja di balik layar. Melalui tugas sekolah dan latihan mandiri yang rutin, saya terus mengasah kemampuan mulai dari mengatur routing, merancang tampilan dengan Blade, hingga mengelola database untuk mempersiapkan diri menghadapi tantangan di dunia kerja nyata."
   ]
 };
 
@@ -45,7 +45,7 @@ export const content = {
     contact: { label: "05 / KONTAK", title: "Mari Terhubung bersama.", description: "Punya pertanyaan, peluang kerja sama, atau ingin berdiskusi? Silakan hubungi saya melalui email.", cta: "Kirim Email", informationTitle: "Contact Information", followTitle: "Follow Me", emailLabel: "Email", phoneLabel: "Phone", locationLabel: "Location" }
   },
   projects: { filterAll: "All", caseStudy: "VIEW CASE STUDY ↗", source: "Source code", demo: "Live demo", modal: "CASE STUDY" },
-  aboutHeading: "Memulai dari rasa penasaran."
+  aboutHeading: "Tentang Saya"
 };
 
 export const navigation = [
