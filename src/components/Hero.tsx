@@ -1,16 +1,11 @@
 
 import { ArrowUpRight, Code2, MapPin } from "lucide-react";
-import { content, profile } from "../data/portfolio";
+import { content, hobbies, profile } from "../data/portfolio";
 
 export default function Hero() {
   return (
     <section id="home" className="mx-auto flex min-h-0 w-full flex-col-reverse items-center justify-between gap-12 border-b border-white/10 px-6 py-16 md:flex-row md:gap-16 md:px-[8vw] md:py-20">
       <div className="max-w-2xl flex-1">
-        <div className="mb-6 inline-flex items-center gap-2 text-sm text-[#ff6b3d]">
-          <span className="size-2 rounded-full bg-[#ff6b3d] shadow-[0_0_12px_#ff6b3d]" />
-          {content.hero.availability}
-        </div>
-
         <p className="text-lg text-[#a5a39b]">Halo, saya Ahmad Nouval Alvino —</p>
 
         <h1 className="my-6 max-w-full font-serif text-6xl font-medium leading-[.85] tracking-[-.08em] sm:text-7xl md:text-[8.5rem]">
@@ -58,6 +53,20 @@ export default function Hero() {
               <circle cx="17.5" cy="6.5" r=".75" className="fill-current stroke-0" />
             </svg>
           </a>
+        </div>
+
+        <div className="mt-8 w-full">
+          <h2 className="mb-4 font-serif text-2xl font-medium text-[#f8fafc]">Hobi Saya</h2>
+          <div className="grid gap-3 sm:grid-cols-3">
+            {hobbies.map((hobby) => (
+              <article className="overflow-hidden border border-white/10 bg-[#151d2d]" key={hobby.title}>
+                <div className="aspect-[4/3] overflow-hidden bg-[#22221f]">
+                  <img src={hobby.image} alt={`Foto hobi ${hobby.title}`} className="h-full w-full object-cover transition duration-300 hover:scale-105" />
+                </div>
+                <h3 className="px-3 py-2 text-center text-sm font-semibold text-[#f8fafc]">{hobby.title}</h3>
+              </article>
+            ))}
+          </div>
         </div>
       </div>
 
