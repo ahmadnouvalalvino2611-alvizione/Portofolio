@@ -6,7 +6,7 @@ export default function Hero() {
   return (
     <section id="home" className="mx-auto flex min-h-0 w-full flex-col-reverse items-center justify-between gap-12 border-b border-white/10 px-6 py-16 md:flex-row md:gap-16 md:px-[8vw] md:py-20">
       <div className="max-w-2xl flex-1">
-        <p className="text-lg text-[#a5a39b]">Halo, saya Ahmad Nouval Alvino —</p>
+        <p className="text-lg text-[#a5a39b]">Halo, saya —</p>
 
         <h1 className="my-6 max-w-full font-serif text-6xl font-medium leading-[.85] tracking-[-.08em] sm:text-7xl md:text-[8.5rem]">
           {profile.firstName}
