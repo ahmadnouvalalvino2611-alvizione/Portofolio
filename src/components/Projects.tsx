@@ -10,10 +10,10 @@ export default function Projects() {
   const selectedProject = projects.find((project) => project.id === selectedId);
 
   return (
-    <section id="projects" className="mx-auto w-full px-6 py-24 md:px-[6vw]">
+    <section id="projects" className="mx-auto w-full px-6 py-16 md:px-[6vw] md:py-20">
       <div className="mb-12 text-left">
         <span className="font-mono text-xs tracking-[.2em] text-[#a5a39b]">{content.sections.projects.label}</span>
-        <h2 className="mt-4 text-5xl font-bold leading-none tracking-tight md:text-7xl">Hal-hal yang<br /><span className="text-[#ff6b3d]">pernah saya buat.</span></h2>
+        <h2 className="mt-4 font-serif text-5xl font-medium leading-none tracking-tight md:text-7xl">Hal-hal yang<br /><span className="text-[#ff6b3d]">pernah saya buat.</span></h2>
         <p className="mt-4 text-[#a5a39b]">{content.sections.projects.description}</p>
       </div>
 
@@ -21,18 +21,19 @@ export default function Projects() {
         {filters.map((item) => <button type="button" className={`border px-3 py-2 text-xs transition ${filter === item ? "border-[#ff6b3d] bg-[#ff6b3d] text-[#080d1c]" : "border-white/15 text-[#a5a39b] hover:border-[#ff6b3d]"}`} onClick={() => setFilter(item)} key={item}>{item}</button>)}
       </div>
 
-      <div className="grid gap-6 md:grid-cols-2">
+      <div className="grid gap-6 md:grid-cols-2 xl:grid-cols-3">
         {visibleProjects.map((project, index) => (
-          <article className={`group cursor-pointer border border-white/10 ${index === 2 ? "md:col-span-2" : ""}`} key={project.title} onClick={() => setSelectedId(project.id)} tabIndex={0} onKeyDown={(event) => event.key === "Enter" && setSelectedId(project.id)}>
+          <article className="group cursor-pointer border border-white/10 transition duration-300 hover:-translate-y-1 hover:border-[#ff6b3d] focus:outline-none focus:ring-2 focus:ring-[#ff6b3d]" key={project.title} onClick={() => setSelectedId(project.id)} tabIndex={0} onKeyDown={(event) => event.key === "Enter" && setSelectedId(project.id)}>
             <div className={`relative flex h-56 flex-col items-start justify-center gap-3 p-6 ${index === 0 ? "bg-[#f1f0eb] text-[#151515]" : index === 1 ? "bg-[#6b6b64] text-[#151515]" : "bg-[#ff6b3d] text-[#080d1c]"}`}>
-              {project.image && <img src={project.image} alt={project.title} className="absolute inset-0 h-full w-full object-cover opacity-45" loading="lazy" />}
+              {project.image && <img src={project.image} alt={project.title} className="absolute inset-0 h-full w-full object-cover transition duration-500 group-hover:scale-105" loading="lazy" />}
+              <div className="absolute inset-0 bg-gradient-to-t from-[#080d1c]/90 via-transparent to-transparent" />
               <span className="absolute right-6 top-6 font-mono text-xs">0{index + 1}</span>
               <span className="relative z-10 text-7xl font-bold">{"</>"}</span>
               <span className="text-xs tracking-widest">VIEW CASE STUDY ↗</span>
             </div>
 
             <div className="p-6">
-              <h3 className="text-2xl font-bold">{project.title}</h3>
+              <h3 className="font-serif text-2xl font-medium">{project.title}</h3>
               <p className="mt-2 text-sm text-[#a5a39b]">{project.description}</p>
 
               <div className="mt-4 flex flex-wrap gap-2">
