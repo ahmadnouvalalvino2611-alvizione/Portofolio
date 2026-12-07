@@ -60,6 +60,12 @@ export const services = [
   { number: "03", title: "Continuous Learning", description: "Terus bereksperimen dengan teknologi untuk menghasilkan solusi yang lebih baik." }
 ];
 
+export const hobbies = [
+  { title: "Running", image: "" },
+  { title: "Bemain Game", image: "" },
+  { title: "Futsal", image: "" }
+];
+
 const devIcon = (name: string) =>
   `https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/${name}/${name}-original.svg`;
 
