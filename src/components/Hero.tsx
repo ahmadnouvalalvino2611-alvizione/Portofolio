@@ -42,14 +42,11 @@ export default function Hero() {
 
         <div className="mt-8 w-full">
           <h2 className="mb-4 font-serif text-2xl font-medium text-[#f8fafc]">Hobi Saya</h2>
-          <div className="grid gap-3 sm:grid-cols-3">
+          <div className="flex flex-wrap justify-center gap-3">
             {hobbies.map((hobby) => (
-              <article className="overflow-hidden border border-white/10 bg-[#151d2d]" key={hobby.title}>
-                <div className="aspect-[4/3] overflow-hidden bg-[#22221f]">
-                  <img src={hobby.image} alt={`Foto hobi ${hobby.title}`} className="h-full w-full object-cover transition duration-300 hover:scale-105" />
-                </div>
-                <h3 className="px-3 py-2 text-center text-sm font-semibold text-[#f8fafc]">{hobby.title}</h3>
-              </article>
+              <span className="inline-flex items-center justify-center rounded-full border border-[#ff6b3d]/40 bg-[#151d2d] px-4 py-3 text-sm font-semibold text-[#f8fafc] transition hover:-translate-y-1 hover:border-[#ff6b3d] hover:text-[#ff6b3d]" key={hobby.title}>
+                {hobby.title}
+              </span>
             ))}
           </div>
         </div>

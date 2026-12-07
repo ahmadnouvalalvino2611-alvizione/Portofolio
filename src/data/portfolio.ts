@@ -37,7 +37,7 @@ export const content = {
     learningCaption: "Building New Things"
   },
   sections: {
-    about: { label: "01 / TENTANG", title: "Belajar, membuat,", highlight: "mengulang.", description: "Perjalanan kecil saya di dunia pengembangan web." },
+    about: { label: "01 / TENTANG", title: "Tentang", highlight: "Saya", description: "Deskripsi Mengenai Perjalanan Saya dalam Jurusan Rekayasa Perangkat Lunak." },
     skills: { label: "02 / KEAHLIAN", title: "Keahlian", highlight: "Saya", description: "Teknologi yang sedang saya pelajari dan gunakan." },
     projects: { label: "03 / PROYEK TERPILIH", title: "Hal-hal yang", highlight: "pernah saya buat.", description: "Eksperimen kecil yang terus berkembang menjadi pengalaman." },
     education: { label: "04 / PENDIDIKAN", title: "Pendidikan", highlight: "Saya" },
@@ -62,9 +62,10 @@ export const services = [
 ];
 
 export const hobbies = [
-  { title: "Running", image: "" },
-  { title: "Bemain Game", image: "" },
-  { title: "Futsal", image: "" }
+  { title: "Berlari" },
+  { title: "Bermain Game" },
+  { title: "Bermain Sepak Bola" },
+  { title: "Voli" }
 ];
 
 const devIcon = (name: string) =>
