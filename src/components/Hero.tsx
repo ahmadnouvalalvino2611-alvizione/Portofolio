@@ -1,5 +1,5 @@
 
-import { ArrowUpRight, Code2, MapPin } from "lucide-react";
+import { ArrowUpRight, CalendarDays, Code2, MapPin } from "lucide-react";
 import { content, hobbies, profile } from "../data/portfolio";
 
 export default function Hero() {
@@ -27,6 +27,9 @@ export default function Hero() {
           {profile.location}
           <span>•</span>
           {profile.class}
+          <span>•</span>
+          <CalendarDays size={16} />
+          <span>Lahir: {profile.birthDate}</span>
         </div>
 
         <div className="mt-7 flex flex-wrap gap-3">
