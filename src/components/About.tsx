@@ -6,7 +6,6 @@ export default function About() {
       <div className="mb-12 text-left">
         <span className="font-mono text-xs tracking-[.2em] text-[#a5a39b]">{content.sections.about.label}</span>
         <h2 className="mt-4 font-serif text-5xl font-medium leading-none tracking-tight md:text-7xl">{content.sections.about.title}<br /><span className="text-[#ff6b3d]">{content.sections.about.highlight}</span></h2>
-        <p className="mt-4 text-[#a5a39b]">{content.sections.about.description}</p>
       </div>
 
       <div className="max-w-4xl text-left">
