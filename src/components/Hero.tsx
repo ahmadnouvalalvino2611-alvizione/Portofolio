@@ -4,7 +4,8 @@ import { content, hobbies, profile } from "../data/portfolio";
 
 export default function Hero() {
   return (
-    <section id="home" className="mx-auto flex min-h-0 w-full flex-col-reverse items-center justify-between gap-12 border-b border-white/10 px-6 py-16 md:flex-row md:gap-16 md:px-[8vw] md:py-20">
+    <section id="home" className="mx-auto flex min-h-0 w-full flex-col items-center gap-12 border-b border-white/10 px-6 py-16 md:gap-16 md:px-[8vw] md:py-20">
+      <div className="flex w-full flex-col-reverse items-center justify-between gap-12 md:flex-row md:gap-16">
       <div className="max-w-2xl flex-1">
         <p className="text-lg text-[#a5a39b]">Halo, saya Ahmad Nouval Alvino —</p>
 
@@ -55,19 +56,6 @@ export default function Hero() {
           </a>
         </div>
 
-        <div className="mt-8 w-full">
-          <h2 className="mb-4 font-serif text-2xl font-medium text-[#f8fafc]">Hobi Saya</h2>
-          <div className="grid gap-3 sm:grid-cols-3">
-            {hobbies.map((hobby) => (
-              <article className="overflow-hidden border border-white/10 bg-[#151d2d]" key={hobby.title}>
-                <div className="aspect-[4/3] overflow-hidden bg-[#22221f]">
-                  <img src={hobby.image} alt={`Foto hobi ${hobby.title}`} className="h-full w-full object-cover transition duration-300 hover:scale-105" />
-                </div>
-                <h3 className="px-3 py-2 text-center text-sm font-semibold text-[#f8fafc]">{hobby.title}</h3>
-              </article>
-            ))}
-          </div>
-        </div>
       </div>
 
       <div className="relative w-[min(20rem,calc(100%-2rem))] shrink-0 md:w-[430px]">
@@ -98,6 +86,22 @@ export default function Hero() {
             <strong className="block text-sm">{content.hero.learningLabel}</strong>
             <small className="text-[10px] text-[#a5a39b]">{content.hero.learningCaption}</small>
           </div>
+        </div>
+      </div>
+
+      </div>
+
+      <div className="w-full">
+        <h2 className="mb-4 text-center font-serif text-2xl font-medium text-[#f8fafc]">Hobi Saya</h2>
+        <div className="grid w-full gap-4 sm:grid-cols-3">
+          {hobbies.map((hobby) => (
+            <article className="overflow-hidden border border-white/10 bg-[#151d2d]" key={hobby.title}>
+              <div className="aspect-[4/3] overflow-hidden bg-[#22221f]">
+                <img src={hobby.image} alt={`Foto hobi ${hobby.title}`} className="h-full w-full object-cover transition duration-300 hover:scale-105" />
+              </div>
+              <h3 className="px-3 py-3 text-center text-sm font-semibold text-[#f8fafc]">{hobby.title}</h3>
+            </article>
+          ))}
         </div>
       </div>
     </section>
