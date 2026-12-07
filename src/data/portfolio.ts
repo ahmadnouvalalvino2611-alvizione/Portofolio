@@ -8,7 +8,7 @@ export const profile = {
   class: "XI RPL 1",
   major: "Rekayasa Perangkat Lunak",
   location: "Indonesia, Jawa Timur, Blitar",
-  email: "ahmadnouvalalvino2611@gmail.com",
+  email: "ahmadnouvalalvino2611@gmail.com", 
   phone: "087761825645",
   github: "https://github.com/ahmadnouvalalvino2611-alvizione",
   instagram: "https://www.instagram.com/",
@@ -50,10 +50,10 @@ export const content = {
 
 export const navigation = [
   { label: "Home", href: "#home" },
-  { label: "About", href: "#about" },
-  { label: "Skills", href: "#skills" },
-  { label: "Projects", href: "#projects" },
-  { label: "Contact", href: "#contact" }
+  { label: "Tentang", href: "#about" },
+  { label: "Keahlian", href: "#skills" },
+  { label: "Proyek", href: "#projects" },
+  { label: "Kontak", href: "#contact" }
 ];
 
 export const services = [
