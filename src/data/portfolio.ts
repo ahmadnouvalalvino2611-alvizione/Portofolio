@@ -61,9 +61,10 @@ export const services = [
 ];
 
 export const hobbies = [
-  { title: "Running", image: "" },
-  { title: "Bemain Game", image: "" },
-  { title: "Futsal", image: "" }
+  { title: "Berlari" },
+  { title: "Bermain Game" },
+  { title: "Bermain Sepak Bola" },
+  { title: "Voli" }
 ];
 
 const devIcon = (name: string) =>
