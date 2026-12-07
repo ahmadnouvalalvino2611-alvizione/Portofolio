@@ -8,6 +8,7 @@ export const profile = {
   class: "XI RPL 1",
   major: "Rekayasa Perangkat Lunak",
   location: "Indonesia, Jawa Timur, Blitar",
+  birthDate: "26 November 2026",
   email: "ahmadnouvalalvino2611@gmail.com", 
   phone: "087761825645",
   github: "https://github.com/ahmadnouvalalvino2611-alvizione",
