@@ -25,8 +25,9 @@ export default function Projects() {
         {visibleProjects.map((project, index) => (
           <article className={`group cursor-pointer border border-white/10 ${index === 2 ? "md:col-span-2" : ""}`} key={project.title} onClick={() => setSelectedId(project.id)} tabIndex={0} onKeyDown={(event) => event.key === "Enter" && setSelectedId(project.id)}>
             <div className={`relative flex h-56 flex-col items-start justify-center gap-3 p-6 ${index === 0 ? "bg-[#f1f0eb] text-[#151515]" : index === 1 ? "bg-[#6b6b64] text-[#151515]" : "bg-[#c9f31d] text-[#151515]"}`}>
+              {project.image && <img src={project.image} alt={project.title} className="absolute inset-0 h-full w-full object-cover opacity-45" loading="lazy" />}
               <span className="absolute right-6 top-6 font-mono text-xs">0{index + 1}</span>
-              <span className="text-7xl font-bold">{"</>"}</span>
+              <span className="relative z-10 text-7xl font-bold">{"</>"}</span>
               <span className="text-xs tracking-widest">VIEW CASE STUDY ↗</span>
             </div>
 

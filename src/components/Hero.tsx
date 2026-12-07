@@ -60,7 +60,16 @@ export default function Hero() {
       <div className="relative w-[min(18rem,calc(100%-2rem))] shrink-0 md:w-[390px]">
 
         <div className="bg-[#f1f0eb] p-2 shadow-[14px_14px_0_#c9f31d]" role="img" aria-label={`Foto profil ${profile.name}`}>
-          <div className="flex aspect-square flex-col items-center justify-center bg-[repeating-linear-gradient(135deg,#6b6b64_0_2px,#373732_2px_8px)] text-8xl font-bold leading-none text-[#c9f31d]"><span>AN</span><small className="mt-5 text-[10px] font-normal tracking-[.4em] text-[#f1f0eb]">{content.hero.avatarLabel}</small></div>
+          <div className="relative flex aspect-square flex-col items-center justify-center overflow-hidden bg-[repeating-linear-gradient(135deg,#6b6b64_0_2px,#373732_2px_8px)] text-8xl font-bold leading-none text-[#c9f31d]">
+            <span>AN</span>
+            <small className="mt-5 text-[10px] font-normal tracking-[.4em] text-[#f1f0eb]">{content.hero.avatarLabel}</small>
+            <img
+              src={profile.profileImage}
+              alt={`Foto profil ${profile.name}`}
+              className="absolute inset-0 h-full w-full object-cover"
+              onError={(event) => { event.currentTarget.style.display = "none"; }}
+            />
+          </div>
         </div>
 
         <div className="absolute -right-8 top-5 flex items-center gap-3 border border-white/15 bg-[#151515] p-3 shadow-[6px_6px_0_#c9f31d]">

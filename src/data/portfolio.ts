@@ -3,6 +3,7 @@ export const profile = {
   name: "Ahmad Nouval Alvino",
   firstName: "Ahmad",
   lastName: "Alvino",
+  profileImage: "/PotoProfil.png",
   role: "Junior Web Developer",
   school: "SMK PGRI Wlingi",
   class: "XI RPL 1",
@@ -84,7 +85,7 @@ export const projects = [
     description:
       "Aplikasi web untuk mengingat dan mengelola daftar tugas agar lebih terorganisir.",
     detail: "Dibuat untuk membantu pelajar melihat prioritas tugas dalam satu tempat dengan alur yang sederhana.",
-    image: "/projects/pengingat-tugas.png",
+    image: "/WebPengingatTugas.png",
     tech: ["Adonis.js", "CSS", "JavaScript","EdgeDB"],
     status: "Dalam Pengembangan",
     github: "https://github.com/ahmadnouvalalvino2611-alvizione/WebPengingatTugas",
@@ -96,7 +97,7 @@ export const projects = [
     description:
       "Aplikasi web untuk mengelola data buku tamu.",
     detail: "Project latihan Laravel dan Blade untuk belajar mengelola input, data, serta tampilan admin sederhana.",
-    image: "/projects/buku-tamu.png",
+    image: "",
     tech: ["Laravel", "Blade","PHP"],
     status: "Project Latihan",
     github: "https://github.com/ahmadnouvalalvino2611-alvizione/TugasWebSekolah",
@@ -108,7 +109,7 @@ export const projects = [
     description:
       "Game edukasi sederhana untuk melatih kemampuan menyusun huruf menjadi sebuah kata.",
     detail: "Eksperimen game edukasi yang menekankan interaksi singkat, feedback langsung, dan pengalaman bermain yang ringan.",
-    image: "/projects/game-susun-kata.png",
+    image: "/GameConstruct.png",
     tech: ["Construct 3"],
     status: "Project Latihan",
     github: "",
