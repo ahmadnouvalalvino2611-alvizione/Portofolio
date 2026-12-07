@@ -18,7 +18,7 @@ export const profile = {
   description:
     "Saya siswa Rekayasa Perangkat Lunak yang senang mengubah ide menjadi website modern, responsif, dan bermanfaat.",
   about: [
-    "Saya Ahmad Nouval Alvino, siswa jurusan Rekayasa Perangkat Lunak (RPL) di SMK PGRI Wlingi yang memiliki minat dalam pengembangan web. Saat ini, saya sedang memperkuat dasar-dasar HTML, CSS, dan MySQL sambil aktif mendalami framework Laravel untuk membangun aplikasi web yang dinamis, rapi, dan fungsional.",
+    "    Saya Ahmad Nouval Alvino, siswa jurusan Rekayasa Perangkat Lunak (RPL) di SMK PGRI Wlingi yang memiliki minat dalam pengembangan web. Saat ini, saya sedang memperkuat dasar-dasar HTML, CSS, dan MySQL sambil aktif mendalami framework Laravel untuk membangun aplikasi web yang dinamis, rapi, dan fungsional.",
     "Perjalanan saya di dunia pemrograman berawal dari rasa penasaran tentang bagaimana sebuah situs web bekerja di balik layar. Melalui tugas sekolah dan latihan mandiri yang rutin, saya terus mengasah kemampuan mulai dari mengatur routing, merancang tampilan dengan Blade, hingga mengelola database untuk mempersiapkan diri menghadapi tantangan di dunia kerja nyata."
   ]
 };
@@ -41,11 +41,11 @@ export const content = {
     about: { label: "01 / TENTANG", title: "Tentang", highlight: "Saya", description: "Deskripsi Mengenai Perjalanan Saya dalam Jurusan Rekayasa Perangkat Lunak." },
     skills: { label: "02 / KEAHLIAN", title: "Keahlian", highlight: "Saya", description: "Teknologi yang sedang saya pelajari dan gunakan." },
     projects: { label: "03 / PROYEK TERPILIH", title: "Hal-hal yang", highlight: "pernah saya buat.", description: "Eksperimen kecil yang terus berkembang menjadi pengalaman." },
-    education: { label: "04 / PENDIDIKAN", title: "Pendidikan", highlight: "Saya" },
+    education: { label: "04 / PENDIDIKAN", title: "Riwayat Pendidikan", highlight: "Saya" },
     contact: { label: "05 / KONTAK", title: "Mari Terhubung bersama.", description: "Punya pertanyaan, peluang kerja sama, atau ingin berdiskusi? Silakan hubungi saya melalui email.", cta: "Kirim Email", informationTitle: "Contact Information", followTitle: "Follow Me", emailLabel: "Email", phoneLabel: "Phone", locationLabel: "Location" }
   },
   projects: { filterAll: "All", caseStudy: "VIEW CASE STUDY ↗", source: "Source code", demo: "Live demo", modal: "CASE STUDY" },
-  aboutHeading: "Tentang Saya"
+  aboutHeading: ""
 };
 
 export const navigation = [

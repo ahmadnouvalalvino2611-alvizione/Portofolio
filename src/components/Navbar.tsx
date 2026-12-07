@@ -13,7 +13,7 @@ export default function Navbar() {
         className="mr-auto flex items-center gap-3"
         onClick={() => setIsOpen(false)}
       >
-        <span className="text-lg font-bold tracking-tight text-[#f8fafc]">Ahmad Nouval<span className="text-[#ff6b3d]">.</span></span>
+        <span className="text-lg font-bold tracking-tight text-[#f8fafc]">Web Portofolio<span className="text-[#ff6b3d]">.</span></span>
         <span className="flex flex-col leading-tight">
           <small className="hidden text-[10px] text-[#a5a39b] sm:block">{profile.major} · {profile.school}</small>
         </span>
