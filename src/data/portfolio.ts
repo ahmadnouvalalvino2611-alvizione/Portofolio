@@ -9,6 +9,7 @@ export const profile = {
   major: "Rekayasa Perangkat Lunak",
   location: "Indonesia, Jawa Timur, Blitar",
   email: "ahmadnouvalalvino2611@gmail.com",
+  whatsapp: "6287761825645",
   github: "https://github.com/ahmadnouvalalvino2611-alvizione",
   instagram: "https://www.instagram.com/",
   copyrightYear: "2026",
@@ -40,7 +41,7 @@ export const content = {
     skills: { label: "02 / KEAHLIAN", title: "Keahlian", highlight: "Saya", description: "Teknologi yang sedang saya pelajari dan gunakan." },
     projects: { label: "03 / PROYEK TERPILIH", title: "Hal-hal yang", highlight: "pernah saya buat.", description: "Eksperimen kecil yang terus berkembang menjadi pengalaman." },
     education: { label: "04 / PENDIDIKAN", title: "Pendidikan", highlight: "Saya" },
-    contact: { label: "05 / KONTAK", title: "Mari Terhubung bersama.", description: "Punya pertanyaan, peluang kerja sama, atau ingin berdiskusi? Silakan hubungi saya melalui email.", cta: "Kirim Email" }
+    contact: { label: "05 / KONTAK", title: "Mari Terhubung bersama.", description: "Punya pertanyaan, peluang kerja sama, atau ingin berdiskusi? Silakan hubungi saya melalui email atau WhatsApp.", cta: "Kirim Email", whatsappCta: "Chat WhatsApp" }
   },
   projects: { filterAll: "All", caseStudy: "VIEW CASE STUDY ↗", source: "Source code", demo: "Live demo", modal: "CASE STUDY" },
   aboutHeading: "Memulai dari rasa penasaran."
