@@ -31,53 +31,56 @@ Demo production: [portofolio-alvino-five.vercel.app](https://portofolio-alvino-f
 
 | Beranda | Hobi |
 | --- | --- |
-| ![Beranda](./docs/screenshots/01-home.png) | ![Hobi](./docs/screenshots/02-hobbies.png) |
+| ![Beranda](./docs/screenshots/01-home.webp) | ![Hobi](./docs/screenshots/02-hobbies.webp) |
 
 | Tentang | Keahlian |
 | --- | --- |
-| ![Tentang](./docs/screenshots/03-about.png) | ![Keahlian](./docs/screenshots/04-skills.png) |
+| ![Tentang](./docs/screenshots/03-about.webp) | ![Keahlian](./docs/screenshots/04-skills.webp) |
 
 | Proyek | Pendidikan |
 | --- | --- |
-| ![Proyek](./docs/screenshots/05-projects.png) | ![Pendidikan](./docs/screenshots/06-education.png) |
+| ![Proyek](./docs/screenshots/05-projects.webp) | ![Pendidikan](./docs/screenshots/06-education.webp) |
 
-![Kontak dan footer](./docs/screenshots/07-contact-footer.png)
+![Kontak dan footer](./docs/screenshots/07-contact-footer.webp)
 
 ## Struktur data
 
 Semua konten utama website dikelola dari `src/data/portfolio.ts`.
 
----
+## Struktur Project
 
-# React + TypeScript + Vite
-
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
-
-Currently, two official plugins are available:
-
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `tsrs` and editing `.oxlintrc.json`:
-
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+```text
+Portofolio/
+├── docs/
+│   └── screenshots/          # Screenshot halaman untuk README
+├── public/                   # Gambar dan aset publik website
+│   ├── PotoProfil.webp
+│   ├── WebBukuTamu.webp
+│   ├── WebPengingatTugas.webp
+│   ├── GameConstruct.webp
+│   └── hobby-*.webp
+├── src/
+│   ├── assets/               # Asset internal (saat ini tidak digunakan)
+│   ├── components/           # Komponen halaman portfolio
+│   │   ├── About.tsx
+│   │   ├── Contact.tsx
+│   │   ├── Education.tsx
+│   │   ├── Footer.tsx
+│   │   ├── Hero.tsx
+│   │   ├── Hobbies.tsx
+│   │   ├── Navbar.tsx
+│   │   ├── Projects.tsx
+│   │   └── Skills.tsx
+│   ├── data/
+│   │   └── portfolio.ts       # Data profil, skill, proyek, dan pendidikan
+│   ├── App.tsx                 # Root layout aplikasi
+│   ├── App.css                 # Style utama aplikasi
+│   ├── index.css               # Style global
+│   ├── refresh.css             # Style visual tambahan portfolio
+│   └── main.tsx                # Entry point React
+├── index.html
+├── package.json
+├── vite.config.ts
+└── README.md
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
