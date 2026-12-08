@@ -1,6 +1,6 @@
 
 import { useState } from "react";
-import { ArrowUpRight, Menu, X } from "lucide-react";
+import { Menu, X } from "lucide-react";
 import { navigation, profile } from "../data/portfolio";
 
 export default function Navbar() {
@@ -46,11 +46,6 @@ export default function Navbar() {
         ))}
       </div>
 
-      <div className="flex items-center">
-        <a href={profile.github} target="_blank" rel="noreferrer" className="hidden items-center gap-1 rounded border border-[#f1f0eb] px-3 py-2 text-xs transition hover:border-[#8b5cf6] hover:bg-[#8b5cf6] hover:text-[#151515] sm:flex">
-          GitHub <ArrowUpRight size={15} />
-        </a>
-      </div>
     </nav>
   );
 }
