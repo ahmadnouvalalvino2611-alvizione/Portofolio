@@ -31,7 +31,7 @@ export default function Contact() {
             </a>
             <a href={profile.locationUrl} target="_blank" rel="noreferrer" className="flex items-center gap-4 rounded-xl transition hover:text-[#ff6b3d]">
               <span className="grid size-12 shrink-0 place-items-center rounded-xl border border-cyan-400/30 bg-cyan-400/10 text-cyan-300"><MapPin size={21} /></span>
-              <span className="text-left"><strong className="block text-sm font-normal text-[#a5a39b]">{content.sections.contact.locationLabel}</strong><span className="text-sm text-[#f8fafc]">{profile.location}</span></span>
+              <span className="min-w-0 text-left"><strong className="block text-sm font-normal text-[#a5a39b]">{content.sections.contact.locationLabel}</strong><span className="break-words text-sm text-[#f8fafc]">{profile.location}</span></span>
             </a>
           </div>
         </div>
