@@ -40,10 +40,10 @@ export const content = {
   },
   sections: {
     about: { label: "01 / TENTANG", title: "Tentang", highlight: "Saya", description: "Deskripsi Mengenai Perjalanan Saya dalam Jurusan Rekayasa Perangkat Lunak." },
-    skills: { label: "03 / KEAHLIAN", title: "Keahlian", highlight: "Saya", description: "Teknologi yang sedang saya pelajari dan gunakan." },
-    projects: { label: "04 / PROYEK TERPILIH", title: "Hal-hal yang", highlight: "pernah saya buat.", description: "Eksperimen kecil yang terus berkembang menjadi pengalaman." },
-    education: { label: "05 / PENDIDIKAN", title: "Riwayat Pendidikan", highlight: "Saya" },
-    contact: { label: "06 / KONTAK", title: "Mari Terhubung bersama.", description: "Punya pertanyaan, peluang kerja sama, atau ingin berdiskusi? Silakan hubungi saya melalui email.", cta: "Kirim Email", informationTitle: "Contact Information", followTitle: "Follow Me", emailLabel: "Email", phoneLabel: "Phone", locationLabel: "Location" }
+    skills: { label: "02 / KEAHLIAN", title: "Keahlian", highlight: "Saya", description: "Teknologi yang sedang saya pelajari dan gunakan." },
+    projects: { label: "03 / PROYEK TERPILIH", title: "Hal-hal yang", highlight: "pernah saya buat.", description: "Eksperimen kecil yang terus berkembang menjadi pengalaman." },
+    education: { label: "04 / PENDIDIKAN", title: "Riwayat Pendidikan", highlight: "Saya" },
+    contact: { label: "05 / KONTAK", title: "Mari Terhubung bersama.", description: "Punya pertanyaan, peluang kerja sama, atau ingin berdiskusi? Silakan hubungi saya melalui email.", cta: "Kirim Email", informationTitle: "Contact Information", followTitle: "Follow Me", emailLabel: "Email", phoneLabel: "Phone", locationLabel: "Location" }
   },
   projects: { filterAll: "All", caseStudy: "VIEW CASE STUDY ↗", modal: "CASE STUDY" },
   aboutHeading: ""

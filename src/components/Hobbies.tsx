@@ -12,7 +12,7 @@ export default function Hobbies() {
     <section id="hobbies" className="mx-auto w-full border-t border-white/10 px-6 py-20 md:px-[6vw] md:py-28">
       <div className="mb-14 flex flex-col justify-between gap-7 md:flex-row md:items-end">
         <div>
-          <span className="font-mono text-xs tracking-[.25em] text-[#86efac]">HOBI</span>
+          <span className="font-mono text-xs tracking-[.25em] text-[#86efac]"></span>
           <h2 className="mt-5 max-w-3xl font-serif text-5xl font-medium uppercase leading-[.9] tracking-[-.06em] text-[#f8fafc] md:text-8xl">Hobi <span className="text-[#86efac]">saya.</span></h2>
         </div>
       </div>
