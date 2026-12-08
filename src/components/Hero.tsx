@@ -24,7 +24,7 @@ export default function Hero() {
 
         <div className="mt-5 flex flex-wrap items-center gap-2 text-sm text-[#a5a39b]">
           <MapPin size={16} />
-          <a href={profile.locationUrl} target="_blank" rel="noreferrer" className="transition hover:text-[#86efac]">{profile.location}</a>
+          <a href={profile.locationUrl} target="_blank" rel="noreferrer" className="break-words transition hover:text-[#86efac]">{profile.location}</a>
           <span>•</span>
           {profile.class}
           <span>•</span>
