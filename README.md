@@ -6,7 +6,6 @@ Portfolio pribadi berbasis React, TypeScript, Vite, dan Tailwind CSS v4 dengan g
 
 - Profil, tentang saya, skill, proyek, pendidikan, dan kontak.
 - Filter proyek berdasarkan teknologi + modal detail saat kartu diklik.
-- Toggle light/dark mode dengan preferensi tersimpan di browser.
 - Responsive untuk mobile 375px, tablet, dan desktop.
 
 ## Install & Run
