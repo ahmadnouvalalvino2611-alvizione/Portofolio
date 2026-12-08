@@ -4,7 +4,7 @@ import './index.css'
 import './refresh.css'
 import App from './App.tsx'
 
-document.documentElement.dataset.theme = 'dark'
+document.documentElement.dataset.theme = localStorage.getItem('portfolio-theme') === 'light' ? 'light' : 'dark'
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>

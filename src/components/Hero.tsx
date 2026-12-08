@@ -24,7 +24,7 @@ export default function Hero() {
 
         <div className="mt-5 flex flex-wrap items-center gap-2 text-sm text-[#a5a39b]">
           <MapPin size={16} />
-          {profile.location}
+          <a href={profile.locationUrl} target="_blank" rel="noreferrer" className="break-words transition hover:text-[#86efac]">{profile.location}</a>
           <span>•</span>
           {profile.class}
           <span>•</span>
@@ -41,6 +41,7 @@ export default function Hero() {
           <a href="#contact" className="border border-[#f1f0eb] px-5 py-3 text-sm transition hover:bg-[#f1f0eb] hover:text-[#151515]">
             {content.hero.contactCta}
           </a>
+
         </div>
 
       </div>
@@ -50,7 +51,7 @@ export default function Hero() {
         <div className="rounded-full border-2 border-[#ff6b3d] p-3 shadow-[0_0_0_10px_rgba(255,107,61,.08),0_0_0_20px_rgba(255,107,61,.18)]" role="img" aria-label={`Foto profil ${profile.name}`}>
           <div className="relative flex aspect-square items-center justify-center overflow-hidden rounded-full border border-[#ff6b3d] bg-[#151d2d]">
             <img
-              src="/PotoProfil.png"
+              src="/PotoProfil.webp"
               alt={`Foto profil ${profile.name}`}
               className="absolute inset-0 h-full w-full object-cover"
               onError={(event) => { event.currentTarget.style.display = "none"; }}
