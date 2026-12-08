@@ -25,7 +25,23 @@ npm run build
 
 ## Screenshot & Demo
 
-Tambahkan screenshot halaman utama di `docs/screenshot.webp` setelah deployment. Link demo production: tambahkan URL Vercel/Netlify di bagian ini.
+Demo production: [portofolio-alvino-five.vercel.app](https://portofolio-alvino-five.vercel.app/)
+
+### Preview halaman
+
+| Beranda | Hobi |
+| --- | --- |
+| ![Beranda](./docs/screenshots/01-home.png) | ![Hobi](./docs/screenshots/02-hobbies.png) |
+
+| Tentang | Keahlian |
+| --- | --- |
+| ![Tentang](./docs/screenshots/03-about.png) | ![Keahlian](./docs/screenshots/04-skills.png) |
+
+| Proyek | Pendidikan |
+| --- | --- |
+| ![Proyek](./docs/screenshots/05-projects.png) | ![Pendidikan](./docs/screenshots/06-education.png) |
+
+![Kontak dan footer](./docs/screenshots/07-contact-footer.png)
 
 ## Struktur data
 
