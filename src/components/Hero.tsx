@@ -1,12 +1,12 @@
 
-import { ArrowUpRight, Code2, MapPin } from "lucide-react";
-import { content, hobbies, profile } from "../data/portfolio";
+import { ArrowUpRight, CalendarDays, Code2, MapPin } from "lucide-react";
+import { content, profile } from "../data/portfolio";
 
 export default function Hero() {
   return (
     <section id="home" className="mx-auto flex min-h-0 w-full flex-col-reverse items-center justify-between gap-12 border-b border-white/10 px-6 py-16 md:flex-row md:gap-16 md:px-[8vw] md:py-20">
       <div className="max-w-2xl flex-1">
-        <p className="text-lg text-[#a5a39b]">Halo, saya Ahmad Nouval Alvino —</p>
+        <p className="text-lg text-[#a5a39b]">Halo, saya </p>
 
         <h1 className="my-6 max-w-full font-serif text-6xl font-medium leading-[.85] tracking-[-.08em] sm:text-7xl md:text-[8.5rem]">
           {profile.firstName}
@@ -24,9 +24,12 @@ export default function Hero() {
 
         <div className="mt-5 flex flex-wrap items-center gap-2 text-sm text-[#a5a39b]">
           <MapPin size={16} />
-          {profile.location}
+          <a href={profile.locationUrl} target="_blank" rel="noreferrer" className="break-words transition hover:text-[#86efac]">{profile.location}</a>
           <span>•</span>
           {profile.class}
+          <span>•</span>
+          <CalendarDays size={16} />
+          <span>Lahir: {profile.birthDate}</span>
         </div>
 
         <div className="mt-7 flex flex-wrap gap-3">
@@ -38,18 +41,9 @@ export default function Hero() {
           <a href="#contact" className="border border-[#f1f0eb] px-5 py-3 text-sm transition hover:bg-[#f1f0eb] hover:text-[#151515]">
             {content.hero.contactCta}
           </a>
+
         </div>
 
-        <div className="mt-8 w-full">
-          <h2 className="mb-4 font-serif text-2xl font-medium text-[#f8fafc]">Hobi Saya</h2>
-          <div className="flex flex-wrap justify-center gap-3">
-            {hobbies.map((hobby) => (
-              <span className="inline-flex items-center justify-center rounded-full border border-[#ff6b3d]/40 bg-[#151d2d] px-4 py-3 text-sm font-semibold text-[#f8fafc] transition hover:-translate-y-1 hover:border-[#ff6b3d] hover:text-[#ff6b3d]" key={hobby.title}>
-                {hobby.title}
-              </span>
-            ))}
-          </div>
-        </div>
       </div>
 
       <div className="relative w-[min(20rem,calc(100%-2rem))] shrink-0 md:w-[430px]">
@@ -57,7 +51,7 @@ export default function Hero() {
         <div className="rounded-full border-2 border-[#ff6b3d] p-3 shadow-[0_0_0_10px_rgba(255,107,61,.08),0_0_0_20px_rgba(255,107,61,.18)]" role="img" aria-label={`Foto profil ${profile.name}`}>
           <div className="relative flex aspect-square items-center justify-center overflow-hidden rounded-full border border-[#ff6b3d] bg-[#151d2d]">
             <img
-              src="/PotoProfil.png"
+              src="/PotoProfil.webp"
               alt={`Foto profil ${profile.name}`}
               className="absolute inset-0 h-full w-full object-cover"
               onError={(event) => { event.currentTarget.style.display = "none"; }}

@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { ExternalLink, GitBranch, X } from "lucide-react";
+import { X } from "lucide-react";
 import { content, projects } from "../data/portfolio";
 
 export default function Projects() {
@@ -28,7 +28,7 @@ export default function Projects() {
               {project.image && <img src={project.image} alt={project.title} className="absolute inset-0 h-full w-full object-cover transition duration-500 group-hover:scale-105" loading="lazy" />}
               <div className="absolute inset-0 bg-gradient-to-t from-[#080d1c]/90 via-transparent to-transparent" />
               <span className="absolute right-6 top-6 font-mono text-xs">0{index + 1}</span>
-              <span className="text-xs tracking-widest">VIEW CASE STUDY ↗</span>
+              <span className="text-xs tracking-widest">{content.projects.caseStudy}</span>
             </div>
 
             <div className="p-6">
@@ -41,28 +41,6 @@ export default function Projects() {
                 ))}
               </div>
 
-              <div className="mt-5 flex flex-wrap gap-5 text-sm text-[#ff6b3d] underline underline-offset-4">
-                {project.github && (
-                  <a
-                    href={project.github}
-                    target="_blank"
-                    rel="noreferrer"
-                  >
-                    <GitBranch size={17} /> {content.projects.source}
-                  </a>
-                )}
-
-                {project.demo && (
-                  <a
-                    href={project.demo}
-                    target="_blank"
-                    rel="noreferrer"
-                  >
-                    <ExternalLink size={17} />
-                    {content.projects.demo}
-                  </a>
-                )}
-              </div>
             </div>
           </article>
         ))}
@@ -75,7 +53,10 @@ export default function Projects() {
           <h2 className="my-4 text-4xl font-bold">{selectedProject.title}</h2>
           <p className="text-[#a5a39b]">{selectedProject.detail}</p>
           <div className="mt-5 flex flex-wrap gap-2">{selectedProject.tech.map((tech) => <span className="bg-[#22221f] px-2 py-1 text-xs" key={tech}>{tech}</span>)}</div>
-          <div className="mt-5 flex flex-wrap gap-5 text-sm text-[#ff6b3d] underline underline-offset-4">{selectedProject.github && <a href={selectedProject.github} target="_blank" rel="noreferrer"><GitBranch size={17} /> GitHub</a>}{selectedProject.demo && <a href={selectedProject.demo} target="_blank" rel="noreferrer"><ExternalLink size={17} /> Live demo</a>}</div>
+          <div className="mt-6 flex flex-wrap gap-3">
+            {selectedProject.repo && <a href={selectedProject.repo} target="_blank" rel="noreferrer" className="border border-[#f1f0eb] px-4 py-2 text-sm transition hover:bg-[#f1f0eb] hover:text-[#080d1c]">Repository GitHub ↗</a>}
+            {selectedProject.demo && <a href={selectedProject.demo} target="_blank" rel="noreferrer" className="bg-[#ff6b3d] px-4 py-2 text-sm font-bold text-[#080d1c] transition hover:bg-white">Lihat Demo ↗</a>}
+          </div>
         </article>
       </div>}
     </section>
