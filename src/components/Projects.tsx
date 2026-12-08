@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { ExternalLink, GitBranch, X } from "lucide-react";
+import { X } from "lucide-react";
 import { content, projects } from "../data/portfolio";
 
 export default function Projects() {
@@ -41,28 +41,6 @@ export default function Projects() {
                 ))}
               </div>
 
-              <div className="mt-5 flex flex-wrap gap-5 text-sm text-[#ff6b3d] underline underline-offset-4">
-                {project.github && (
-                  <a
-                    href={project.github}
-                    target="_blank"
-                    rel="noreferrer"
-                  >
-                    <GitBranch size={17} /> {content.projects.source}
-                  </a>
-                )}
-
-                {project.demo && (
-                  <a
-                    href={project.demo}
-                    target="_blank"
-                    rel="noreferrer"
-                  >
-                    <ExternalLink size={17} />
-                    {content.projects.demo}
-                  </a>
-                )}
-              </div>
             </div>
           </article>
         ))}
@@ -75,7 +53,6 @@ export default function Projects() {
           <h2 className="my-4 text-4xl font-bold">{selectedProject.title}</h2>
           <p className="text-[#a5a39b]">{selectedProject.detail}</p>
           <div className="mt-5 flex flex-wrap gap-2">{selectedProject.tech.map((tech) => <span className="bg-[#22221f] px-2 py-1 text-xs" key={tech}>{tech}</span>)}</div>
-          <div className="mt-5 flex flex-wrap gap-5 text-sm text-[#ff6b3d] underline underline-offset-4">{selectedProject.github && <a href={selectedProject.github} target="_blank" rel="noreferrer"><GitBranch size={17} /> GitHub</a>}{selectedProject.demo && <a href={selectedProject.demo} target="_blank" rel="noreferrer"><ExternalLink size={17} /> Live demo</a>}</div>
         </article>
       </div>}
     </section>

@@ -44,11 +44,17 @@ export default function Skills() {
           <article className="rounded-xl border border-white/10 bg-[#151d2d] p-6 transition hover:-translate-y-1 hover:border-[#ff6b3d]/50" key={group.number}>
             <span className="font-mono text-sm font-bold tracking-[.15em] text-[#ff6b3d]">{group.number}</span>
             <h3 className="mt-5 text-xl font-bold text-[#f8fafc]">{group.title}</h3>
-            <div className="mt-5 flex flex-wrap gap-2">
-              {group.names.map((name) => (
-                <span className="rounded-full border border-white/15 px-3 py-1.5 text-sm text-[#cbd5e1]" key={name}>{name}</span>
-              ))}
-            </div>
+              <div className="mt-5 flex flex-wrap gap-3">
+                {group.names.map((name) => {
+                  const skill = skills.find((item) => item.name === name);
+
+                  return skill ? (
+                    <span className="grid size-12 place-items-center rounded-xl border border-white/15 bg-[#0d1422] p-2 transition hover:-translate-y-1 hover:border-green-300/60 hover:bg-green-400/10" key={name} title={name}>
+                      <img src={skill.icon} alt={`${name} logo`} className="size-8 object-contain" loading="lazy" />
+                    </span>
+                  ) : null;
+                })}
+              </div>
           </article>
         ))}
       </div>

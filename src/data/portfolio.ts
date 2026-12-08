@@ -45,7 +45,7 @@ export const content = {
     education: { label: "05 / PENDIDIKAN", title: "Riwayat Pendidikan", highlight: "Saya" },
     contact: { label: "06 / KONTAK", title: "Mari Terhubung bersama.", description: "Punya pertanyaan, peluang kerja sama, atau ingin berdiskusi? Silakan hubungi saya melalui email.", cta: "Kirim Email", informationTitle: "Contact Information", followTitle: "Follow Me", emailLabel: "Email", phoneLabel: "Phone", locationLabel: "Location" }
   },
-  projects: { filterAll: "All", caseStudy: "VIEW CASE STUDY ↗", source: "Source code", demo: "Live demo", modal: "CASE STUDY" },
+  projects: { filterAll: "All", caseStudy: "VIEW CASE STUDY ↗", modal: "CASE STUDY" },
   aboutHeading: ""
 };
 
@@ -98,8 +98,6 @@ export const projects = [
     image: "/WebPengingatTugas.png",
     tech: ["Adonis.js", "CSS", "JavaScript","EdgeDB"],
     status: "Dalam Pengembangan",
-    github: "https://github.com/ahmadnouvalalvino2611-alvizione/WebPengingatTugas",
-    demo: "https://web-pengingat-tugas-psi.vercel.app/"
   },
   {
     id: 2,
@@ -107,11 +105,9 @@ export const projects = [
     description:
       "Aplikasi web untuk mengelola data buku tamu.",
     detail: "Project latihan Laravel dan Blade untuk belajar mengelola input, data, serta tampilan admin sederhana.",
-    image: "",
+    image: "/WebBukuTamu.png",
     tech: ["Laravel", "Blade","PHP"],
     status: "Project Latihan",
-    github: "https://github.com/ahmadnouvalalvino2611-alvizione/TugasWebSekolah",
-    demo: ""
   },
   {
     id: 3,
@@ -122,8 +118,6 @@ export const projects = [
     image: "/GameConstruct.png",
     tech: ["Construct 3"],
     status: "Project Latihan",
-    github: "",
-    demo: ""
   }
 ];
 
