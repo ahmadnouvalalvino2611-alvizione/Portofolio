@@ -1,7 +1,7 @@
 import { hobbies } from "../data/portfolio";
 
 const hobbyDescriptions: Record<string, string> = {
-  Berlari: "Menjaga energi dan melatih konsistensi di luar depan layar.",
+  Berlari: "Menjaga energi dan melatih konsistensi di luar.",
   "Bermain Game": "Mencari inspirasi dari cara game membangun interaksi dan cerita.",
   "Bermain Sepak Bola": "Belajar kerja sama, komunikasi, dan membaca situasi dengan cepat.",
   Voli: "Aktivitas ringan yang mengajarkan ritme dan kekompakan bersama tim.",
@@ -9,23 +9,27 @@ const hobbyDescriptions: Record<string, string> = {
 
 export default function Hobbies() {
   return (
-    <section id="hobbies" className="mx-auto w-full px-6 py-16 md:px-[6vw] md:py-20">
-      <div className="mb-10 flex flex-col justify-between gap-5 md:flex-row md:items-end">
+    <section id="hobbies" className="mx-auto w-full border-t border-white/10 px-6 py-20 md:px-[6vw] md:py-28">
+      <div className="mb-14 flex flex-col justify-between gap-7 md:flex-row md:items-end">
         <div>
-          <h2 className="mt-4 font-serif text-5xl font-medium leading-none tracking-tight text-[#f8fafc] md:text-7xl">Hobi</h2>
+          <span className="font-mono text-xs tracking-[.25em] text-[#86efac]">HOBI</span>
+          <h2 className="mt-5 max-w-3xl font-serif text-5xl font-medium uppercase leading-[.9] tracking-[-.06em] text-[#f8fafc] md:text-8xl">Hobi <span className="text-[#86efac]">saya.</span></h2>
         </div>
-        <p className="max-w-md text-sm leading-6 text-[#91a0b6]"></p>
       </div>
 
-      <div className="grid gap-x-8 gap-y-10 sm:grid-cols-2 lg:grid-cols-4">
-        {hobbies.map((hobby) => (
-          <article className="hobby-card group relative py-2" key={hobby.title}>
-            <div className="mb-5 h-36 overflow-hidden rounded-xl bg-[#111d30]">
-              <img src={hobby.image} alt={hobby.title} className="h-full w-full object-cover transition duration-500 group-hover:scale-105" loading="lazy" />
+      <div className="grid border-l border-t border-white/10 sm:grid-cols-2 lg:grid-cols-4">
+        {hobbies.map((hobby, index) => (
+          <article className="hobby-card group relative overflow-hidden border-b border-r border-white/10 bg-[#0b1220]/60 transition duration-300 hover:bg-[#12251d]" key={hobby.title}>
+            <div className="relative h-64 overflow-hidden bg-[#111d30]">
+              <img src={hobby.image} alt={hobby.title} className="h-full w-full object-cover grayscale transition duration-700 group-hover:scale-110 group-hover:grayscale-0" loading="lazy" />
+              <div className="absolute inset-0 bg-gradient-to-t from-[#07101d] via-transparent to-transparent opacity-90" />
+              <span className="absolute right-5 top-5 font-mono text-xs text-[#d1fae5]">0{index + 1}</span>
+              <div className="absolute inset-x-5 bottom-5">
+                <span className="mb-3 block h-px w-10 bg-[#86efac] transition-all duration-300 group-hover:w-20" />
+                <h3 className="text-lg font-bold uppercase leading-tight tracking-wide text-white">{hobby.title}</h3>
+              </div>
             </div>
-            <span className="mb-4 block size-2 rounded-full bg-green-400 shadow-[0_0_14px_rgba(74,222,128,.65)] transition group-hover:scale-150" />
-            <h3 className="text-lg font-bold leading-tight text-[#f8fafc] transition group-hover:text-green-300">{hobby.title}</h3>
-            <p className="mt-3 text-sm leading-6 text-[#91a0b6]">{hobbyDescriptions[hobby.title]}</p>
+            <p className="min-h-24 p-5 text-sm leading-6 text-[#91a0b6]">{hobbyDescriptions[hobby.title]}</p>
           </article>
         ))}
       </div>
