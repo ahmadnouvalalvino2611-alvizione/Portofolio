@@ -1,6 +1,6 @@
 
 import { ArrowUpRight, CalendarDays, Code2, MapPin } from "lucide-react";
-import { content, hobbies, profile } from "../data/portfolio";
+import { content, profile } from "../data/portfolio";
 
 export default function Hero() {
   return (
@@ -24,7 +24,7 @@ export default function Hero() {
 
         <div className="mt-5 flex flex-wrap items-center gap-2 text-sm text-[#a5a39b]">
           <MapPin size={16} />
-          {profile.location}
+          <a href={profile.locationUrl} target="_blank" rel="noreferrer" className="transition hover:text-[#86efac]">{profile.location}</a>
           <span>•</span>
           {profile.class}
           <span>•</span>
@@ -43,16 +43,6 @@ export default function Hero() {
           </a>
         </div>
 
-        <div className="mt-8 w-full">
-          <h2 className="mb-4 font-serif text-2xl font-medium text-[#f8fafc]">Hobi Saya</h2>
-          <div className="flex flex-wrap justify-center gap-3">
-            {hobbies.map((hobby) => (
-              <span className="inline-flex items-center justify-center rounded-full border border-[#ff6b3d]/40 bg-[#151d2d] px-4 py-3 text-sm font-semibold text-[#f8fafc] transition hover:-translate-y-1 hover:border-[#ff6b3d] hover:text-[#ff6b3d]" key={hobby.title}>
-                {hobby.title}
-              </span>
-            ))}
-          </div>
-        </div>
       </div>
 
       <div className="relative w-[min(20rem,calc(100%-2rem))] shrink-0 md:w-[430px]">

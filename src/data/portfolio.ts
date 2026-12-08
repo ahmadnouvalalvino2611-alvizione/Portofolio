@@ -7,14 +7,15 @@ export const profile = {
   school: "SMK PGRI Wlingi",
   class: "XI RPL 1",
   major: "Rekayasa Perangkat Lunak",
-  location: "Indonesia, Jawa Timur, Blitar",
+  location: "Jajagan, Jugo, Kesamben, Blitar, Jawa Timur",
+  locationUrl: "https://www.google.com/maps/place/Jajagan,+Jugo,+Kec.+Kesamben,+Kabupaten+Blitar,+Jawa+Timur/@-8.1619668,112.3262245,15z/data=!3m1!4b1!4m6!3m5!1s0x2e7896752ba978e3:0xe4ef412cc59fbc20!8m2!3d-8.1646828!4d112.3367573!16s%2Fg%2F11g0gc9gyg?authuser=0&entry=ttu&g_ep=EgoyMDI2MTIwMi4wIKXMDSoASAFQAw%3D%3D",
   birthDate: "26-11-2009",
   email: "ahmadnouvalalvino2611@gmail.com", 
   phone: "087761825645",
   github: "https://github.com/ahmadnouvalalvino2611-alvizione",
   instagram: "https://www.instagram.com/",
   tiktok: "https://www.tiktok.com/@kalivaro67",
-  copyrightYear: "2026",
+  copyrightYear: "2026",  
 
   description:
     "Saya siswa Rekayasa Perangkat Lunak yang senang mengubah ide menjadi website modern, responsif, dan bermanfaat.",
@@ -43,14 +44,15 @@ export const content = {
     skills: { label: "02 / KEAHLIAN", title: "Keahlian", highlight: "Saya", description: "Teknologi yang sedang saya pelajari dan gunakan." },
     projects: { label: "03 / PROYEK TERPILIH", title: "Hal-hal yang", highlight: "pernah saya buat.", description: "Eksperimen kecil yang terus berkembang menjadi pengalaman." },
     education: { label: "04 / PENDIDIKAN", title: "Riwayat Pendidikan", highlight: "Saya" },
-    contact: { label: "05 / KONTAK", title: "Mari Terhubung bersama.", description: "Punya pertanyaan, peluang kerja sama, atau ingin berdiskusi? Silakan hubungi saya melalui email.", cta: "Kirim Email", informationTitle: "Contact Information", followTitle: "Follow Me", emailLabel: "Email", phoneLabel: "Phone", locationLabel: "Location" }
+    contact: { label: "05 / KONTAK", title: "Hubungi Saya.", description: "Punya pertanyaan, peluang kerja sama, atau ingin berdiskusi? Silakan hubungi saya melalui email.", cta: "Kirim Email", informationTitle: "Kontak Saya", followTitle: "Sosial Media Saya", emailLabel: "Email", phoneLabel: "Telepon", locationLabel: "Lokasi" }
   },
-  projects: { filterAll: "All", caseStudy: "VIEW CASE STUDY ↗", source: "Source code", demo: "Live demo", modal: "CASE STUDY" },
+  projects: { filterAll: "All", caseStudy: "VIEW CASE STUDY ↗", modal: "CASE STUDY" },
   aboutHeading: ""
 };
 
 export const navigation = [
   { label: "Home", href: "#home" },
+  { label: "Hobi", href: "#hobbies" },
   { label: "Tentang", href: "#about" },
   { label: "Keahlian", href: "#skills" },
   { label: "Proyek", href: "#projects" },
@@ -64,10 +66,10 @@ export const services = [
 ];
 
 export const hobbies = [
-  { title: "Berlari" },
-  { title: "Bermain Game" },
-  { title: "Bermain Sepak Bola" },
-  { title: "Voli" }
+  { title: "Berlari", image: "/hobby-running.jpg" },
+  { title: "Bermain Game", image: "/hobby-game.jpg" },
+  { title: "Bermain Sepak Bola", image: "/hobby-sepakbola.jpg" },
+  { title: "Voli", image: "/hobby-voli.jpg" }
 ];
 
 const devIcon = (name: string) =>
@@ -97,8 +99,6 @@ export const projects = [
     image: "/WebPengingatTugas.png",
     tech: ["Adonis.js", "CSS", "JavaScript","EdgeDB"],
     status: "Dalam Pengembangan",
-    github: "https://github.com/ahmadnouvalalvino2611-alvizione/WebPengingatTugas",
-    demo: "https://web-pengingat-tugas-psi.vercel.app/"
   },
   {
     id: 2,
@@ -106,11 +106,9 @@ export const projects = [
     description:
       "Aplikasi web untuk mengelola data buku tamu.",
     detail: "Project latihan Laravel dan Blade untuk belajar mengelola input, data, serta tampilan admin sederhana.",
-    image: "",
+    image: "/WebBukuTamu.png",
     tech: ["Laravel", "Blade","PHP"],
     status: "Project Latihan",
-    github: "https://github.com/ahmadnouvalalvino2611-alvizione/TugasWebSekolah",
-    demo: ""
   },
   {
     id: 3,
@@ -121,8 +119,6 @@ export const projects = [
     image: "/GameConstruct.png",
     tech: ["Construct 3"],
     status: "Project Latihan",
-    github: "",
-    demo: ""
   }
 ];
 
