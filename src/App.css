@@ -805,6 +805,8 @@ nav.sticky > button { flex-shrink: 0; }
 [data-theme="dark"] .about-reference-facts,
 [data-theme="dark"] .about-reference-identity {
   background: rgba(21, 21, 21, .16) !important;
+  background-image: radial-gradient(circle, rgba(246, 212, 90, .14) 1px, transparent 1px) !important;
+  background-size: 24px 24px !important;
   backdrop-filter: none;
 }
 
@@ -818,5 +820,7 @@ nav.sticky > button { flex-shrink: 0; }
 [data-theme="light"] .about-reference-facts,
 [data-theme="light"] .about-reference-identity {
   background: rgba(255, 255, 255, .2) !important;
+  background-image: radial-gradient(circle, rgba(23, 32, 51, .12) 1px, transparent 1px) !important;
+  background-size: 24px 24px !important;
   backdrop-filter: none;
 }
