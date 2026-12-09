@@ -1,7 +1,7 @@
 
 import { useEffect, useState } from "react";
 import { Menu, Moon, Sun, X } from "lucide-react";
-import { navigation, profile } from "../data/portfolio";
+import { navigation } from "../data/portfolio";
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
@@ -19,10 +19,7 @@ export default function Navbar() {
         className="mr-auto flex items-center gap-3"
         onClick={() => setIsOpen(false)}
       >
-        <span className="text-lg font-bold tracking-tight text-[#f8fafc]">{profile.firstName}<span className="text-[#f6d45a]">.</span></span>
-        <span className="flex flex-col leading-tight">
-          <small className="hidden text-[10px] text-[#a5a39b] sm:block">{profile.major} · {profile.school}</small>
-        </span>
+        <span className="text-lg font-bold tracking-tight text-[#f8fafc]">Web Portofolio</span>
       </a>
 
       <button
