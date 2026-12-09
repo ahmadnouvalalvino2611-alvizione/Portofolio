@@ -84,8 +84,8 @@ export const skills = [
   { name: "Adonis.js", category: "Backend", level: "Learning", icon: devIcon("adonisjs") },
   { name: "PHP", category: "Backend", level: "Learning", icon: devIcon("php") },
   { name: "Laravel", category: "Backend", level: "Learning", icon: devIcon("laravel") },
-  { name: "MySQL", category: "Database", level: "Learning", icon: devIcon("mysql") },
-  { name: "Python", category: "Programming", level: "Learning", icon: devIcon("python") },
+  { name: "MySQL", category: "Backend", level: "Learning", icon: devIcon("mysql") },
+  { name: "Python", category: "Tools", level: "Learning", icon: devIcon("python") },
   { name: "Git", category: "Tools", level: "Learning", icon: devIcon("git") }
 ];
 
