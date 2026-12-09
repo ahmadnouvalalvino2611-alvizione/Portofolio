@@ -1,4 +1,4 @@
-import { ArrowUpRight, CalendarDays, MapPin } from "lucide-react";
+import { CalendarDays, MapPin } from "lucide-react";
 import { content, profile } from "../data/portfolio";
 
 export default function About() {
@@ -23,13 +23,12 @@ export default function About() {
             <p>Portofolio ini mencatat perjalanan belajar, proyek yang pernah dibuat, dan kemampuan yang sedang saya kembangkan.</p>
           </article>
           <div className="about-reference-facts" aria-label="Informasi pribadi">
-            <a href={profile.locationUrl} target="_blank" rel="noreferrer"><span>ALAMAT</span><strong><MapPin size={15} /> {profile.location.split(",")[0]}</strong><b>01</b></a>
-            <div><span>SAAT INI</span><strong>{profile.class} · {profile.school}</strong><b>02</b></div>
-            <div><span>LAHIR</span><strong><CalendarDays size={15} /> {profile.birthDate}</strong><b>03</b></div>
+            <a href={profile.locationUrl} target="_blank" rel="noreferrer"><span>ALAMAT</span><strong><MapPin size={15} /> {profile.location.split(",")[0]}</strong></a>
+            <div><span>SAAT INI</span><strong>{profile.class} · {profile.school}</strong></div>
+            <div><span>LAHIR</span><strong><CalendarDays size={15} /> {profile.birthDate}</strong></div>
           </div>
           <div className="about-reference-identity">
             <div><h3>{profile.name}</h3><p>{profile.description}</p></div>
-            <div className="about-reference-location"><MapPin size={15} /> Blitar, Indonesia <ArrowUpRight size={15} /></div>
           </div>
         </div>
       </div>
