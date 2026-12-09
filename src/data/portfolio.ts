@@ -23,7 +23,21 @@ export const profile = {
   about: [
     "Saya Ahmad Nouval Alvino, siswa kelas XI Rekayasa Perangkat Lunak di SMK PGRI Wlingi. Saya memiliki ketertarikan dalam pengembangan aplikasi web, khususnya frontend dan backend development.",
     "Saya telah mempelajari HTML, CSS, JavaScript, TypeScript, PHP, Laravel, React, dan database MySQL. Melalui berbagai proyek pribadi dan tugas pembelajaran, saya terus mengembangkan kemampuan dalam membangun aplikasi web yang responsif, fungsional, dan mudah digunakan."
-  ]
+  ],
+  aboutIntroduction: "Hello! I'm Ahmad Nouval Alvino, a Software Engineering student with a strong interest in web development and technology. I enjoy learning new technologies, building websites, and turning ideas into functional digital experiences.",
+  journey: [
+    { label: "Started Learning", title: "HTML & CSS basics", description: "Mengenal dasar-dasar struktur halaman dan styling untuk membangun tampilan web." },
+    { label: "Web Development", title: "Building websites", description: "Mulai membuat dan mengembangkan website melalui tugas sekolah serta proyek mandiri." },
+    { label: "Backend Development", title: "Laravel & databases", description: "Mempelajari Laravel, routing, template, dan pengelolaan database untuk aplikasi web." },
+    { label: "Continuous Learning", title: "Exploring new ideas", description: "Terus meningkatkan kemampuan melalui proyek dan eksplorasi teknologi baru." }
+  ],
+  technicalInterests: [
+    { title: "Frontend Development", description: "Membuat antarmuka web yang responsif, jelas, dan mudah digunakan.", status: "Currently learning" },
+    { title: "Backend Development", description: "Memahami logika aplikasi, routing, dan proses data di balik layar.", status: "Currently learning" },
+    { title: "Database Management", description: "Menyusun dan mengelola data agar aplikasi tetap terorganisir.", status: "Familiar" },
+    { title: "UI/UX Design", description: "Mengeksplorasi hierarki visual dan pengalaman pengguna yang lebih baik.", status: "Exploring" }
+  ],
+  vision: "My goal is to become a professional Web Developer, continuously improve my technical skills, and create meaningful digital solutions that can make a positive impact."
 };
 
 export const content = {
