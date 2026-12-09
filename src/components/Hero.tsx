@@ -1,8 +1,11 @@
 
 import { ArrowUpRight, CalendarDays, Code2, MapPin } from "lucide-react";
 import { content, profile } from "../data/portfolio";
+import HeroEditorial from "./HeroEditorial";
 
 export default function Hero() {
+  if (typeof window !== "undefined") return <HeroEditorial />;
+
   return (
     <section id="home" className="mx-auto flex min-h-0 w-full flex-col-reverse items-center justify-between gap-12 border-b border-white/10 px-6 py-16 md:flex-row md:gap-16 md:px-[8vw] md:py-20">
       <div className="max-w-2xl flex-1">

@@ -12,7 +12,7 @@ export default function Projects() {
   return (
     <section id="projects" className="mx-auto w-full px-6 py-16 md:px-[6vw] md:py-20">
       <div className="mb-12 text-left">
-        <span className="font-mono text-xs tracking-[.2em] text-[#a5a39b]">{content.sections.projects.label}</span>
+        <span className="font-mono text-xs tracking-[.2em] text-[#ff6b3d]">{content.sections.projects.label}</span>
         <h2 className="mt-4 font-serif text-5xl font-medium leading-none tracking-tight md:text-7xl">Hal-hal yang<br /><span className="text-[#ff6b3d]">pernah saya buat.</span></h2>
         <p className="mt-4 text-[#a5a39b]">{content.sections.projects.description}</p>
       </div>
@@ -49,6 +49,9 @@ export default function Projects() {
       {selectedProject && <div className="fixed inset-0 z-50 grid place-items-center bg-black/70 p-5" role="presentation" onClick={() => setSelectedId(null)}>
         <article className="relative w-full max-w-xl border border-[#f1f0eb] bg-[#080d1c] p-8 shadow-[10px_10px_0_#ff6b3d]" role="dialog" aria-modal="true" aria-label={selectedProject.title} onClick={(event) => event.stopPropagation()}>
           <button type="button" className="absolute right-4 top-4 text-[#f1f0eb]" onClick={() => setSelectedId(null)} aria-label="Tutup detail"><X size={20} /></button>
+          {selectedProject.image && <div className="-mx-8 -mt-8 mb-6 flex h-56 w-[calc(100%+4rem)] items-center justify-center overflow-hidden bg-black sm:h-64">
+            <img src={selectedProject.image} alt={`Pratinjau ${selectedProject.title}`} className="h-full w-full object-contain" />
+          </div>}
           <span className="font-mono text-xs tracking-[.2em] text-[#a5a39b]">{content.projects.modal} / {selectedProject.status}</span>
           <h2 className="my-4 text-4xl font-bold">{selectedProject.title}</h2>
           <p className="text-[#a5a39b]">{selectedProject.detail}</p>
