@@ -1,4 +1,4 @@
-import { Mail, MapPin, Music2 } from "lucide-react";
+import { Mail, MapPin, Music2, Phone } from "lucide-react";
 import { content, profile } from "../data/portfolio";
 
 function GithubMark() {
@@ -24,6 +24,10 @@ export default function Contact() {
             <a href={`mailto:${profile.email}`} className="flex items-center gap-4 rounded-xl transition hover:text-[#ff6b3d]">
               <span className="grid size-12 shrink-0 place-items-center rounded border border-[#f6d45a]/35 bg-[#f6d45a]/10 text-[#f6d45a]"><Mail size={21} /></span>
               <span className="min-w-0 text-left"><strong className="block text-sm font-normal text-[#a5a39b]">{content.sections.contact.emailLabel}</strong><span className="block break-all text-sm text-[#f8fafc]">{profile.email}</span></span>
+            </a>
+            <a href="https://wa.me/6287761825645" target="_blank" rel="noreferrer" className="flex items-center gap-4 rounded-xl transition hover:text-[#ff6b3d]">
+              <span className="grid size-12 shrink-0 place-items-center rounded border border-[#f6d45a]/35 bg-[#f6d45a]/10 text-[#f6d45a]"><Phone size={21} /></span>
+              <span className="min-w-0 text-left"><strong className="block text-sm font-normal text-[#a5a39b]">WhatsApp</strong><span className="block text-sm text-[#f8fafc]">087761825645</span></span>
             </a>
             <a href={profile.locationUrl} target="_blank" rel="noreferrer" className="flex items-center gap-4 rounded-xl transition hover:text-[#ff6b3d]">
               <span className="grid size-12 shrink-0 place-items-center rounded border border-[#f6d45a]/35 bg-[#f6d45a]/10 text-[#f6d45a]"><MapPin size={21} /></span>

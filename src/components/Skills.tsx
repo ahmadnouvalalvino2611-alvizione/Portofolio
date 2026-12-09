@@ -39,28 +39,29 @@ export default function Skills() {
         </div>
       </div>
 
-      <div className="space-y-10">
+      <div className="grid gap-4 lg:grid-cols-3">
         {skillGroups.map((group) => (
-          <div key={group.title}>
-            <div className="mb-4 flex flex-col gap-2 md:flex-row md:items-end md:justify-between">
+          <article className="skills-group-card" key={group.title}>
+            <div className="mb-5">
               <div>
                 <p className="font-mono text-xs tracking-[.2em] text-[#ff6b3d]">{group.number} / {group.title}</p>
                 <h3 className="mt-2 text-2xl font-medium text-white">{group.title}</h3>
               </div>
-              <p className="max-w-md text-sm text-[#91a0b6]">{group.description}</p>
+              <p className="mt-2 text-sm leading-6 text-[#91a0b6]">{group.description}</p>
             </div>
-            <div className="grid grid-cols-2 gap-3 md:grid-cols-3 lg:grid-cols-5">
+            <div className="skills-items">
               {skills.filter((skill) => skill.category === group.category).map((skill) => (
-                <article className="group flex min-h-48 flex-col justify-end border border-[#292929] bg-[#151515] p-5 transition duration-300 hover:-translate-y-1 hover:border-[#f6d45a]" key={skill.name}>
-                  <div className="flex flex-1 items-center justify-center">
-                    <img src={skill.icon} alt={`${skill.name} logo`} className="size-14 object-contain transition duration-300 group-hover:scale-110" loading="lazy" />
+                <div className="skills-item group" key={skill.name}>
+                  <div className="flex size-9 shrink-0 items-center justify-center">
+                    <img src={skill.icon} alt={`${skill.name} logo`} className="size-8 object-contain transition duration-300 group-hover:scale-110" loading="lazy" />
                   </div>
-                  <h4 className="mt-5 text-center text-sm font-medium text-white">{skill.name}</h4>
-                  <p className="mt-2 text-center font-mono text-[10px] uppercase tracking-wider text-[#a3a3a3]">{skill.level}</p>
-                </article>
+                  <div className="min-w-0">
+                    <h4 className="text-xs font-medium text-white">{skill.name}</h4>
+                  </div>
+                </div>
               ))}
             </div>
-          </div>
+          </article>
         ))}
       </div>
     </section>
