@@ -715,6 +715,28 @@ nav.sticky > button { flex-shrink: 0; }
 [data-theme="light"] #home.hero-editorial .hero-editorial__stats div:hover { background: #ffffff; border-color: #c99700; }
 [data-theme="light"] #home.hero-editorial .hero-editorial__stats strong { color: #9a7000; }
 [data-theme="light"] #home.hero-editorial .hero-editorial__stats span { color: #526074; }
+[data-theme="dark"] #hobbies article,
+[data-theme="dark"] #about .about-reference-photo,
+[data-theme="dark"] #education article,
+[data-theme="dark"] #education > div:last-child,
+[data-theme="dark"] #skills .skills-group-card,
+[data-theme="dark"] #projects article,
+[data-theme="dark"] #projects article > div:last-child,
+[data-theme="dark"] #contact > div > div,
+[data-theme="dark"] .about-reference-card,
+[data-theme="dark"] .about-reference-facts,
+[data-theme="dark"] .about-reference-identity { background: rgba(21,21,21,.78) !important; backdrop-filter: blur(3px); }
+[data-theme="light"] #hobbies article,
+[data-theme="light"] #about .about-reference-photo,
+[data-theme="light"] #education article,
+[data-theme="light"] #education > div:last-child,
+[data-theme="light"] #skills .skills-group-card,
+[data-theme="light"] #projects article,
+[data-theme="light"] #projects article > div:last-child,
+[data-theme="light"] #contact > div > div,
+[data-theme="light"] .about-reference-card,
+[data-theme="light"] .about-reference-facts,
+[data-theme="light"] .about-reference-identity { background: rgba(255,255,255,.78) !important; backdrop-filter: blur(3px); }
 [data-theme="light"] .about-reference-facts,
 [data-theme="light"] .about-reference-facts > * { border-color: #d6d9de; }
 [data-theme="light"] .about-reference-facts strong svg { color: #9a7000; }
@@ -770,4 +792,31 @@ nav.sticky > button { flex-shrink: 0; }
 @media (max-width: 650px) {
   #home.hero-editorial .hero-editorial__portrait-wrap { justify-content: center; }
   #home.hero-editorial .hero-editorial__portrait { width: min(260px, 78vw); max-width: 260px; }
+}
+
+/* Keep the dot grid visible through softly transparent card surfaces in both themes. */
+[data-theme="dark"] #hobbies article,
+[data-theme="dark"] #about .about-reference-photo,
+[data-theme="dark"] #education article,
+[data-theme="dark"] #skills .skills-group-card,
+[data-theme="dark"] #projects article > div:last-child,
+[data-theme="dark"] #contact > div > div,
+[data-theme="dark"] .about-reference-card,
+[data-theme="dark"] .about-reference-facts,
+[data-theme="dark"] .about-reference-identity {
+  background: rgba(21, 21, 21, .16) !important;
+  backdrop-filter: none;
+}
+
+[data-theme="light"] #hobbies article,
+[data-theme="light"] #about .about-reference-photo,
+[data-theme="light"] #education article,
+[data-theme="light"] #skills .skills-group-card,
+[data-theme="light"] #projects article > div:last-child,
+[data-theme="light"] #contact > div > div,
+[data-theme="light"] .about-reference-card,
+[data-theme="light"] .about-reference-facts,
+[data-theme="light"] .about-reference-identity {
+  background: rgba(255, 255, 255, .2) !important;
+  backdrop-filter: none;
 }
