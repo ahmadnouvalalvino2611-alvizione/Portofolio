@@ -711,6 +711,10 @@ nav.sticky > button { flex-shrink: 0; }
 [data-theme="light"] .about-reference-card p,
 [data-theme="light"] .about-reference-identity p { color: #526074 !important; }
 [data-theme="light"] #hobbies, [data-theme="light"] #about, [data-theme="light"] #skills, [data-theme="light"] #projects, [data-theme="light"] #education, [data-theme="light"] #contact { background-image: radial-gradient(circle, rgba(23,32,51,.12) 1px, transparent 1px); }
+[data-theme="light"] #home.hero-editorial .hero-editorial__stats div { background: #ffffff; border-color: #d6d9de; }
+[data-theme="light"] #home.hero-editorial .hero-editorial__stats div:hover { background: #ffffff; border-color: #c99700; }
+[data-theme="light"] #home.hero-editorial .hero-editorial__stats strong { color: #9a7000; }
+[data-theme="light"] #home.hero-editorial .hero-editorial__stats span { color: #526074; }
 [data-theme="light"] .about-reference-facts,
 [data-theme="light"] .about-reference-facts > * { border-color: #d6d9de; }
 [data-theme="light"] .about-reference-facts strong svg { color: #9a7000; }
