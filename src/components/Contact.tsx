@@ -1,4 +1,4 @@
-import { Mail, MapPin, Phone } from "lucide-react";
+import { Mail, MapPin, Music2 } from "lucide-react";
 import { content, profile } from "../data/portfolio";
 
 function GithubMark() {
@@ -13,34 +13,40 @@ export default function Contact() {
   return (
     <section id="contact" className="mx-auto w-full px-6 py-16 md:px-[6vw] md:py-20">
       <div className="mb-8 text-left">
-        <span className="font-mono text-xs tracking-[.2em] text-[#a5a39b]">{content.sections.contact.label}</span>
+        <span className="font-mono text-xs tracking-[.2em] text-[#ff6b3d]">{content.sections.contact.label}</span>
         <h2 className="mt-4 font-serif text-5xl font-medium tracking-tight md:text-7xl">{content.sections.contact.title}</h2>
       </div>
 
       <div className="grid gap-6 lg:grid-cols-[1.1fr_0.9fr]">
-        <div className="rounded-2xl border border-white/10 bg-[#151d2d] p-8 md:p-10">
+        <div className="rounded border border-[#292929] bg-[#151515] p-8 md:p-10">
           <h3 className="mb-8 text-2xl font-bold text-[#f8fafc]">{content.sections.contact.informationTitle}</h3>
           <div className="space-y-6">
             <a href={`mailto:${profile.email}`} className="flex items-center gap-4 rounded-xl transition hover:text-[#ff6b3d]">
-              <span className="grid size-12 shrink-0 place-items-center rounded-xl border border-cyan-400/30 bg-cyan-400/10 text-cyan-300"><Mail size={21} /></span>
-              <span><strong className="block text-sm font-normal text-[#a5a39b]">{content.sections.contact.emailLabel}</strong><span className="text-sm text-[#f8fafc]">{profile.email}</span></span>
+              <span className="grid size-12 shrink-0 place-items-center rounded border border-[#f6d45a]/35 bg-[#f6d45a]/10 text-[#f6d45a]"><Mail size={21} /></span>
+              <span className="min-w-0 text-left"><strong className="block text-sm font-normal text-[#a5a39b]">{content.sections.contact.emailLabel}</strong><span className="block break-all text-sm text-[#f8fafc]">{profile.email}</span></span>
             </a>
-            <a href={`https://wa.me/62${profile.phone.slice(1)}`} target="_blank" rel="noreferrer" className="flex items-center gap-4 rounded-xl transition hover:text-[#ff6b3d]">
-              <span className="grid size-12 shrink-0 place-items-center rounded-xl border border-cyan-400/30 bg-cyan-400/10 text-cyan-300"><Phone size={21} /></span>
-              <span><strong className="block text-sm font-normal text-[#a5a39b]">{content.sections.contact.phoneLabel}</strong><span className="text-sm text-[#f8fafc]">{profile.phone}</span></span>
+            <a href={profile.locationUrl} target="_blank" rel="noreferrer" className="flex items-center gap-4 rounded-xl transition hover:text-[#ff6b3d]">
+              <span className="grid size-12 shrink-0 place-items-center rounded border border-[#f6d45a]/35 bg-[#f6d45a]/10 text-[#f6d45a]"><MapPin size={21} /></span>
+              <span className="min-w-0 text-left"><strong className="block text-sm font-normal text-[#a3a3a3]">{content.sections.contact.locationLabel}</strong><span className="break-words text-sm text-[#f5f5f5]">{profile.shortLocation}</span></span>
             </a>
-            <div className="flex items-center gap-4">
-              <span className="grid size-12 shrink-0 place-items-center rounded-xl border border-cyan-400/30 bg-cyan-400/10 text-cyan-300"><MapPin size={21} /></span>
-              <span><strong className="block text-sm font-normal text-[#a5a39b]">{content.sections.contact.locationLabel}</strong><span className="text-sm text-[#f8fafc]">{profile.location}</span></span>
-            </div>
           </div>
         </div>
 
-        <div className="rounded-2xl border border-white/10 bg-[#151d2d] p-8 md:p-10">
+        <div className="rounded border border-[#292929] bg-[#151515] p-8 md:p-10">
           <h3 className="mb-8 text-2xl font-bold text-[#f8fafc]">{content.sections.contact.followTitle}</h3>
-          <div className="flex gap-4">
-            <a href={profile.github} target="_blank" rel="noreferrer" aria-label="GitHub" className="grid size-12 place-items-center rounded-xl border border-white/10 bg-[#202a3a] text-[#a5a39b] transition hover:border-[#ff6b3d] hover:text-[#ff6b3d]"><GithubMark /></a>
-            <a href={profile.instagram} target="_blank" rel="noreferrer" aria-label="Instagram" className="grid size-12 place-items-center rounded-xl border border-white/10 bg-[#202a3a] text-[#a5a39b] transition hover:border-[#ff6b3d] hover:text-[#ff6b3d]"><InstagramMark /></a>
+          <div className="space-y-6">
+            <a href={profile.github} target="_blank" rel="noreferrer" aria-label="GitHub" className="flex items-center gap-4 rounded-xl transition hover:text-[#ff6b3d]">
+              <span className="grid size-12 shrink-0 place-items-center rounded border border-[#f6d45a]/35 bg-[#f6d45a]/10 text-[#f6d45a]"><GithubMark /></span>
+              <span className="text-left"><strong className="block text-sm font-normal text-[#a5a39b]">GitHub</strong><span className="text-sm text-[#f8fafc]">ahmadnouvalalvino-alvizione</span></span>
+            </a>
+            <a href={profile.instagram} target="_blank" rel="noreferrer" aria-label="Instagram" className="flex items-center gap-4 rounded-xl transition hover:text-[#ff6b3d]">
+              <span className="grid size-12 shrink-0 place-items-center rounded border border-[#f6d45a]/35 bg-[#f6d45a]/10 text-[#f6d45a]"><InstagramMark /></span>
+              <span className="text-left"><strong className="block text-sm font-normal text-[#a3a3a3]">Instagram</strong><span className="text-sm text-[#f5f5f5]">Lihat profil Instagram</span></span>
+            </a>
+            <a href={profile.tiktok} target="_blank" rel="noreferrer" aria-label="TikTok" className="flex items-center gap-4 rounded-xl transition hover:text-[#ff6b3d]">
+              <span className="grid size-12 shrink-0 place-items-center rounded border border-[#f6d45a]/35 bg-[#f6d45a]/10 text-[#f6d45a]"><Music2 size={21} /></span>
+              <span className="text-left"><strong className="block text-sm font-normal text-[#a5a39b]">TikTok</strong><span className="text-sm text-[#f8fafc]">@kalivaro67</span></span>
+            </a>
           </div>
         </div>
       </div>
