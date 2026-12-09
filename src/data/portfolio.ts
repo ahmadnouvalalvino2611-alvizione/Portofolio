@@ -96,6 +96,7 @@ export const skills = [
   { name: "JavaScript", category: "Frontend", level: "Currently Learning", icon: devIcon("javascript") },
   { name: "TypeScript", category: "Frontend", level: "Currently Learning", icon: devIcon("typescript") },
   { name: "React", category: "Frontend", level: "Currently Learning", icon: devIcon("react") },
+  { name: "Tailwind CSS", category: "Frontend", level: "Currently Learning", icon: devIcon("tailwindcss") },
   { name: "Adonis.js", category: "Backend", level: "Currently Learning", icon: devIcon("adonisjs") },
   { name: "PHP", category: "Backend", level: "Intermediate", icon: devIcon("php") },
   { name: "Laravel", category: "Backend", level: "Currently Learning", icon: devIcon("laravel") },
@@ -103,7 +104,8 @@ export const skills = [
   { name: "Git", category: "Tools", level: "Intermediate", icon: devIcon("git") },
   { name: "GitHub", category: "Tools", level: "Familiar", icon: devIcon("github") },
   { name: "Visual Studio Code", category: "Tools", level: "Intermediate", icon: devIcon("vscode") },
-  { name: "Vercel", category: "Tools", level: "Familiar", icon: devIcon("vercel") }
+  { name: "Vercel", category: "Tools", level: "Familiar", icon: devIcon("vercel") },
+  { name: "Vite", category: "Tools", level: "Currently Learning", icon: devIcon("vite") }
 ];
 
 export const projects = [

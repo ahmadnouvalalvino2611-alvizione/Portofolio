@@ -1,7 +1,45 @@
+import { useEffect, useState } from "react";
 import { ArrowDownRight, CalendarDays, MapPin } from "lucide-react";
 import { content, hobbies, profile, projects, skills } from "../data/portfolio";
 
 export default function HeroEditorial() {
+  const typewriterText = `${profile.role} — ${content.hero.tagline}`;
+  const [typedText, setTypedText] = useState("");
+  useEffect(() => {
+    const typewriterPhrases = [
+      content.hero.tagline,
+      "membangun web yang responsif.",
+      "terus belajar teknologi baru."
+    ];
+    let phraseIndex = 0;
+    let characterIndex = 0;
+    let isDeleting = false;
+    let timer: number;
+    const typeNextCharacter = () => {
+      const phrase = typewriterPhrases[phraseIndex];
+      characterIndex += isDeleting ? -1 : 1;
+      setTypedText(phrase.slice(0, characterIndex));
+
+      if (!isDeleting && characterIndex === phrase.length) {
+        isDeleting = true;
+        timer = window.setTimeout(typeNextCharacter, 1500);
+        return;
+      }
+
+      if (isDeleting && characterIndex === 0) {
+        isDeleting = false;
+        phraseIndex = (phraseIndex + 1) % typewriterPhrases.length;
+        timer = window.setTimeout(typeNextCharacter, 320);
+        return;
+      }
+
+      timer = window.setTimeout(typeNextCharacter, isDeleting ? 28 : 55);
+    };
+
+    timer = window.setTimeout(typeNextCharacter, 250);
+    return () => window.clearTimeout(timer);
+  }, []);
+
   return (
     <section id="home" className="hero-editorial">
       <div className="hero-editorial__intro">
@@ -9,6 +47,7 @@ export default function HeroEditorial() {
         <span className="hero-editorial__status"><i /> {content.hero.availability}</span>
         <p className="hero-editorial__greeting">{content.hero.greeting}</p>
         <h1>{profile.firstName}<br /><em>{profile.lastName}.</em></h1>
+        <p className="hero-editorial__role hero-editorial__role--typewriter" aria-label={typewriterText}>{profile.role} <span>—</span> {typedText}<span className="hero-editorial__typewriter-cursor" aria-hidden="true" /></p>
         <p className="hero-editorial__role">{profile.role} <span>—</span> {content.hero.tagline}</p>
         <p className="hero-editorial__description">{profile.description}</p>
         <div className="hero-editorial__actions">
