@@ -420,6 +420,9 @@ footer { background: #090909; border-color: rgba(255,255,255,.14); }
 [data-theme="light"] #hobbies article, [data-theme="light"] #skills article, [data-theme="light"] #projects article, [data-theme="light"] #contact > div > div { background: #fff; border-color: rgba(15,23,42,.16); }
 [data-theme="light"] #hobbies article h3, [data-theme="light"] #skills h3, [data-theme="light"] #projects h3, [data-theme="light"] #education h3, [data-theme="light"] #contact h3 { color: #172033; }
 [data-theme="light"] #hobbies article p, [data-theme="light"] #skills p, [data-theme="light"] #projects p, [data-theme="light"] #about p, [data-theme="light"] #education p, [data-theme="light"] #contact strong { color: #526074; }
+[data-theme="light"] #projects button { color: #526074; border-color: #d6d9de; }
+[data-theme="light"] #projects button:hover,
+[data-theme="light"] #projects button[class*="bg-\[\#ff6b3d\]"] { background: #f6d45a; border-color: #c99700; color: #172033; }
 [data-theme="light"] footer { background: #e8ebe5; color: #526074; border-color: rgba(15,23,42,.14); }
 
 /* Full-width sections, matching the Hero canvas. */
@@ -474,6 +477,21 @@ nav.sticky > button { color: var(--portfolio-gold); }
 #hobbies .hobby-card > p, #skills p, #projects p, #about p, #education p, #contact strong { color: var(--portfolio-muted); }
 #skills article img, .tech-marquee__item img { filter: grayscale(1) brightness(1.7); }
 #skills article:hover { background: #1b1b1b; }
+#skills article { min-height: 120px; }
+.skills-group-card { border: 1px solid var(--portfolio-border); border-radius: 14px; background: var(--portfolio-panel); padding: 20px; transition: border-color .3s ease, transform .3s ease; }
+.skills-group-card:hover { border-color: var(--portfolio-gold); transform: translateY(-3px); }
+.skills-items { display: grid; gap: 8px; }
+.skills-item { display: flex; align-items: center; gap: 10px; border-top: 1px solid var(--portfolio-border); padding: 10px 0; }
+.skills-item img { filter: grayscale(1) brightness(1.7); }
+[data-theme="light"] .skills-group-card { background: #ffffff; border-color: #d6d9de; }
+[data-theme="light"] .skills-group-card h3,
+[data-theme="light"] .skills-item h4 { color: #172033 !important; }
+[data-theme="light"] .skills-group-card p,
+[data-theme="light"] .skills-item p { color: #526074 !important; }
+[data-theme="light"] .skills-item { border-color: #d6d9de; }
+[data-theme="light"] #skills .skills-group-card:hover { background: #ffffff; border-color: #c99700; }
+[data-theme="light"] .skills-item img { filter: grayscale(.8) brightness(.72); }
+[data-theme="light"] #skills .skills-group-card:hover .skills-item img { filter: grayscale(0) brightness(1); }
 #projects article > div:first-child, #projects article > div:last-child { background: var(--portfolio-panel) !important; }
 #projects article > div:first-child { background: #0c0c0c !important; }
 #projects article span { border-radius: 2px; }
@@ -645,7 +663,7 @@ nav.sticky > button { flex-shrink: 0; }
 [data-theme="dark"] #projects article { border-radius: 14px; box-shadow: 0 16px 40px rgba(0,0,0,.2); }
 [data-theme="dark"] #projects article > div:first-child { border-bottom: 1px solid rgba(255,255,255,.08); }
 [data-theme="dark"] #projects article > div:last-child { min-height: 250px; }
-[data-theme="dark"] #education > div { border-radius: 14px; background: #111; overflow: hidden; }
+[data-theme="dark"] #education > div:last-child { border-radius: 14px; background: #111; overflow: hidden; }
 [data-theme="dark"] #education article { min-height: 220px; padding: 32px 22px; }
 [data-theme="dark"] #education article + article { border-left: 1px solid var(--portfolio-border); }
 [data-theme="dark"] #contact > div > div { border-radius: 14px; box-shadow: 0 16px 40px rgba(0,0,0,.18); }

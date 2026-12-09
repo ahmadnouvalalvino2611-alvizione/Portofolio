@@ -1,4 +1,4 @@
-import { ArrowDownRight, ArrowUpRight, CalendarDays, Code2, MapPin } from "lucide-react";
+import { ArrowDownRight, CalendarDays, MapPin } from "lucide-react";
 import { content, hobbies, profile, projects, skills } from "../data/portfolio";
 
 export default function HeroEditorial() {
@@ -13,17 +13,12 @@ export default function HeroEditorial() {
         <p className="hero-editorial__description">{profile.description}</p>
         <div className="hero-editorial__actions">
           <a href="#projects" className="editorial-button editorial-button--solid">{content.hero.projectsCta}<ArrowDownRight size={18} /></a>
-          <a href={profile.github} target="_blank" rel="noreferrer" className="editorial-button editorial-button--text"><Code2 size={17} /> GitHub <ArrowUpRight size={16} /></a>
+          <a href="#contact" className="editorial-button editorial-button--text">Hubungi Saya <ArrowDownRight size={16} /></a>
         </div>
         <div className="hero-editorial__stats" aria-label="Ringkasan portofolio">
           <div><strong>{projects.length}</strong><span>Proyek</span></div>
           <div><strong>{skills.length}</strong><span>Teknologi</span></div>
           <div><strong>{hobbies.length}</strong><span>Hobi</span></div>
-        </div>
-        <div className="hero-editorial__socials">
-          <a href={profile.github} target="_blank" rel="noreferrer">GitHub <ArrowUpRight size={13} /></a>
-          <a href={profile.instagram} target="_blank" rel="noreferrer">Instagram <ArrowUpRight size={13} /></a>
-          <a href={profile.tiktok} target="_blank" rel="noreferrer">TikTok <ArrowUpRight size={13} /></a>
         </div>
       </div>
       <div className="hero-editorial__visual-column">
