@@ -468,6 +468,7 @@ nav.sticky > button { color: var(--portfolio-gold); }
 #about .about-card { max-width: 900px; border: 1px solid var(--portfolio-border); border-radius: 4px; background: var(--portfolio-panel); padding: clamp(1.5rem, 4vw, 3rem); }
 #about .about-card p + p { margin-top: 1.25rem; }
 #hobbies article, #skills article, #projects article, #contact > div > div { border-color: var(--portfolio-border); background: var(--portfolio-panel); }
+#hobbies article, #hobbies figure { border-radius: 0; }
 #hobbies article:hover, #skills article:hover, #projects article:hover { border-color: var(--portfolio-gold); }
 #hobbies article:hover { transform: translateY(-4px); }
 #hobbies .hobby-card:hover { background: var(--portfolio-panel); }
@@ -666,7 +667,8 @@ nav.sticky > button { flex-shrink: 0; }
 [data-theme="dark"] .tech-marquee { background: #111; box-shadow: inset 0 -1px 0 rgba(246,212,90,.12); }
 [data-theme="dark"] #hobbies, [data-theme="dark"] #about, [data-theme="dark"] #skills, [data-theme="dark"] #projects, [data-theme="dark"] #education, [data-theme="dark"] #contact { position: relative; }
 [data-theme="dark"] #hobbies::before, [data-theme="dark"] #about::before, [data-theme="dark"] #skills::before, [data-theme="dark"] #projects::before, [data-theme="dark"] #education::before, [data-theme="dark"] #contact::before { position: absolute; top: 0; left: clamp(24px, 8vw, 140px); width: 54px; height: 1px; content: ""; background: var(--portfolio-gold); opacity: .75; }
-[data-theme="dark"] #hobbies article { border-radius: 14px; box-shadow: 0 16px 40px rgba(0,0,0,.16); }
+[data-theme="dark"] #hobbies article { border-radius: 0; box-shadow: 0 16px 40px rgba(0,0,0,.16); }
+[data-theme="dark"] #hobbies figure { border-radius: 0; }
 [data-theme="dark"] #hobbies article:hover { box-shadow: 0 20px 44px rgba(0,0,0,.3), 0 0 0 1px rgba(246,212,90,.12); }
 [data-theme="dark"] #skills article { border-radius: 14px; box-shadow: 0 12px 30px rgba(0,0,0,.16); }
 [data-theme="dark"] #skills article img { opacity: .84; transition: filter .3s ease, opacity .3s ease, transform .3s ease; }
