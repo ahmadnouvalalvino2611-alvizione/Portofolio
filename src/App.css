@@ -457,6 +457,7 @@ nav.sticky > div a:hover { background: var(--portfolio-gold); color: var(--portf
 nav.sticky > button { color: var(--portfolio-gold); }
 #home, #hobbies, #about, #skills, #projects, #education, #contact { border-color: var(--portfolio-border); }
 #home { background-image: linear-gradient(rgba(255,255,255,.045) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.045) 1px, transparent 1px); }
+#hobbies, #about, #skills, #projects, #education, #contact { background-image: radial-gradient(circle, rgba(246,212,90,.14) 1px, transparent 1px); background-size: 24px 24px; }
 #home.hero-editorial h1 em, #home.hero-editorial .hero-editorial__role span, #home.hero-editorial .hero-editorial__detail-label, #home.hero-editorial .hero-editorial__detail-number, #home.hero-editorial .hero-editorial__portrait-label { color: var(--portfolio-gold) !important; }
 #home.hero-editorial .hero-editorial__eyebrow-line, #home.hero-editorial .hero-editorial__status i { background: var(--portfolio-gold); }
 #home.hero-editorial .hero-editorial__status { border-color: rgba(246,212,90,.45); }
@@ -544,8 +545,39 @@ footer { background: var(--portfolio-bg); border-color: var(--portfolio-border);
 .page-loader.is-hidden { opacity: 0; visibility: hidden; }
 @keyframes loader-text-in { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
 @keyframes loader-line-in { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+.scroll-text-reveal.reveal-ready h2,
+.scroll-text-reveal.reveal-ready h3,
+.scroll-text-reveal.reveal-ready h4,
+.scroll-text-reveal.reveal-ready p,
+.scroll-text-reveal.reveal-ready strong,
+.scroll-text-reveal.reveal-ready .font-mono,
+.scroll-text-reveal.reveal-ready .about-reference-label,
+.scroll-text-reveal.reveal-ready .about-reference-location,
+.scroll-text-reveal.reveal-ready .project-index { opacity: 0; transform: translateY(18px); clip-path: inset(0 0 100% 0); }
+.scroll-text-reveal h2,
+.scroll-text-reveal h3,
+.scroll-text-reveal h4,
+.scroll-text-reveal p,
+.scroll-text-reveal strong,
+.scroll-text-reveal .font-mono,
+.scroll-text-reveal .about-reference-label,
+.scroll-text-reveal .about-reference-location,
+.scroll-text-reveal .project-index { transition: opacity 1.2s ease, transform 1.2s ease, clip-path 1.2s ease; }
+.scroll-text-reveal.is-revealed h2,
+.scroll-text-reveal.is-revealed h3,
+.scroll-text-reveal.is-revealed h4,
+.scroll-text-reveal.is-revealed p,
+.scroll-text-reveal.is-revealed strong,
+.scroll-text-reveal.is-revealed .font-mono,
+.scroll-text-reveal.is-revealed .about-reference-label,
+.scroll-text-reveal.is-revealed .about-reference-location,
+.scroll-text-reveal.is-revealed .project-index { opacity: 1; transform: translateY(0); clip-path: inset(0); }
 @media (prefers-reduced-motion: reduce) {
-  .page-loader, .page-loader__content strong, .page-loader__content span { animation: none; transition: none; }
+  .page-loader, .page-loader__content strong, .page-loader__content span,
+  .scroll-text-reveal h2, .scroll-text-reveal h3, .scroll-text-reveal h4,
+  .scroll-text-reveal p, .scroll-text-reveal strong, .scroll-text-reveal .font-mono,
+  .scroll-text-reveal .about-reference-label, .scroll-text-reveal .about-reference-location,
+  .scroll-text-reveal .project-index { animation: none; transition: none; opacity: 1; transform: none; clip-path: none; }
 }
 
 /* Keep narrow mobile viewports inside the device frame. */
@@ -678,6 +710,7 @@ nav.sticky > button { flex-shrink: 0; }
 [data-theme="light"] .about-reference-facts strong { color: #172033 !important; }
 [data-theme="light"] .about-reference-card p,
 [data-theme="light"] .about-reference-identity p { color: #526074 !important; }
+[data-theme="light"] #hobbies, [data-theme="light"] #about, [data-theme="light"] #skills, [data-theme="light"] #projects, [data-theme="light"] #education, [data-theme="light"] #contact { background-image: radial-gradient(circle, rgba(23,32,51,.12) 1px, transparent 1px); }
 [data-theme="light"] .about-reference-facts,
 [data-theme="light"] .about-reference-facts > * { border-color: #d6d9de; }
 [data-theme="light"] .about-reference-facts strong svg { color: #9a7000; }
