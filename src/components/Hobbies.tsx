@@ -13,7 +13,7 @@ export default function Hobbies() {
       <div className="mb-14 flex flex-col justify-between gap-7 md:flex-row md:items-end">
         <div>
           <span className="font-mono text-xs tracking-[.25em] text-[#f6d45a]"></span>
-          <h2 className="mt-5 max-w-3xl font-serif text-5xl font-medium uppercase leading-[.9] tracking-[-.06em] text-[#f8fafc] md:text-8xl">Hobi <span className="text-[#f6d45a]">saya.</span></h2>
+          <h2 className="mt-5 max-w-3xl font-serif text-5xl font-medium uppercase leading-[.9] tracking-[-.06em] text-[#f8fafc] md:text-8xl">Hobi <span className="text-[#f6d45a]">saya</span></h2>
         </div>
       </div>
 
