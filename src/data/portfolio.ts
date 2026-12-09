@@ -167,6 +167,5 @@ export const education = [
     major: "Kelas XI",
     year: "2025 - Saat Ini",
     description: "Jurusan: Rekayasa Perangkat Lunak 1",
-    focus: ["Web Development", "Database Management", "Software Engineering"],
   }
 ];

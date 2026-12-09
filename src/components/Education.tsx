@@ -17,7 +17,6 @@ export default function Education() {
               <h3 className="mt-1 font-bold">{item.school}</h3>
               <p className="text-sm text-[#a5a39b]">{item.major}</p>
               {item.description && <p>{item.description}</p>}
-              {item.focus && <div className="mt-3 flex flex-wrap justify-center gap-2">{item.focus.map((topic) => <span className="border border-[#292929] px-2 py-1 text-[10px] uppercase tracking-wider text-[#a3a3a3]" key={topic}>{topic}</span>)}</div>}
             </div>
           </article>
         ))}
