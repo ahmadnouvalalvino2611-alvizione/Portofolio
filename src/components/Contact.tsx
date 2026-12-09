@@ -11,7 +11,7 @@ function InstagramMark() {
 
 export default function Contact() {
   return (
-    <section id="contact" className="mx-auto w-full px-6 py-16 md:px-[6vw] md:py-20">
+    <section id="contact" className="scroll-text-reveal mx-auto w-full px-6 py-16 md:px-[6vw] md:py-20">
       <div className="mb-8 text-left">
         <span className="font-mono text-xs tracking-[.2em] text-[#ff6b3d]">{content.sections.contact.label}</span>
         <h2 className="mt-4 font-serif text-5xl font-medium tracking-tight md:text-7xl">{content.sections.contact.title}</h2>

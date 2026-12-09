@@ -9,7 +9,7 @@ const hobbyDescriptions: Record<string, string> = {
 
 export default function Hobbies() {
   return (
-    <section id="hobbies" className="mx-auto w-full border-t border-white/10 px-6 py-20 md:px-[6vw] md:py-28">
+    <section id="hobbies" className="scroll-text-reveal mx-auto w-full border-t border-white/10 px-6 py-20 md:px-[6vw] md:py-28">
       <div className="mb-14 flex flex-col justify-between gap-7 md:flex-row md:items-end">
         <div>
           <span className="font-mono text-xs tracking-[.25em] text-[#f6d45a]"></span>

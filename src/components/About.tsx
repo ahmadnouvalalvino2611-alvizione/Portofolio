@@ -3,7 +3,7 @@ import { content, profile } from "../data/portfolio";
 
 export default function About() {
   return (
-    <section id="about" className="about-section mx-auto w-full px-6 py-16 md:px-[6vw] md:py-20">
+    <section id="about" className="about-section scroll-text-reveal mx-auto w-full px-6 py-16 md:px-[6vw] md:py-20">
       <div className="about-heading mb-12 text-left">
         <span className="font-mono text-xs tracking-[.2em] text-[#f6d45a]">{content.sections.about.label}</span>
         <h2 className="mt-4 max-w-3xl font-serif text-5xl font-medium leading-none tracking-tight md:text-7xl">Tentang <span className="text-[#f6d45a]">Saya.</span></h2>

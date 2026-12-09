@@ -19,6 +19,22 @@ function App() {
     return () => window.clearTimeout(timer);
   }, []);
 
+  useEffect(() => {
+    const sections = document.querySelectorAll<HTMLElement>(".scroll-text-reveal");
+    sections.forEach((section) => section.classList.add("reveal-ready"));
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("is-revealed");
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.16 });
+
+    sections.forEach((section) => observer.observe(section));
+    return () => observer.disconnect();
+  }, []);
+
   return (
     <div className="site-shell min-h-screen overflow-y-auto">
       <PageLoader isVisible={isLoading} />
