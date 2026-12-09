@@ -500,6 +500,16 @@ nav.sticky > button { color: var(--portfolio-gold); }
 #contact > div > div { box-shadow: none; }
 #contact a:hover { color: var(--portfolio-gold); }
 footer { background: var(--portfolio-bg); border-color: var(--portfolio-border); }
+#home.hero-editorial .hero-editorial__stats { width: min(100%, 540px); margin: 28px 0 0; justify-content: flex-start; gap: 14px; border-top: 0; }
+#home.hero-editorial .hero-editorial__stats div { align-items: center; min-width: 124px; padding: 18px 24px; border: 1px solid var(--portfolio-border); border-radius: 18px; background: var(--portfolio-panel); text-align: center; transition: border-color .3s ease, transform .3s ease, background .3s ease; }
+#home.hero-editorial .hero-editorial__stats div:hover { border-color: var(--portfolio-gold); transform: translateY(-3px); }
+#home.hero-editorial .hero-editorial__stats strong { color: var(--portfolio-gold); font-size: clamp(32px, 4vw, 48px); }
+#home.hero-editorial .hero-editorial__stats span { font-size: 11px; }
+@media (max-width: 650px) {
+  #home.hero-editorial .hero-editorial__stats { margin-top: 24px; gap: 10px; }
+  #home.hero-editorial .hero-editorial__stats div { min-width: 96px; padding: 14px 12px; border-radius: 14px; }
+  #home.hero-editorial .hero-editorial__stats strong { font-size: 30px; }
+}
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; }
 }
@@ -616,6 +626,7 @@ nav.sticky > button { flex-shrink: 0; }
 #home.hero-editorial .hero-editorial__portrait-wrap { display: flex; justify-content: flex-end; }
 #home.hero-editorial .hero-editorial__portrait { width: min(400px, 100%); max-width: 400px; }
 #home.hero-editorial .hero-editorial__description { max-width: 720px; }
+#home.hero-editorial { min-height: 620px; padding-bottom: 42px; }
 @media (max-width: 700px) {
   .about-reference-layout { grid-template-columns: 1fr; gap: 14px; }
   .about-reference-photo { min-height: 280px; max-height: 360px; }

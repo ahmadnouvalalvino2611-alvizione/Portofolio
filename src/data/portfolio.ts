@@ -14,7 +14,7 @@ export const profile = {
   email: "ahmadnouvalalvino2611@gmail.com", 
   phone: "087761825645",
   github: "https://github.com/ahmadnouvalalvino2611-alvizione",
-  instagram: "https://www.instagram.com/",
+  instagram: "https://www.instagram.com/alvizione/",
   tiktok: "https://www.tiktok.com/@kalivaro67",
   copyrightYear: "2026",  
 

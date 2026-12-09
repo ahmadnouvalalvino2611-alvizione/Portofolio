@@ -45,7 +45,7 @@ export default function Contact() {
             </a>
             <a href={profile.instagram} target="_blank" rel="noreferrer" aria-label="Instagram" className="flex items-center gap-4 rounded-xl transition hover:text-[#ff6b3d]">
               <span className="grid size-12 shrink-0 place-items-center rounded border border-[#f6d45a]/35 bg-[#f6d45a]/10 text-[#f6d45a]"><InstagramMark /></span>
-              <span className="text-left"><strong className="block text-sm font-normal text-[#a3a3a3]">Instagram</strong><span className="text-sm text-[#f5f5f5]">Lihat profil Instagram</span></span>
+              <span className="text-left"><strong className="block text-sm font-normal text-[#a3a3a3]">Instagram</strong><span className="text-sm text-[#f5f5f5]">@alvizione</span></span>
             </a>
             <a href={profile.tiktok} target="_blank" rel="noreferrer" aria-label="TikTok" className="flex items-center gap-4 rounded-xl transition hover:text-[#ff6b3d]">
               <span className="grid size-12 shrink-0 place-items-center rounded border border-[#f6d45a]/35 bg-[#f6d45a]/10 text-[#f6d45a]"><Music2 size={21} /></span>
