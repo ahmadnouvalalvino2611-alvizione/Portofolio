@@ -8,6 +8,7 @@ export const profile = {
   class: "XI RPL 1",
   major: "Rekayasa Perangkat Lunak",
   location: "Jajagan, Jugo, Kesamben, Blitar, Jawa Timur",
+  shortLocation: "Kesamben, Blitar, Jawa Timur",
   locationUrl: "https://www.google.com/maps/place/Jajagan,+Jugo,+Kec.+Kesamben,+Kabupaten+Blitar,+Jawa+Timur/@-8.1619668,112.3262245,15z/data=!3m1!4b1!4m6!3m5!1s0x2e7896752ba978e3:0xe4ef412cc59fbc20!8m2!3d-8.1646828!4d112.3367573!16s%2Fg%2F11g0gc9gyg?authuser=0&entry=ttu&g_ep=EgoyMDI2MTIwMi4wIKXMDSoASAFQAw%3D%3D",
   birthDate: "26-11-2009",
   email: "ahmadnouvalalvino2611@gmail.com", 
@@ -18,10 +19,10 @@ export const profile = {
   copyrightYear: "2026",  
 
   description:
-    "Saya siswa Rekayasa Perangkat Lunak yang senang mengubah ide menjadi website modern, responsif, dan bermanfaat.",
+    "Junior Web Developer dan siswa Rekayasa Perangkat Lunak yang memiliki ketertarikan dalam pengembangan aplikasi web, khususnya frontend dan backend development. Saya senang membangun aplikasi web yang responsif, fungsional, dan mudah digunakan.",
   about: [
-    "Saya Ahmad Nouval Alvino, siswa jurusan Rekayasa Perangkat Lunak (RPL) di SMK PGRI Wlingi yang memiliki minat dalam pengembangan web. Saat ini, saya sedang memperkuat dasar-dasar HTML, CSS, dan MySQL sambil aktif mendalami framework Laravel untuk membangun aplikasi web yang dinamis, rapi, dan fungsional.",
-    "Perjalanan saya di dunia pemrograman berawal dari rasa penasaran tentang bagaimana sebuah situs web bekerja di balik layar. Melalui tugas sekolah dan latihan mandiri yang rutin, saya terus mengasah kemampuan mulai dari mengatur routing, merancang tampilan dengan Blade, hingga mengelola database untuk mempersiapkan diri menghadapi tantangan di dunia kerja nyata."
+    "Saya Ahmad Nouval Alvino, siswa kelas XI Rekayasa Perangkat Lunak di SMK PGRI Wlingi. Saya memiliki ketertarikan dalam pengembangan aplikasi web, khususnya frontend dan backend development.",
+    "Saya telah mempelajari HTML, CSS, JavaScript, TypeScript, PHP, Laravel, React, dan database MySQL. Melalui berbagai proyek pribadi dan tugas pembelajaran, saya terus mengembangkan kemampuan dalam membangun aplikasi web yang responsif, fungsional, dan mudah digunakan."
   ]
 };
 
@@ -76,17 +77,19 @@ const devIcon = (name: string) =>
   `https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/${name}/${name}-original.svg`;
 
 export const skills = [
-  { name: "HTML", category: "Frontend", level: "Learning", icon: devIcon("html5") },
-  { name: "CSS", category: "Frontend", level: "Learning", icon: devIcon("css3") },
-  { name: "JavaScript", category: "Frontend", level: "Learning", icon: devIcon("javascript") },
-  { name: "TypeScript", category: "Frontend", level: "Learning", icon: devIcon("typescript") },
-  { name: "React", category: "Frontend", level: "Learning", icon: devIcon("react") },
-  { name: "Adonis.js", category: "Backend", level: "Learning", icon: devIcon("adonisjs") },
-  { name: "PHP", category: "Backend", level: "Learning", icon: devIcon("php") },
-  { name: "Laravel", category: "Backend", level: "Learning", icon: devIcon("laravel") },
-  { name: "MySQL", category: "Backend", level: "Learning", icon: devIcon("mysql") },
-  { name: "Python", category: "Tools", level: "Learning", icon: devIcon("python") },
-  { name: "Git", category: "Tools", level: "Learning", icon: devIcon("git") }
+  { name: "HTML", category: "Frontend", level: "Intermediate", icon: devIcon("html5") },
+  { name: "CSS", category: "Frontend", level: "Intermediate", icon: devIcon("css3") },
+  { name: "JavaScript", category: "Frontend", level: "Currently Learning", icon: devIcon("javascript") },
+  { name: "TypeScript", category: "Frontend", level: "Currently Learning", icon: devIcon("typescript") },
+  { name: "React", category: "Frontend", level: "Currently Learning", icon: devIcon("react") },
+  { name: "Adonis.js", category: "Backend", level: "Currently Learning", icon: devIcon("adonisjs") },
+  { name: "PHP", category: "Backend", level: "Intermediate", icon: devIcon("php") },
+  { name: "Laravel", category: "Backend", level: "Currently Learning", icon: devIcon("laravel") },
+  { name: "MySQL", category: "Backend", level: "Intermediate", icon: devIcon("mysql") },
+  { name: "Git", category: "Tools", level: "Intermediate", icon: devIcon("git") },
+  { name: "GitHub", category: "Tools", level: "Familiar", icon: devIcon("github") },
+  { name: "Visual Studio Code", category: "Tools", level: "Intermediate", icon: devIcon("vscode") },
+  { name: "Vercel", category: "Tools", level: "Familiar", icon: devIcon("vercel") }
 ];
 
 export const projects = [
@@ -96,11 +99,13 @@ export const projects = [
     description:
       "Aplikasi web untuk mengingat dan mengelola daftar tugas agar lebih terorganisir.",
     detail: "Saya berperan dalam membangun fitur pengingat dan pengelolaan tugas. Tantangan utama yang saya hadapi adalah menyesuaikan routing AdonisJS, konfigurasi Edge, dan koneksi MySQL (TiDB). Saya juga memperbaiki error Missing manifest file saat proses deployment ke Vercel.",
+    features: ["Pengelolaan daftar tugas", "Routing dan template Edge", "Koneksi MySQL (TiDB)"],
     image: "/WebPengingatTugas.webp",
     tech: ["AdonisJS", "Edge", "MySQL (TiDB)", "Alpine.js"],
     status: "Dalam Pengembangan",
     repo: "https://github.com/ahmadnouvalalvino2611-alvizione/Portofolio",
     demo: "https://portofolio-alvino-five.vercel.app/",
+    featured: true,
   },
   {
     id: 2,
@@ -108,11 +113,13 @@ export const projects = [
     description:
       "Aplikasi web untuk mengelola data siswa melalui dashboard yang informatif dan mudah digunakan.",
     detail: "Saya berperan dalam membangun dashboard manajemen data siswa, mulai dari menampilkan ringkasan jumlah siswa hingga mengelola data berdasarkan kelas, jenis kelamin, dan jurusan. Saya sempat mengalami kesulitan saat menggunakan Docker, terutama dalam menyiapkan container dan menghubungkan aplikasi dengan database.",
+    features: ["Ringkasan jumlah siswa", "Filter berdasarkan kelas dan jurusan", "Dashboard data siswa"],
     image: "/ManajemenDataSiswa.webp",
     tech: ["Laravel", "Blade","PHP"],
     status: "Project Latihan",
     repo: "https://github.com/ahmadnouvalalvino2611-alvizione/manajemen-data-siswa",
     demo: "",
+    featured: false,
   },
   {
     id: 3,
@@ -120,11 +127,13 @@ export const projects = [
     description:
       "Game edukasi sederhana untuk melatih kemampuan menyusun huruf menjadi sebuah kata.",
     detail: "Saya berperan sebagai pengatur logika permainan menggunakan Event Sheet Construct 3. Saya mengatur alur permainan, aturan penyusunan kata, respons terhadap input pemain, serta feedback agar game terasa interaktif, ringan, dan mudah dimainkan.",
+    features: ["Penyusunan huruf menjadi kata", "Kontrol keyboard", "Feedback interaktif"],
     image: "/GameConstruct.webp",
     tech: ["Construct 3"],
     status: "Project Latihan",
     repo: "",
     demo: "",
+    featured: false,
   }
 ];
 
@@ -143,6 +152,7 @@ export const education = [
     school: "SMK PGRI Wlingi",
     major: "Kelas XI",
     year: "2025 - Saat Ini",
-    description: "Jurusan : Rekayasa Perangkat Lunak 1",
+    description: "Jurusan: Rekayasa Perangkat Lunak 1",
+    focus: ["Web Development", "Database Management", "Software Engineering"],
   }
 ];

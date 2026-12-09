@@ -12,8 +12,9 @@ import Footer from "./components/Footer";
 function App() {
   return (
     <div className="site-shell min-h-screen overflow-y-auto">
+      <a className="skip-link" href="#main-content">Lewati ke konten</a>
       <Navbar />
-      <main>
+      <main id="main-content" className="pt-20">
         <Hero />
         <TechMarquee />
         <Hobbies />

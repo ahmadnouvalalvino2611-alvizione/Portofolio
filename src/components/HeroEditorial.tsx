@@ -6,7 +6,7 @@ export default function HeroEditorial() {
     <section id="home" className="hero-editorial">
       <div className="hero-editorial__intro">
         <p className="hero-editorial__eyebrow"><span className="hero-editorial__eyebrow-line" /> Portofolio pribadi / 2026</p>
-        <span className="hero-editorial__status"><i /> Terbuka untuk belajar & kolaborasi</span>
+        <span className="hero-editorial__status"><i /> {content.hero.availability}</span>
         <p className="hero-editorial__greeting">{content.hero.greeting}</p>
         <h1>{profile.firstName}<br /><em>{profile.lastName}.</em></h1>
         <p className="hero-editorial__role">{profile.role} <span>—</span> {content.hero.tagline}</p>
