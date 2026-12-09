@@ -1,10 +1,16 @@
 
-import { useState } from "react";
-import { Menu, X } from "lucide-react";
+import { useEffect, useState } from "react";
+import { Menu, Moon, Sun, X } from "lucide-react";
 import { navigation, profile } from "../data/portfolio";
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
+  const [isDark, setIsDark] = useState(() => localStorage.getItem("portfolio-theme") !== "light");
+
+  useEffect(() => {
+    document.documentElement.dataset.theme = isDark ? "dark" : "light";
+    localStorage.setItem("portfolio-theme", isDark ? "dark" : "light");
+  }, [isDark]);
 
   return (
     <nav className="sticky top-0 z-20 flex min-h-20 items-center gap-4 border-b border-white/10 bg-[#0b1220]/90 px-6 backdrop-blur md:px-[8vw]">
@@ -45,6 +51,16 @@ export default function Navbar() {
           </a>
         ))}
       </div>
+
+      <button
+        type="button"
+        className="order-2 grid size-9 place-items-center rounded-full border border-white/15 text-[#d1fae5] transition hover:border-[#86efac] hover:text-[#86efac] md:order-none"
+        onClick={() => setIsDark((current) => !current)}
+        aria-label={isDark ? "Aktifkan light mode" : "Aktifkan dark mode"}
+        title={isDark ? "Light mode" : "Dark mode"}
+      >
+        {isDark ? <Sun size={16} /> : <Moon size={16} />}
+      </button>
 
     </nav>
   );

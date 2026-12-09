@@ -12,7 +12,7 @@ export default function Projects() {
   return (
     <section id="projects" className="mx-auto w-full px-6 py-16 md:px-[6vw] md:py-20">
       <div className="mb-12 text-left">
-        <span className="font-mono text-xs tracking-[.2em] text-[#a5a39b]">{content.sections.projects.label}</span>
+        <span className="font-mono text-xs tracking-[.2em] text-[#ff6b3d]">{content.sections.projects.label}</span>
         <h2 className="mt-4 font-serif text-5xl font-medium leading-none tracking-tight md:text-7xl">Hal-hal yang<br /><span className="text-[#ff6b3d]">pernah saya buat.</span></h2>
         <p className="mt-4 text-[#a5a39b]">{content.sections.projects.description}</p>
       </div>
@@ -28,7 +28,7 @@ export default function Projects() {
               {project.image && <img src={project.image} alt={project.title} className="absolute inset-0 h-full w-full object-cover transition duration-500 group-hover:scale-105" loading="lazy" />}
               <div className="absolute inset-0 bg-gradient-to-t from-[#080d1c]/90 via-transparent to-transparent" />
               <span className="absolute right-6 top-6 font-mono text-xs">0{index + 1}</span>
-              <span className="text-xs tracking-widest">VIEW CASE STUDY ↗</span>
+              <span className="text-xs tracking-widest">{content.projects.caseStudy}</span>
             </div>
 
             <div className="p-6">
@@ -49,10 +49,17 @@ export default function Projects() {
       {selectedProject && <div className="fixed inset-0 z-50 grid place-items-center bg-black/70 p-5" role="presentation" onClick={() => setSelectedId(null)}>
         <article className="relative w-full max-w-xl border border-[#f1f0eb] bg-[#080d1c] p-8 shadow-[10px_10px_0_#ff6b3d]" role="dialog" aria-modal="true" aria-label={selectedProject.title} onClick={(event) => event.stopPropagation()}>
           <button type="button" className="absolute right-4 top-4 text-[#f1f0eb]" onClick={() => setSelectedId(null)} aria-label="Tutup detail"><X size={20} /></button>
+          {selectedProject.image && <div className="-mx-8 -mt-8 mb-6 flex h-56 w-[calc(100%+4rem)] items-center justify-center overflow-hidden bg-black sm:h-64">
+            <img src={selectedProject.image} alt={`Pratinjau ${selectedProject.title}`} className="h-full w-full object-contain" />
+          </div>}
           <span className="font-mono text-xs tracking-[.2em] text-[#a5a39b]">{content.projects.modal} / {selectedProject.status}</span>
           <h2 className="my-4 text-4xl font-bold">{selectedProject.title}</h2>
           <p className="text-[#a5a39b]">{selectedProject.detail}</p>
           <div className="mt-5 flex flex-wrap gap-2">{selectedProject.tech.map((tech) => <span className="bg-[#22221f] px-2 py-1 text-xs" key={tech}>{tech}</span>)}</div>
+          <div className="mt-6 flex flex-wrap gap-3">
+            {selectedProject.repo && <a href={selectedProject.repo} target="_blank" rel="noreferrer" className="border border-[#f1f0eb] px-4 py-2 text-sm transition hover:bg-[#f1f0eb] hover:text-[#080d1c]">Repository GitHub ↗</a>}
+            {selectedProject.demo && <a href={selectedProject.demo} target="_blank" rel="noreferrer" className="bg-[#ff6b3d] px-4 py-2 text-sm font-bold text-[#080d1c] transition hover:bg-white">Lihat Demo ↗</a>}
+          </div>
         </article>
       </div>}
     </section>
