@@ -34,7 +34,7 @@ export default function Skills() {
       <div className="mb-12 text-left">
         <div className="text-left">
         <span className="font-mono text-xs tracking-[.2em] text-[#ff6b3d]">{content.sections.skills.label}</span>
-          <h2 className="mt-4 max-w-3xl font-serif text-5xl font-medium leading-[.95] tracking-tight md:text-7xl">Keahlian <span className="text-[#86efac]">teknis saya.</span></h2>
+          <h2 className="mt-4 max-w-3xl font-serif text-5xl font-medium leading-[.95] tracking-tight md:text-7xl">Keahlian <span className="text-[#f6d45a]">teknis saya.</span></h2>
           <p className="mt-5 max-w-xl text-left text-sm leading-6 text-[#91a0b6]">Teknologi yang sedang saya pelajari dan gunakan untuk membangun website yang bermanfaat.</p>
         </div>
       </div>
@@ -51,11 +51,12 @@ export default function Skills() {
             </div>
             <div className="grid grid-cols-2 gap-3 md:grid-cols-3 lg:grid-cols-5">
               {skills.filter((skill) => skill.category === group.category).map((skill) => (
-                <article className="group flex min-h-48 flex-col justify-end border border-white/10 bg-[#090909] p-5 transition duration-300 hover:-translate-y-1 hover:border-cyan-300/70" key={skill.name}>
+                <article className="group flex min-h-48 flex-col justify-end border border-[#292929] bg-[#151515] p-5 transition duration-300 hover:-translate-y-1 hover:border-[#f6d45a]" key={skill.name}>
                   <div className="flex flex-1 items-center justify-center">
                     <img src={skill.icon} alt={`${skill.name} logo`} className="size-14 object-contain transition duration-300 group-hover:scale-110" loading="lazy" />
                   </div>
                   <h4 className="mt-5 text-center text-sm font-medium text-white">{skill.name}</h4>
+                  <p className="mt-2 text-center font-mono text-[10px] uppercase tracking-wider text-[#a3a3a3]">{skill.level}</p>
                 </article>
               ))}
             </div>
