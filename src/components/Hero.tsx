@@ -1,12 +1,15 @@
 
-import { ArrowUpRight, Code2, MapPin } from "lucide-react";
-import { content, hobbies, profile } from "../data/portfolio";
+import { ArrowUpRight, CalendarDays, Code2, MapPin } from "lucide-react";
+import { content, profile } from "../data/portfolio";
+import HeroEditorial from "./HeroEditorial";
 
 export default function Hero() {
+  if (typeof window !== "undefined") return <HeroEditorial />;
+
   return (
     <section id="home" className="mx-auto flex min-h-0 w-full flex-col-reverse items-center justify-between gap-12 border-b border-white/10 px-6 py-16 md:flex-row md:gap-16 md:px-[8vw] md:py-20">
       <div className="max-w-2xl flex-1">
-        <p className="text-lg text-[#a5a39b]">Halo, saya Ahmad Nouval Alvino —</p>
+        <p className="text-lg text-[#a5a39b]">Halo, saya </p>
 
         <h1 className="my-6 max-w-full font-serif text-6xl font-medium leading-[.85] tracking-[-.08em] sm:text-7xl md:text-[8.5rem]">
           {profile.firstName}
@@ -24,9 +27,12 @@ export default function Hero() {
 
         <div className="mt-5 flex flex-wrap items-center gap-2 text-sm text-[#a5a39b]">
           <MapPin size={16} />
-          {profile.location}
+          <a href={profile.locationUrl} target="_blank" rel="noreferrer" className="break-words transition hover:text-[#86efac]">{profile.location}</a>
           <span>•</span>
           {profile.class}
+          <span>•</span>
+          <CalendarDays size={16} />
+          <span>Lahir: {profile.birthDate}</span>
         </div>
 
         <div className="mt-7 flex flex-wrap gap-3">
@@ -38,29 +44,17 @@ export default function Hero() {
           <a href="#contact" className="border border-[#f1f0eb] px-5 py-3 text-sm transition hover:bg-[#f1f0eb] hover:text-[#151515]">
             {content.hero.contactCta}
           </a>
+
         </div>
 
-        <div className="mt-8 w-full">
-          <h2 className="mb-4 font-serif text-2xl font-medium text-[#f8fafc]">Hobi Saya</h2>
-          <div className="grid gap-3 sm:grid-cols-3">
-            {hobbies.map((hobby) => (
-              <article className="overflow-hidden border border-white/10 bg-[#151d2d]" key={hobby.title}>
-                <div className="aspect-[4/3] overflow-hidden bg-[#22221f]">
-                  <img src={hobby.image} alt={`Foto hobi ${hobby.title}`} className="h-full w-full object-cover transition duration-300 hover:scale-105" />
-                </div>
-                <h3 className="px-3 py-2 text-center text-sm font-semibold text-[#f8fafc]">{hobby.title}</h3>
-              </article>
-            ))}
-          </div>
-        </div>
       </div>
 
       <div className="relative w-[min(20rem,calc(100%-2rem))] shrink-0 md:w-[430px]">
 
         <div className="rounded-full border-2 border-[#ff6b3d] p-3 shadow-[0_0_0_10px_rgba(255,107,61,.08),0_0_0_20px_rgba(255,107,61,.18)]" role="img" aria-label={`Foto profil ${profile.name}`}>
-          <div className="relative flex aspect-square items-center justify-center overflow-hidden rounded-full border border-[#ff6b3d] bg-[#151d2d]">
+          <div className="relative flex aspect-square items-center justify-center overflow-hidden rounded-full border border-[#f6d45a] bg-[#151515]">
             <img
-              src="/PotoProfil.png"
+              src="/PotoProfil.webp"
               alt={`Foto profil ${profile.name}`}
               className="absolute inset-0 h-full w-full object-cover"
               onError={(event) => { event.currentTarget.style.display = "none"; }}
