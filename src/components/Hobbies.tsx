@@ -18,12 +18,11 @@ export default function Hobbies() {
       </div>
 
       <div className="grid border-l border-t border-white/10 sm:grid-cols-2 lg:grid-cols-4">
-        {hobbies.map((hobby, index) => (
+        {hobbies.map((hobby) => (
           <article className="hobby-card group relative flex min-w-0 flex-col overflow-hidden border-b border-r border-white/10 bg-[#0b1220]/60 transition duration-300 hover:bg-[#12251d]" key={hobby.title}>
             <figure className="relative aspect-[4/5] overflow-hidden bg-[#111d30]">
               <img src={hobby.image} alt={hobby.title} className="h-full w-full object-cover grayscale transition duration-700 group-hover:scale-110 group-hover:grayscale-0" loading="lazy" />
               <div className="absolute inset-0 bg-gradient-to-t from-[#07101d] via-transparent to-transparent opacity-90" />
-              <span className="absolute right-5 top-5 font-mono text-xs text-[#d1fae5]">0{index + 1}</span>
               <figcaption className="absolute inset-x-5 bottom-5">
                 <span className="mb-3 block h-px w-10 bg-[#f6d45a] transition-all duration-300 group-hover:w-20" />
                 <h3 className="text-lg font-bold uppercase leading-tight tracking-wide text-white">{hobby.title}</h3>
