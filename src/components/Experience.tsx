@@ -18,7 +18,7 @@ export default function Experience() {
         <span className="font-mono text-xs tracking-[.2em] text-[#f6d45a]">{content.sections.experience.label}</span>
         <h2 className="mt-4 font-serif text-5xl font-medium tracking-tight md:text-7xl">{content.sections.experience.title} <span className="text-[#f6d45a]">{content.sections.experience.highlight}</span></h2>
       </div>
-      <div className="grid gap-4 md:grid-cols-2">
+      <div className="experience-list grid gap-4">
         {experiences.map((item) => (
           <article className="experience-card border border-white/10 bg-[#111] p-6" key={item.id}>
             <div className="mb-5 flex items-start justify-between gap-4">
