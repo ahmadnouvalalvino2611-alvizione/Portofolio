@@ -332,9 +332,9 @@ nav.sticky > button { color: #f6d45a; border-color: rgba(255,255,255,.24); }
 #hobbies h2, #about h2, #skills h2, #projects h2, #education h2, #contact h2 { color: #fff; font-family: Arial, Helvetica, sans-serif; font-weight: 700; letter-spacing: -.06em; }
 #hobbies h2 span, #about h2 span, #skills h2 span, #projects h2 span, #education h2 span { color: #f6d45a !important; }
 #hobbies article, #skills article, #projects article, #education article, #contact > div > div { border-color: rgba(255,255,255,.14); background: #111; border-radius: 4px; }
-#projects article { background: rgba(255,255,255,.04) !important; border-color: rgba(255,255,255,.1); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); }
+#projects article { background-color: rgba(255,255,255,.04) !important; background-image: radial-gradient(circle, rgba(246,212,90,.14) 1px, transparent 1px) !important; background-size: 24px 24px !important; border-color: rgba(255,255,255,.1); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); }
 #hobbies article:hover, #skills article:hover, #projects article:hover { border-color: #f6d45a; }
-#projects article:hover { background: rgba(255,255,255,.07) !important; border-color: rgba(246,212,90,.65); }
+#projects article:hover { background-color: rgba(255,255,255,.07) !important; border-color: rgba(246,212,90,.65); }
 #hobbies figure { background: #151515; }
 #hobbies article p, #skills p, #projects p, #about p, #education p, #contact strong { color: rgba(255,255,255,.62); }
 #hobbies article h3, #skills h3, #projects h3, #education h3, #contact h3 { color: #fff; }
@@ -420,8 +420,8 @@ footer { background: #090909; border-color: rgba(255,255,255,.14); }
 [data-theme="light"] .tech-marquee__item img { filter: grayscale(1) brightness(.65); }
 [data-theme="light"] #hobbies h2, [data-theme="light"] #about h2, [data-theme="light"] #skills h2, [data-theme="light"] #projects h2, [data-theme="light"] #education h2, [data-theme="light"] #contact h2 { color: #172033; }
 [data-theme="light"] #hobbies article, [data-theme="light"] #skills article, [data-theme="light"] #projects article, [data-theme="light"] #contact > div > div { background: #fff; border-color: rgba(15,23,42,.16); }
-[data-theme="light"] #projects article { background: rgba(255,255,255,.62) !important; border-color: rgba(15,23,42,.14); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); }
-[data-theme="light"] #projects article:hover { background: rgba(255,255,255,.82) !important; border-color: rgba(246,212,90,.9); }
+[data-theme="light"] #projects article { background-color: rgba(255,255,255,.62) !important; background-image: radial-gradient(circle, rgba(23,32,51,.12) 1px, transparent 1px) !important; background-size: 24px 24px !important; border-color: rgba(15,23,42,.14); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); }
+[data-theme="light"] #projects article:hover { background-color: rgba(255,255,255,.82) !important; border-color: rgba(246,212,90,.9); }
 [data-theme="light"] #hobbies article h3, [data-theme="light"] #skills h3, [data-theme="light"] #projects h3, [data-theme="light"] #education h3, [data-theme="light"] #contact h3 { color: #172033; }
 [data-theme="light"] #hobbies article p, [data-theme="light"] #skills p, [data-theme="light"] #projects p, [data-theme="light"] #about p, [data-theme="light"] #education p, [data-theme="light"] #contact strong { color: #526074; }
 [data-theme="light"] #projects button { color: #526074; border-color: #d6d9de; }
@@ -473,10 +473,10 @@ nav.sticky > button { color: var(--portfolio-gold); }
 #about .about-card { max-width: 900px; border: 1px solid var(--portfolio-border); border-radius: 4px; background: var(--portfolio-panel); padding: clamp(1.5rem, 4vw, 3rem); }
 #about .about-card p + p { margin-top: 1.25rem; }
 #hobbies article, #skills article, #projects article, #contact > div > div { border-color: var(--portfolio-border); background: var(--portfolio-panel); }
-#projects article { background: rgba(255,255,255,.04) !important; border-color: rgba(255,255,255,.1); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); box-shadow: 0 10px 30px rgba(0,0,0,.18); }
+#projects article { background-color: rgba(255,255,255,.04) !important; background-image: radial-gradient(circle, rgba(246,212,90,.14) 1px, transparent 1px) !important; background-size: 24px 24px !important; border-color: rgba(255,255,255,.1); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); box-shadow: 0 10px 30px rgba(0,0,0,.18); }
 #hobbies article, #hobbies figure { border-radius: 0; }
 #hobbies article:hover, #skills article:hover, #projects article:hover { border-color: var(--portfolio-gold); }
-#projects article:hover { background: rgba(255,255,255,.07) !important; border-color: rgba(246,212,90,.65); }
+#projects article:hover { background-color: rgba(255,255,255,.07) !important; border-color: rgba(246,212,90,.65); }
 #hobbies article:hover { transform: translateY(-4px); }
 #hobbies .hobby-card:hover { background: var(--portfolio-panel); }
 #hobbies figure { background: var(--portfolio-panel); }
@@ -732,9 +732,9 @@ nav.sticky > button { flex-shrink: 0; }
 [data-theme="dark"] .about-reference-card,
 [data-theme="dark"] .about-reference-facts,
 [data-theme="dark"] .about-reference-identity { background: rgba(21,21,21,.78) !important; backdrop-filter: blur(3px); }
-[data-theme="dark"] #projects article { background: rgba(255,255,255,.04) !important; border-color: rgba(255,255,255,.12); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); }
+[data-theme="dark"] #projects article { background-color: rgba(255,255,255,.04) !important; background-image: radial-gradient(circle, rgba(246,212,90,.14) 1px, transparent 1px) !important; background-size: 24px 24px !important; border-color: rgba(255,255,255,.12); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); }
 [data-theme="dark"] #projects article > div:last-child { background: transparent !important; backdrop-filter: none; }
-[data-theme="dark"] #projects article:hover { background: rgba(255,255,255,.07) !important; border-color: rgba(246,212,90,.7); }
+[data-theme="dark"] #projects article:hover { background-color: rgba(255,255,255,.07) !important; border-color: rgba(246,212,90,.7); }
 [data-theme="light"] #hobbies article,
 [data-theme="light"] #about .about-reference-photo,
 [data-theme="light"] #education article,
@@ -746,13 +746,13 @@ nav.sticky > button { flex-shrink: 0; }
 [data-theme="light"] .about-reference-card,
 [data-theme="light"] .about-reference-facts,
 [data-theme="light"] .about-reference-identity { background: rgba(255,255,255,.78) !important; backdrop-filter: blur(3px); }
-[data-theme="light"] #projects article { background: rgba(255,255,255,.62) !important; border-color: rgba(15,23,42,.14); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); }
+[data-theme="light"] #projects article { background-color: rgba(255,255,255,.62) !important; background-image: radial-gradient(circle, rgba(23,32,51,.12) 1px, transparent 1px) !important; background-size: 24px 24px !important; border-color: rgba(15,23,42,.14); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); }
 [data-theme="light"] #projects article > div:last-child { background: transparent !important; backdrop-filter: none; }
-[data-theme="light"] #projects article:hover { background: rgba(255,255,255,.82) !important; border-color: rgba(246,212,90,.9); }
+[data-theme="light"] #projects article:hover { background-color: rgba(255,255,255,.82) !important; border-color: rgba(246,212,90,.9); }
 [data-theme="light"] .about-reference-facts,
 [data-theme="light"] .about-reference-facts > * { border-color: #d6d9de; }
 [data-theme="light"] .about-reference-facts strong svg { color: #9a7000; }
-[data-theme="light"] #projects article > div:last-child { background: #ffffff !important; }
+[data-theme="light"] #projects article > div:last-child { background: transparent !important; }
 [data-theme="light"] #projects article h3,
 [data-theme="light"] #projects article > div:last-child span { color: #172033 !important; }
 [data-theme="light"] #projects article p { color: #526074 !important; }
