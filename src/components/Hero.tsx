@@ -1,8 +1,11 @@
 
 import { ArrowUpRight, CalendarDays, Code2, MapPin } from "lucide-react";
 import { content, profile } from "../data/portfolio";
+import HeroEditorial from "./HeroEditorial";
 
 export default function Hero() {
+  if (typeof window !== "undefined") return <HeroEditorial />;
+
   return (
     <section id="home" className="mx-auto flex min-h-0 w-full flex-col-reverse items-center justify-between gap-12 border-b border-white/10 px-6 py-16 md:flex-row md:gap-16 md:px-[8vw] md:py-20">
       <div className="max-w-2xl flex-1">
@@ -49,7 +52,7 @@ export default function Hero() {
       <div className="relative w-[min(20rem,calc(100%-2rem))] shrink-0 md:w-[430px]">
 
         <div className="rounded-full border-2 border-[#ff6b3d] p-3 shadow-[0_0_0_10px_rgba(255,107,61,.08),0_0_0_20px_rgba(255,107,61,.18)]" role="img" aria-label={`Foto profil ${profile.name}`}>
-          <div className="relative flex aspect-square items-center justify-center overflow-hidden rounded-full border border-[#ff6b3d] bg-[#151d2d]">
+          <div className="relative flex aspect-square items-center justify-center overflow-hidden rounded-full border border-[#f6d45a] bg-[#151515]">
             <img
               src="/PotoProfil.webp"
               alt={`Foto profil ${profile.name}`}
