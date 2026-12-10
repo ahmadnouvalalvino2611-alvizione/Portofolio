@@ -728,6 +728,7 @@ nav.sticky > button { flex-shrink: 0; }
 [data-theme="dark"] #skills .skills-group-card,
 [data-theme="dark"] #projects article,
 [data-theme="dark"] #projects article > div:last-child,
+[data-theme="dark"] #experience .experience-card,
 [data-theme="dark"] #contact > div > div,
 [data-theme="dark"] .about-reference-card,
 [data-theme="dark"] .about-reference-facts,
@@ -742,6 +743,7 @@ nav.sticky > button { flex-shrink: 0; }
 [data-theme="light"] #skills .skills-group-card,
 [data-theme="light"] #projects article,
 [data-theme="light"] #projects article > div:last-child,
+[data-theme="light"] #experience .experience-card,
 [data-theme="light"] #contact > div > div,
 [data-theme="light"] .about-reference-card,
 [data-theme="light"] .about-reference-facts,
@@ -820,6 +822,23 @@ nav.sticky > button { flex-shrink: 0; }
   background-image: radial-gradient(circle, rgba(246, 212, 90, .14) 1px, transparent 1px) !important;
   background-size: 24px 24px !important;
   backdrop-filter: none;
+}
+
+[data-theme="dark"] #experience .experience-card {
+  border-color: rgba(255, 255, 255, .12) !important;
+}
+
+[data-theme="light"] #experience {
+  background-image: radial-gradient(circle, rgba(23, 32, 51, .12) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+[data-theme="light"] #experience .experience-card {
+  border-color: rgba(15, 23, 42, .14) !important;
+}
+
+[data-theme="light"] #experience .experience-card h3 {
+  color: #172033 !important;
 }
 
 [data-theme="light"] #hobbies article,
