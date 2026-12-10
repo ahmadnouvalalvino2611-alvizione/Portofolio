@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import { Navigate, Route, Routes } from "react-router-dom";
 import Navbar from "./components/Navbar";
 import Hero from "./components/Hero";
 import TechMarquee from "./components/TechMarquee";
@@ -10,8 +11,11 @@ import Education from "./components/Education";
 import Contact from "./components/Contact";
 import Footer from "./components/Footer";
 import PageLoader from "./components/PageLoader";
+import AdminDashboard from "./pages/AdminDashboard";
+import AdminLogin from "./pages/AdminLogin";
+import { supabase } from "./lib/supabase";
 
-function App() {
+function PortfolioApp() {
   const [isLoading, setIsLoading] = useState(true);
 
   useEffect(() => {
@@ -53,6 +57,31 @@ function App() {
       <Footer />
     </div>
   );
+}
+
+function AdminGuard() {
+  const [isChecking, setIsChecking] = useState(Boolean(supabase));
+  const [isAuthenticated, setIsAuthenticated] = useState(false);
+
+  useEffect(() => {
+    if (!supabase) return;
+    void supabase.auth.getSession().then(({ data }) => {
+      setIsAuthenticated(Boolean(data.session));
+      setIsChecking(false);
+    });
+  }, []);
+
+  if (isChecking) return <main className="admin-shell grid min-h-screen place-items-center text-sm text-[#a5a39b]">Memeriksa sesi admin...</main>;
+  return isAuthenticated ? <AdminDashboard /> : <Navigate to="/admin/login" replace />;
+}
+
+function App() {
+  return <Routes>
+    <Route path="/" element={<PortfolioApp />} />
+    <Route path="/admin/login" element={<AdminLogin />} />
+    <Route path="/admin" element={<AdminGuard />} />
+    <Route path="*" element={<Navigate to="/" replace />} />
+  </Routes>;
 }
 
 export default App;
