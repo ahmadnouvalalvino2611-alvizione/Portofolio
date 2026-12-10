@@ -15,8 +15,8 @@ export default function Experience() {
   return (
     <section id="experience" className="scroll-text-reveal mx-auto w-full px-6 py-16 md:px-[6vw] md:py-20">
       <div className="mb-12 text-left">
-        <span className="font-mono text-xs tracking-[.2em] text-[#ff6b3d]">{content.sections.experience.label}</span>
-        <h2 className="mt-4 font-serif text-5xl font-medium tracking-tight md:text-7xl">{content.sections.experience.title} <span className="text-[#ff6b3d]">{content.sections.experience.highlight}</span></h2>
+        <span className="font-mono text-xs tracking-[.2em] text-[#f6d45a]">{content.sections.experience.label}</span>
+        <h2 className="mt-4 font-serif text-5xl font-medium tracking-tight md:text-7xl">{content.sections.experience.title} <span className="text-[#f6d45a]">{content.sections.experience.highlight}</span></h2>
       </div>
       <div className="grid gap-4 md:grid-cols-2">
         {experiences.map((item) => (
