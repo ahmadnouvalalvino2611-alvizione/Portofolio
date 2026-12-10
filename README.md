@@ -31,17 +31,17 @@ Demo production: [portofolio-alvino-five.vercel.app](https://portofolio-alvino-f
 
 | Beranda | Hobi |
 | --- | --- |
-| ![Beranda](./docs/screenshots/01-home.webp) | ![Hobi](./docs/screenshots/02-hobbies.webp) |
+| ![Beranda](./docs/screenshots/01-home.png) | ![Hobi](./docs/screenshots/02-hobbies.png) |
 
 | Tentang | Keahlian |
 | --- | --- |
-| ![Tentang](./docs/screenshots/03-about.webp) | ![Keahlian](./docs/screenshots/04-skills.webp) |
+| ![Tentang](./docs/screenshots/03-about.png) | ![Keahlian](./docs/screenshots/04-skills.png) |
 
 | Proyek | Pendidikan |
 | --- | --- |
-| ![Proyek](./docs/screenshots/05-projects.webp) | ![Pendidikan](./docs/screenshots/06-education.webp) |
+| ![Proyek](./docs/screenshots/05-projects.png) | ![Pendidikan](./docs/screenshots/06-education.png) |
 
-![Kontak dan footer](./docs/screenshots/07-contact-footer.webp)
+![Kontak dan footer](./docs/screenshots/07-contact-footer.png)
 
 ## Struktur data
 
