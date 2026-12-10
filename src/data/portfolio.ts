@@ -119,8 +119,8 @@ export const projects = [
     image: "/WebPengingatTugas.webp",
     tech: ["AdonisJS", "Edge", "MySQL (TiDB)", "Alpine.js"],
     status: "Dalam Pengembangan",
-    repo: "https://github.com/ahmadnouvalalvino2611-alvizione/Portofolio",
-    demo: "https://portofolio-alvino-five.vercel.app/",
+    repo: "https://github.com/ahmadnouvalalvino2611-alvizione/WebPengingatTugas",
+    demo: "https://web-pengingat-tugas-psi.vercel.app/",
     featured: true,
   },
   {
