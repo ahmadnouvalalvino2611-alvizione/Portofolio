@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import type { ChangeEvent, Dispatch, FormEvent, ReactNode, SetStateAction } from "react";
-import { LogOut, Plus, Save, Trash2, X } from "lucide-react";
-import { useNavigate } from "react-router-dom";
+import { ExternalLink, LogOut, Plus, Save, Trash2, X } from "lucide-react";
+import { Link, useNavigate } from "react-router-dom";
 import { profile as fallbackProfile, projects as fallbackProjects } from "../data/portfolio";
 import { loadProjects, uploadPortfolioImage, type PortfolioProject } from "../lib/portfolioService";
 import { supabase } from "../lib/supabase";
@@ -117,7 +117,7 @@ export default function AdminDashboard() {
   return (
     <main className="admin-shell admin-dashboard-shell min-h-screen px-4 py-6 md:px-[5vw] md:py-10">
       <div className="mx-auto max-w-7xl">
-        <header className="admin-dashboard-header mb-8"><div className="admin-brand-lockup"><span className="admin-brand-mark">AN</span><div><p className="admin-kicker">PORTFOLIO CONTROL ROOM</p><h1>Admin Dashboard.</h1><p>Login sebagai {email || "admin"}</p></div></div><button type="button" onClick={logout} className="admin-secondary self-start"><LogOut size={15} /> Logout</button></header>
+        <header className="admin-dashboard-header mb-8"><div className="admin-brand-lockup"><span className="admin-brand-mark">AN</span><div><p className="admin-kicker">PORTFOLIO CONTROL ROOM</p><h1>Admin Dashboard.</h1><p>Login sebagai {email || "admin"}</p></div></div><div className="flex flex-wrap gap-2 self-start"><Link to="/" className="admin-secondary"><ExternalLink size={15} /> Lihat Portfolio</Link><button type="button" onClick={logout} className="admin-secondary"><LogOut size={15} /> Logout</button></div></header>
         {notice && <p className="mb-5 border border-[#f6d45a]/40 bg-[#f6d45a]/10 p-3 text-sm text-[#f6d45a]">{notice}</p>}
         {error && <p className="mb-5 border border-red-400/40 bg-red-400/10 p-3 text-sm text-red-200">{error}</p>}
         <div className="admin-metric-grid mb-7"><Metric label="Projects" value={projects.length} /><Metric label="Skills" value={skills.length} /><Metric label="Hobbies" value={hobbies.length} /><Metric label="Status" value="LIVE" /></div>
