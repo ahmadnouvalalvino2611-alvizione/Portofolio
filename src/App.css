@@ -843,15 +843,51 @@ nav.sticky > button { flex-shrink: 0; }
 
 /* Experience cards: make the dot grid clearly visible in both themes. */
 [data-theme="dark"] #experience .experience-card {
-  background-color: #151515 !important;
-  background-image: radial-gradient(circle, rgba(246, 212, 90, .42) 1.25px, transparent 1.35px) !important;
+  background-color: rgba(21, 21, 21, .78) !important;
+  background-image: radial-gradient(circle, rgba(246, 212, 90, .14) 1px, transparent 1.2px) !important;
   background-size: 24px 24px !important;
 }
 
 [data-theme="light"] #experience .experience-card {
-  background-color: #ffffff !important;
-  background-image: radial-gradient(circle, rgba(23, 32, 51, .28) 1.25px, transparent 1.35px) !important;
+  background-color: rgba(255, 255, 255, .78) !important;
+  background-image: radial-gradient(circle, rgba(23, 32, 51, .12) 1px, transparent 1.2px) !important;
   background-size: 24px 24px !important;
+}
+
+#experience .experience-list {
+  overflow: hidden;
+  border: 1px solid var(--portfolio-border);
+  border-radius: 14px;
+  background: var(--portfolio-panel);
+}
+
+#experience .experience-card {
+  min-height: 220px;
+  border: 0 !important;
+  border-radius: 0;
+  box-shadow: none;
+  transition: background-color .25s ease;
+}
+
+#experience .experience-card + .experience-card {
+  border-top: 1px solid var(--portfolio-border) !important;
+}
+
+#experience .experience-card:hover {
+  background-color: rgba(255, 255, 255, .06) !important;
+}
+
+[data-theme="light"] #experience .experience-list {
+  border-color: #d6d9de;
+  background: #ffffff;
+}
+
+[data-theme="light"] #experience .experience-card + .experience-card {
+  border-color: #d6d9de !important;
+}
+
+[data-theme="light"] #experience .experience-card:hover {
+  background-color: rgba(246, 212, 90, .08) !important;
 }
 
 [data-theme="light"] #hobbies article,
