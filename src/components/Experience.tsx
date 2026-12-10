@@ -20,7 +20,7 @@ export default function Experience() {
       </div>
       <div className="grid gap-4 md:grid-cols-2">
         {experiences.map((item) => (
-          <article className="border border-white/10 bg-[#111] p-6" key={item.id}>
+          <article className="experience-card border border-white/10 bg-[#111] p-6" key={item.id}>
             <div className="mb-5 flex items-start justify-between gap-4">
               <div className="grid size-11 shrink-0 place-items-center rounded-full bg-[#f6d45a] text-[#080808]"><BriefcaseBusiness size={19} /></div>
               <span className="font-mono text-xs text-[#a5a39b]">{item.startDate}{item.endDate ? ` — ${item.endDate}` : " — Sekarang"}</span>
