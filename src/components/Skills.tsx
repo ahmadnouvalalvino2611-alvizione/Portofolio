@@ -1,4 +1,6 @@
-import { content, skills } from "../data/portfolio";
+import { useEffect, useState } from "react";
+import { content, skills as fallbackSkills } from "../data/portfolio";
+import { loadSkills, type PortfolioSkill } from "../lib/portfolioService";
 
 const skillGroups = [
   { number: "01", title: "Frontend", description: "Membangun tampilan web yang rapi dan responsif.", category: "Frontend" },
@@ -15,7 +17,7 @@ export function LegacySkills() {
         <p className="mt-4 text-[#a5a39b]">{content.sections.skills.description}</p>
       </div>
       <div className="grid grid-cols-2 border-t border-white/10 md:grid-cols-4">
-        {skills.map((skill) => (
+        {fallbackSkills.map((skill) => (
           <div className="flex min-h-28 items-center gap-3 border-b border-r border-white/10 p-4 transition hover:bg-[#ff6b3d] hover:text-[#080d1c]" key={skill.name}>
             <div>
               <h3 className="font-bold">{skill.name}</h3>
@@ -29,6 +31,12 @@ export function LegacySkills() {
 }
 
 export default function Skills() {
+  const [skills, setSkills] = useState<PortfolioSkill[]>(fallbackSkills);
+
+  useEffect(() => {
+    void loadSkills().then(setSkills);
+  }, []);
+
   return (
     <section id="skills" className="mx-auto w-full px-6 py-16 md:px-[6vw] md:py-20">
       <div className="mb-12 text-left">

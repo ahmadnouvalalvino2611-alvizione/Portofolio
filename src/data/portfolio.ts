@@ -59,7 +59,8 @@ export const content = {
     skills: { label: "02 / KEAHLIAN", title: "Keahlian", highlight: "Saya", description: "Teknologi yang sedang saya pelajari dan gunakan." },
     projects: { label: "03 / PROYEK TERPILIH", title: "Hal-hal yang", highlight: "pernah saya buat.", description: "Eksperimen kecil yang terus berkembang menjadi pengalaman." },
     education: { label: "04 / PENDIDIKAN", title: "Riwayat Pendidikan", highlight: "Saya" },
-    contact: { label: "05 / KONTAK", title: "Hubungi Saya.", description: "Punya pertanyaan, peluang kerja sama, atau ingin berdiskusi? Silakan hubungi saya melalui email.", cta: "Kirim Email", informationTitle: "Kontak Saya", followTitle: "Sosial Media Saya", emailLabel: "Email", phoneLabel: "Telepon", locationLabel: "Lokasi" }
+    experience: { label: "05 / PENGALAMAN", title: "Pengalaman", highlight: "Saya" },
+    contact: { label: "06 / KONTAK", title: "Hubungi Saya.", description: "Punya pertanyaan, peluang kerja sama, atau ingin berdiskusi? Silakan hubungi saya melalui email.", cta: "Kirim Email", informationTitle: "Kontak Saya", followTitle: "Sosial Media Saya", emailLabel: "Email", phoneLabel: "Telepon", locationLabel: "Lokasi" }
   },
   projects: { filterAll: "Semua", caseStudy: "LIHAT STUDI KASUS ↗", modal: "STUDI KASUS" },
   aboutHeading: ""
@@ -71,6 +72,7 @@ export const navigation = [
   { label: "Tentang", href: "#about" },
   { label: "Keahlian", href: "#skills" },
   { label: "Proyek", href: "#projects" },
+  { label: "Pengalaman", href: "#experience" },
   { label: "Kontak", href: "#contact" }
 ];
 
@@ -119,8 +121,8 @@ export const projects = [
     image: "/WebPengingatTugas.webp",
     tech: ["AdonisJS", "Edge", "MySQL (TiDB)", "Alpine.js"],
     status: "Dalam Pengembangan",
-    repo: "https://github.com/ahmadnouvalalvino2611-alvizione/Portofolio",
-    demo: "https://portofolio-alvino-five.vercel.app/",
+    repo: "https://github.com/ahmadnouvalalvino2611-alvizione/WebPengingatTugas",
+    demo: "https://web-pengingat-tugas-psi.vercel.app/",
     featured: true,
   },
   {
