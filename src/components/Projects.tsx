@@ -1,13 +1,19 @@
 import { useEffect, useState } from "react";
 import { ArrowUpRight, ExternalLink, GitBranch, X } from "lucide-react";
-import { content, projects } from "../data/portfolio";
+import { content, projects as fallbackProjects } from "../data/portfolio";
+import { loadProjects, type PortfolioProject } from "../lib/portfolioService";
 
 export default function Projects() {
+  const [projects, setProjects] = useState<PortfolioProject[]>(fallbackProjects);
   const [filter, setFilter] = useState(content.projects.filterAll);
   const [selectedId, setSelectedId] = useState<number | null>(null);
   const filters = [content.projects.filterAll, ...new Set(projects.flatMap((project) => project.tech))];
   const visibleProjects = filter === content.projects.filterAll ? projects : projects.filter((project) => project.tech.includes(filter));
   const selectedProject = projects.find((project) => project.id === selectedId);
+
+  useEffect(() => {
+    void loadProjects().then(setProjects);
+  }, []);
 
   useEffect(() => {
     if (!selectedProject) return;

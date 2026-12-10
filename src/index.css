@@ -68,6 +68,19 @@ body {
   margin: 0;
 }
 
+.admin-shell { background: #080808; color: #f5f5f5; }
+.admin-panel { border: 1px solid #292929; background: rgba(21, 21, 21, .82); box-shadow: 0 16px 40px rgba(0,0,0,.2); }
+.admin-kicker { color: #f6d45a; font: 10px ui-monospace, Consolas, monospace; letter-spacing: .16em; text-transform: uppercase; }
+.admin-field { display: grid; gap: 8px; color: #a5a39b; font-size: 12px; }
+.admin-field input, .admin-field textarea { width: 100%; border: 1px solid #3c3c38; border-radius: 2px; background: #0d0d0d; padding: 11px 12px; color: #f5f5f5; outline: none; transition: border-color .2s ease, box-shadow .2s ease; }
+.admin-field input:focus, .admin-field textarea:focus { border-color: #f6d45a; box-shadow: 0 0 0 2px rgba(246,212,90,.12); }
+.admin-field input[type="file"] { padding: 8px; }
+.admin-primary, .admin-secondary { display: inline-flex; align-items: center; justify-content: center; gap: 8px; border: 1px solid #f6d45a; border-radius: 2px; padding: 11px 15px; font-size: 12px; font-weight: 700; transition: background .2s ease, color .2s ease, border-color .2s ease; }
+.admin-primary { background: #f6d45a; color: #080808; }.admin-primary:hover { background: #fff; border-color: #fff; }.admin-primary:disabled { cursor: wait; opacity: .6; }
+.admin-secondary { border-color: #3c3c38; color: #f5f5f5; }.admin-secondary:hover { border-color: #f6d45a; color: #f6d45a; }
+.admin-list-row { display: flex; align-items: center; justify-content: space-between; gap: 16px; border: 1px solid #292929; padding: 13px 14px; }.admin-list-row strong, .admin-list-row span { display: block; }.admin-list-row strong { color: #f5f5f5; font-size: 14px; }.admin-list-row span { margin-top: 4px; color: #a5a39b; font-size: 11px; }
+.admin-icon-button { display: grid; size: 32px; min-width: 32px; height: 32px; place-items: center; border: 1px solid #3c3c38; color: #f6d45a; transition: background .2s ease, color .2s ease; }.admin-icon-button:hover { background: #f6d45a; color: #080808; }.admin-icon-button.danger { color: #fca5a5; }.admin-icon-button.danger:hover { background: #fca5a5; color: #080808; }
+
 h1,
 h2 {
   font-family: var(--heading);

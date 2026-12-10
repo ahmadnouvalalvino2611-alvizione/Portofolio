@@ -1,4 +1,6 @@
-import { hobbies } from "../data/portfolio";
+import { useEffect, useState } from "react";
+import { hobbies as fallbackHobbies } from "../data/portfolio";
+import { loadHobbies, type PortfolioHobby } from "../lib/portfolioService";
 
 const hobbyDescriptions: Record<string, string> = {
   Berlari: "Menjaga energi dan melatih konsistensi di luar.",
@@ -8,6 +10,12 @@ const hobbyDescriptions: Record<string, string> = {
 };
 
 export default function Hobbies() {
+  const [hobbies, setHobbies] = useState<PortfolioHobby[]>(fallbackHobbies);
+
+  useEffect(() => {
+    void loadHobbies().then(setHobbies);
+  }, []);
+
   return (
     <section id="hobbies" className="scroll-text-reveal mx-auto w-full border-t border-white/10 px-6 py-20 md:px-[6vw] md:py-28">
       <div className="mb-14 flex flex-col justify-between gap-7 md:flex-row md:items-end">
@@ -28,7 +36,7 @@ export default function Hobbies() {
                 <h3 className="text-lg font-bold uppercase leading-tight tracking-wide text-white">{hobby.title}</h3>
               </figcaption>
             </figure>
-            <p className="flex-1 p-5 text-sm leading-6 text-[#91a0b6]">{hobbyDescriptions[hobby.title]}</p>
+            <p className="flex-1 p-5 text-sm leading-6 text-[#91a0b6]">{hobby.description || hobbyDescriptions[hobby.title] || "Aktivitas yang membantu saya terus berkembang."}</p>
           </article>
         ))}
       </div>

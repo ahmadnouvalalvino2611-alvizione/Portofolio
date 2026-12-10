@@ -1,7 +1,15 @@
 import { CalendarDays, MapPin } from "lucide-react";
-import { content, profile } from "../data/portfolio";
+import { useEffect, useState } from "react";
+import { content, profile as fallbackProfile } from "../data/portfolio";
+import { loadProfile, type PortfolioProfile } from "../lib/portfolioService";
 
 export default function About() {
+  const [profile, setProfile] = useState<PortfolioProfile>(fallbackProfile);
+
+  useEffect(() => {
+    void loadProfile().then(setProfile);
+  }, []);
+
   return (
     <section id="about" className="about-section scroll-text-reveal mx-auto w-full px-6 py-16 md:px-[6vw] md:py-20">
       <div className="about-heading mb-12 text-left">
