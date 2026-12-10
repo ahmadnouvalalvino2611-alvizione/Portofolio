@@ -861,6 +861,19 @@ nav.sticky > button { flex-shrink: 0; }
   background: var(--portfolio-panel);
 }
 
+#experience {
+  background-repeat: repeat;
+  background-size: 24px 24px;
+}
+
+[data-theme="dark"] #experience {
+  background-image: radial-gradient(circle, rgba(246, 212, 90, .14) 1px, transparent 1.2px) !important;
+}
+
+[data-theme="light"] #experience {
+  background-image: radial-gradient(circle, rgba(23, 32, 51, .12) 1px, transparent 1.2px) !important;
+}
+
 #experience .experience-card {
   min-height: 220px;
   border: 0 !important;
