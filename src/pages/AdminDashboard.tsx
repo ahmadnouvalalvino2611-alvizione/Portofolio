@@ -115,12 +115,13 @@ export default function AdminDashboard() {
   function handleImagePreview(event: ChangeEvent<HTMLInputElement>, setter: (file: File | undefined) => void) { setter(event.target.files?.[0]); }
 
   return (
-    <main className="admin-shell min-h-screen px-4 py-6 md:px-[5vw] md:py-10">
+    <main className="admin-shell admin-dashboard-shell min-h-screen px-4 py-6 md:px-[5vw] md:py-10">
       <div className="mx-auto max-w-7xl">
-        <header className="mb-8 flex flex-col justify-between gap-5 border-b border-white/10 pb-6 md:flex-row md:items-end"><div><p className="admin-kicker">PORTFOLIO CONTROL ROOM</p><h1 className="mt-2 text-4xl font-bold text-[#f5f5f5] md:text-6xl">Admin Dashboard.</h1><p className="mt-3 text-sm text-[#a5a39b]">Login sebagai {email || "admin"}</p></div><button type="button" onClick={logout} className="admin-secondary self-start"><LogOut size={15} /> Logout</button></header>
+        <header className="admin-dashboard-header mb-8"><div className="admin-brand-lockup"><span className="admin-brand-mark">AN</span><div><p className="admin-kicker">PORTFOLIO CONTROL ROOM</p><h1>Admin Dashboard.</h1><p>Login sebagai {email || "admin"}</p></div></div><button type="button" onClick={logout} className="admin-secondary self-start"><LogOut size={15} /> Logout</button></header>
         {notice && <p className="mb-5 border border-[#f6d45a]/40 bg-[#f6d45a]/10 p-3 text-sm text-[#f6d45a]">{notice}</p>}
         {error && <p className="mb-5 border border-red-400/40 bg-red-400/10 p-3 text-sm text-red-200">{error}</p>}
-        <nav className="mb-7 flex gap-2 overflow-x-auto border-b border-white/10 pb-2">{tabs.map((item) => <button type="button" className={`whitespace-nowrap px-4 py-3 text-sm transition ${tab === item.key ? "bg-[#f6d45a] font-bold text-[#080808]" : "text-[#a5a39b] hover:text-[#f6d45a]"}`} onClick={() => setTab(item.key)} key={item.key}>{item.label}</button>)}</nav>
+        <div className="admin-metric-grid mb-7"><Metric label="Projects" value={projects.length} /><Metric label="Skills" value={skills.length} /><Metric label="Hobbies" value={hobbies.length} /><Metric label="Status" value="LIVE" /></div>
+        <nav className="admin-tabs mb-7" aria-label="Admin modules">{tabs.map((item, index) => <button type="button" className={`admin-tab ${tab === item.key ? "is-active" : ""}`} onClick={() => setTab(item.key)} key={item.key}><span>0{index + 1}</span>{item.label}</button>)}</nav>
         {tab === "profile" && <ProfilePanel form={profileForm} setForm={setProfileForm} onSubmit={saveProfile} onFile={(event) => handleImagePreview(event, setProfileFile)} />}
         {tab === "projects" && <ProjectsPanel projects={projects} draft={projectDraft} setField={setProjectField} onSubmit={saveProject} onEdit={editProject} onDelete={(id) => void deleteRow("projects", id)} />}
         {tab === "skills" && <SkillsPanel skills={skills} form={skillForm} setForm={setSkillForm} onSubmit={addSkill} onDelete={(row) => void deleteRow("skills", row.id, asString(row.name))} />}
@@ -129,6 +130,8 @@ export default function AdminDashboard() {
     </main>
   );
 }
+
+function Metric({ label, value }: { label: string; value: number | string }) { return <div className="admin-metric"><span>{label}</span><strong>{value}</strong></div>; }
 
 function Panel({ title, children }: { title: string; children: ReactNode }) { return <section className="admin-panel p-5 md:p-7"><div className="mb-6 flex items-center justify-between"><h2 className="text-2xl font-bold text-[#f5f5f5]">{title}</h2><span className="admin-kicker">CRUD MODULE</span></div>{children}</section>; }
 function ProfilePanel({ form, setForm, onSubmit, onFile }: { form: { name: string; role: string; description: string; about: string; avatar_url: string }; setForm: Dispatch<SetStateAction<{ name: string; role: string; description: string; about: string; avatar_url: string }>>; onSubmit: (event: FormEvent) => void; onFile: (event: ChangeEvent<HTMLInputElement>) => void }) { return <Panel title="Profile"><form className="grid gap-5 md:grid-cols-2" onSubmit={onSubmit}><Field label="Nama" value={form.name} onChange={(value) => setForm((current) => ({ ...current, name: value }))} /><Field label="Role" value={form.role} onChange={(value) => setForm((current) => ({ ...current, role: value }))} /><Field label="Avatar URL" value={form.avatar_url} onChange={(value) => setForm((current) => ({ ...current, avatar_url: value }))} /><label className="admin-field"><span>Upload avatar</span><input type="file" accept="image/*" onChange={onFile} /></label><Field label="Deskripsi singkat" value={form.description} onChange={(value) => setForm((current) => ({ ...current, description: value }))} area /><Field label="Tentang (satu paragraf per baris)" value={form.about} onChange={(value) => setForm((current) => ({ ...current, about: value }))} area /><button className="admin-primary md:col-span-2" type="submit"><Save size={16} /> Simpan Profile</button></form></Panel> }
