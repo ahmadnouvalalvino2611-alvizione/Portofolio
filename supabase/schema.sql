@@ -58,22 +58,42 @@ alter table public.skills enable row level security;
 alter table public.hobbies enable row level security;
 alter table public.experiences enable row level security;
 
+drop policy if exists "Public can read portfolio profile" on public.profile;
 create policy "Public can read portfolio profile" on public.profile for select using (true);
+drop policy if exists "Public can read portfolio projects" on public.projects;
 create policy "Public can read portfolio projects" on public.projects for select using (true);
+drop policy if exists "Public can read portfolio skills" on public.skills;
 create policy "Public can read portfolio skills" on public.skills for select using (true);
+drop policy if exists "Public can read portfolio hobbies" on public.hobbies;
 create policy "Public can read portfolio hobbies" on public.hobbies for select using (true);
+drop policy if exists "Public can read published portfolio experiences" on public.experiences;
 create policy "Public can read published portfolio experiences" on public.experiences for select using (published = true);
+drop policy if exists "Authenticated admins manage profile" on public.profile;
 create policy "Authenticated admins manage profile" on public.profile for all to authenticated using (true) with check (true);
+drop policy if exists "Authenticated admins manage projects" on public.projects;
 create policy "Authenticated admins manage projects" on public.projects for all to authenticated using (true) with check (true);
+drop policy if exists "Authenticated admins manage skills" on public.skills;
 create policy "Authenticated admins manage skills" on public.skills for all to authenticated using (true) with check (true);
+drop policy if exists "Authenticated admins manage hobbies" on public.hobbies;
 create policy "Authenticated admins manage hobbies" on public.hobbies for all to authenticated using (true) with check (true);
+drop policy if exists "Authenticated admins manage experiences" on public.experiences;
 create policy "Authenticated admins manage experiences" on public.experiences for all to authenticated using (true) with check (true);
+
+-- Hak akses tabel tetap diperlukan selain policy RLS.
+grant usage on schema public to anon, authenticated;
+grant select on table public.experiences to anon, authenticated;
+grant insert, update, delete on table public.experiences to authenticated;
+grant usage, select on sequence public.experiences_id_seq to authenticated;
 
 insert into storage.buckets (id, name, public)
 values ('portofolio-images', 'portofolio-images', true)
 on conflict (id) do update set public = true;
 
+drop policy if exists "Public can view portfolio images" on storage.objects;
 create policy "Public can view portfolio images" on storage.objects for select using (bucket_id = 'portofolio-images');
+drop policy if exists "Authenticated admins upload portfolio images" on storage.objects;
 create policy "Authenticated admins upload portfolio images" on storage.objects for insert to authenticated with check (bucket_id = 'portofolio-images');
+drop policy if exists "Authenticated admins update portfolio images" on storage.objects;
 create policy "Authenticated admins update portfolio images" on storage.objects for update to authenticated using (bucket_id = 'portofolio-images') with check (bucket_id = 'portofolio-images');
+drop policy if exists "Authenticated admins delete portfolio images" on storage.objects;
 create policy "Authenticated admins delete portfolio images" on storage.objects for delete to authenticated using (bucket_id = 'portofolio-images');
