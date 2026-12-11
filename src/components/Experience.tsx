@@ -15,12 +15,12 @@ export default function Experience() {
   return (
     <section id="experience" className="scroll-text-reveal mx-auto w-full px-6 py-16 md:px-[6vw] md:py-20">
       <div className="mb-12 text-left">
-        <span className="font-mono text-xs tracking-[.2em] text-[#ff6b3d]">{content.sections.experience.label}</span>
-        <h2 className="mt-4 font-serif text-5xl font-medium tracking-tight md:text-7xl">{content.sections.experience.title} <span className="text-[#ff6b3d]">{content.sections.experience.highlight}</span></h2>
+        <span className="font-mono text-xs tracking-[.2em] text-[#f6d45a]">{content.sections.experience.label}</span>
+        <h2 className="mt-4 font-serif text-5xl font-medium tracking-tight md:text-7xl">{content.sections.experience.title} <span className="text-[#f6d45a]">{content.sections.experience.highlight}</span></h2>
       </div>
-      <div className="grid gap-4 md:grid-cols-2">
+      <div className="experience-list grid gap-4">
         {experiences.map((item) => (
-          <article className="border border-white/10 bg-[#111] p-6" key={item.id}>
+          <article className="experience-card border border-white/10 bg-[#111] p-6" key={item.id}>
             <div className="mb-5 flex items-start justify-between gap-4">
               <div className="grid size-11 shrink-0 place-items-center rounded-full bg-[#f6d45a] text-[#080808]"><BriefcaseBusiness size={19} /></div>
               <span className="font-mono text-xs text-[#a5a39b]">{item.startDate}{item.endDate ? ` — ${item.endDate}` : " — Sekarang"}</span>
