@@ -7,6 +7,12 @@ export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
   const [isDark, setIsDark] = useState(() => localStorage.getItem("portfolio-theme") !== "light");
 
+  const toggleTheme = () => {
+    document.documentElement.classList.add("theme-transition");
+    setIsDark((current) => !current);
+    window.setTimeout(() => document.documentElement.classList.remove("theme-transition"), 450);
+  };
+
   useEffect(() => {
     document.documentElement.dataset.theme = isDark ? "dark" : "light";
     localStorage.setItem("portfolio-theme", isDark ? "dark" : "light");
@@ -51,8 +57,8 @@ export default function Navbar() {
 
       <button
         type="button"
-        className="order-2 grid size-9 place-items-center rounded-full border border-white/15 text-[#f6d45a] transition hover:border-[#f6d45a] hover:text-[#f6d45a] md:order-none"
-        onClick={() => setIsDark((current) => !current)}
+        className="theme-toggle order-2 grid size-9 place-items-center rounded-full border border-white/15 text-[#f6d45a] transition hover:border-[#f6d45a] hover:text-[#f6d45a] md:order-none"
+        onClick={toggleTheme}
         aria-label={isDark ? "Aktifkan light mode" : "Aktifkan dark mode"}
         title={isDark ? "Light mode" : "Dark mode"}
       >

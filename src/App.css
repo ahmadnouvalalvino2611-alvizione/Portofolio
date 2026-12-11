@@ -241,6 +241,30 @@ body { background: var(--paper); color: var(--ink); font-family: Arial, Helvetic
 .brand-copy small, .hero-greeting, .hero-description, .section-heading p, .about-text p, .project-content p, .info-card p, .education-card p { color: var(--muted); }
 .navbar .nav-links a, .nav-status { color: var(--muted); }.navbar .nav-links a:hover { background: var(--lime); color: var(--ink); }
 .theme-toggle { border: 1px solid var(--line); background: transparent; color: var(--ink); border-radius: 50%; width: 32px; height: 32px; cursor: pointer; font-size: 17px; }
+.theme-toggle svg { transition: transform .35s ease, opacity .25s ease; }
+.theme-toggle:hover svg { transform: rotate(18deg) scale(1.08); }
+
+/* Animate the visual theme change without affecting layout or reveal animations. */
+html.theme-transition,
+html.theme-transition body,
+html.theme-transition #root,
+html.theme-transition .site-shell,
+html.theme-transition nav,
+html.theme-transition section,
+html.theme-transition article,
+html.theme-transition footer,
+html.theme-transition button,
+html.theme-transition a,
+html.theme-transition h1,
+html.theme-transition h2,
+html.theme-transition h3,
+html.theme-transition h4,
+html.theme-transition p,
+html.theme-transition span,
+html.theme-transition strong,
+html.theme-transition div {
+  transition: background-color .4s ease, color .4s ease, border-color .4s ease, box-shadow .4s ease, opacity .25s ease;
+}
 .navbar .nav-cta { border-color: var(--ink); color: var(--ink); }.navbar .nav-cta:hover { background: var(--lime); border-color: var(--lime); color: var(--ink); }
 .section { width: min(1180px, 100%); padding: 120px 38px; }
 .hero { min-height: 700px; padding-top: 90px; border-bottom: 1px solid var(--line); }
