@@ -1,4 +1,4 @@
-import { Mail, MapPin, Music2, Phone } from "lucide-react";
+import { ArrowUpRight, Mail, Music2, Phone } from "lucide-react";
 import { content, profile } from "../data/portfolio";
 
 function GithubMark() {
@@ -11,45 +11,30 @@ function InstagramMark() {
 
 export default function Contact() {
   return (
-    <section id="contact" className="mx-auto w-full px-6 py-16 md:px-[6vw] md:py-20">
+    <section id="contact" className="scroll-text-reveal mx-auto w-full px-6 py-16 md:px-[6vw] md:py-20">
       <div className="mb-8 text-left">
-        <span className="font-mono text-xs tracking-[.2em] text-[#a5a39b]">{content.sections.contact.label}</span>
+        <span className="font-mono text-xs tracking-[.2em] text-[#ff6b3d]">{content.sections.contact.label}</span>
         <h2 className="mt-4 font-serif text-5xl font-medium tracking-tight md:text-7xl">{content.sections.contact.title}</h2>
       </div>
 
-      <div className="grid gap-6 lg:grid-cols-[1.1fr_0.9fr]">
-        <div className="rounded-2xl border border-white/10 bg-[#151d2d] p-8 md:p-10">
-          <h3 className="mb-8 text-2xl font-bold text-[#f8fafc]">{content.sections.contact.informationTitle}</h3>
-          <div className="space-y-6">
-            <a href={`mailto:${profile.email}`} className="flex items-center gap-4 rounded-xl transition hover:text-[#ff6b3d]">
-              <span className="grid size-12 shrink-0 place-items-center rounded-xl border border-cyan-400/30 bg-cyan-400/10 text-cyan-300"><Mail size={21} /></span>
-              <span className="text-left"><strong className="block text-sm font-normal text-[#a5a39b]">{content.sections.contact.emailLabel}</strong><span className="text-sm text-[#f8fafc]">{profile.email}</span></span>
+      <div className="contact-reference-layout">
+        <div>
+          <h3 className="mb-5 text-2xl font-bold text-[#f8fafc]">{content.sections.contact.informationTitle}</h3>
+          <div className="contact-reference-links">
+            <a href={profile.github} target="_blank" rel="noreferrer" className="contact-reference-link contact-brand-github">
+              <span className="contact-reference-icon"><GithubMark /></span><span><small>GitHub</small>{profile.github.split("/").filter(Boolean).pop()}</span><ArrowUpRight size={16} />
             </a>
-            <a href={`https://wa.me/62${profile.phone.slice(1)}`} target="_blank" rel="noreferrer" className="flex items-center gap-4 rounded-xl transition hover:text-[#ff6b3d]">
-              <span className="grid size-12 shrink-0 place-items-center rounded-xl border border-cyan-400/30 bg-cyan-400/10 text-cyan-300"><Phone size={21} /></span>
-              <span className="text-left"><strong className="block text-sm font-normal text-[#a5a39b]">{content.sections.contact.phoneLabel}</strong><span className="text-sm text-[#f8fafc]">{profile.phone}</span></span>
+            <a href={`mailto:${profile.email}`} className="contact-reference-link contact-brand-email">
+              <span className="contact-reference-icon"><Mail size={17} /></span><span><small>{content.sections.contact.emailLabel}</small>{profile.email}</span><ArrowUpRight size={16} />
             </a>
-            <div className="flex items-center gap-4">
-              <span className="grid size-12 shrink-0 place-items-center rounded-xl border border-cyan-400/30 bg-cyan-400/10 text-cyan-300"><MapPin size={21} /></span>
-              <span className="text-left"><strong className="block text-sm font-normal text-[#a5a39b]">{content.sections.contact.locationLabel}</strong><span className="text-sm text-[#f8fafc]">{profile.location}</span></span>
-            </div>
-          </div>
-        </div>
-
-        <div className="rounded-2xl border border-white/10 bg-[#151d2d] p-8 md:p-10">
-          <h3 className="mb-8 text-2xl font-bold text-[#f8fafc]">{content.sections.contact.followTitle}</h3>
-          <div className="space-y-6">
-            <a href={profile.github} target="_blank" rel="noreferrer" aria-label="GitHub" className="flex items-center gap-4 rounded-xl transition hover:text-[#ff6b3d]">
-              <span className="grid size-12 shrink-0 place-items-center rounded-xl border border-cyan-400/30 bg-cyan-400/10 text-cyan-300"><GithubMark /></span>
-              <span className="text-left"><strong className="block text-sm font-normal text-[#a5a39b]">GitHub</strong><span className="text-sm text-[#f8fafc]">ahmadnouvalalvino-alvizione</span></span>
+            <a href={`https://wa.me/${profile.phone.replace(/\D/g, "")}`} target="_blank" rel="noreferrer" className="contact-reference-link contact-brand-whatsapp">
+              <span className="contact-reference-icon"><Phone size={17} /></span><span><small>WhatsApp</small>{profile.phone}</span><ArrowUpRight size={16} />
             </a>
-            <a href={profile.instagram} target="_blank" rel="noreferrer" aria-label="Instagram" className="flex items-center gap-4 rounded-xl transition hover:text-[#ff6b3d]">
-              <span className="grid size-12 shrink-0 place-items-center rounded-xl border border-cyan-400/30 bg-cyan-400/10 text-cyan-300"><InstagramMark /></span>
-              <span className="text-left"><strong className="block text-sm font-normal text-[#a5a39b]">Instagram</strong><span className="text-sm text-[#f8fafc]">@ahmadnouvalalvino</span></span>
+            <a href={profile.instagram} target="_blank" rel="noreferrer" className="contact-reference-link contact-brand-instagram">
+              <span className="contact-reference-icon"><InstagramMark /></span><span><small>Instagram</small>@alvizione</span><ArrowUpRight size={16} />
             </a>
-            <a href={profile.tiktok} target="_blank" rel="noreferrer" aria-label="TikTok" className="flex items-center gap-4 rounded-xl transition hover:text-[#ff6b3d]">
-              <span className="grid size-12 shrink-0 place-items-center rounded-xl border border-cyan-400/30 bg-cyan-400/10 text-cyan-300"><Music2 size={21} /></span>
-              <span className="text-left"><strong className="block text-sm font-normal text-[#a5a39b]">TikTok</strong><span className="text-sm text-[#f8fafc]">@kalivaro67</span></span>
+            <a href={profile.tiktok} target="_blank" rel="noreferrer" className="contact-reference-link contact-brand-tiktok">
+              <span className="contact-reference-icon"><Music2 size={17} /></span><span><small>TikTok</small>@kalivaro67</span><ArrowUpRight size={16} />
             </a>
           </div>
         </div>
