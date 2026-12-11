@@ -101,11 +101,11 @@ export const favoriteSongs = [
 ];
 
 export const favoriteFilms = [
-  { title: "Godzilla: King of the Monsters", image: "/film-godzilla.webp" },
-  { title: "Transformers: The Last Knight", image: "/film-transformers.webp" },
-  { title: "Uncharted", image: "/film-uncharted.webp" },
-  { title: "Spider-Man: No Way Home", image: "/film-spider-man.webp" },
-  { title: "Sunshine Through the Rain", image: "/film-sunshine-through-rain.webp" }
+  { title: "Godzilla: King of the Monsters", genre: "Action · Sci-Fi", image: "/film-godzilla.webp" },
+  { title: "Transformers: The Last Knight", genre: "Action · Sci-Fi", image: "/film-transformers.webp" },
+  { title: "Uncharted", genre: "Action · Adventure", image: "/film-uncharted.webp" },
+  { title: "Spider-Man: No Way Home", genre: "Action · Superhero", image: "/film-spider-man.webp" },
+  { title: "Sunshine Through the Rain", genre: "Romance · Drama", image: "/film-sunshine-through-rain.webp" }
 ];
 
 const devIcon = (name: string) =>

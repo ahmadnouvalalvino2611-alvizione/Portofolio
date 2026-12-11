@@ -1,4 +1,4 @@
-import { CalendarDays } from "lucide-react";
+import { CalendarDays, X } from "lucide-react";
 import { useEffect, useState } from "react";
 import { content, favoriteFilms, favoriteGames, favoriteSongs, hobbies as fallbackHobbies, profile as fallbackProfile } from "../data/portfolio";
 import { loadHobbies, loadProfile, type PortfolioHobby, type PortfolioProfile } from "../lib/portfolioService";
@@ -6,12 +6,24 @@ import { loadHobbies, loadProfile, type PortfolioHobby, type PortfolioProfile } 
 export default function About() {
   const [profile, setProfile] = useState<PortfolioProfile>(fallbackProfile);
   const [hobbies, setHobbies] = useState<PortfolioHobby[]>(fallbackHobbies);
+  const [selectedFilm, setSelectedFilm] = useState<(typeof favoriteFilms)[number] | null>(null);
   const aboutSection = content.sections.about;
 
   useEffect(() => {
     void loadProfile().then(setProfile);
     void loadHobbies().then(setHobbies);
   }, []);
+
+  useEffect(() => {
+    if (!selectedFilm) return;
+    const closeOnEscape = (event: KeyboardEvent) => event.key === "Escape" && setSelectedFilm(null);
+    document.addEventListener("keydown", closeOnEscape);
+    document.body.style.overflow = "hidden";
+    return () => {
+      document.removeEventListener("keydown", closeOnEscape);
+      document.body.style.overflow = "";
+    };
+  }, [selectedFilm]);
 
   return (
     <section id="about" className="about-section scroll-text-reveal mx-auto w-full px-6 py-16 md:px-[6vw] md:py-20">
@@ -69,10 +81,18 @@ export default function About() {
 
           <article className="about-taste-row about-taste-films">
             <div className="about-taste-index">04</div>
-            <div className="about-taste-copy"><span>CERITA FAVORIT</span><h4>Film & Serial Favorit</h4><div className="about-film-strip">{favoriteFilms.map((film) => <figure key={film.title}><img src={film.image} alt={film.title} loading="lazy" /><figcaption>{film.title}</figcaption></figure>)}</div></div>
+            <div className="about-taste-copy"><span>CERITA FAVORIT</span><h4>Film & Serial Favorit</h4><div className="about-film-strip">{favoriteFilms.map((film) => <button type="button" className="about-film-card" key={film.title} onClick={() => setSelectedFilm(film)}><img src={film.image} alt={film.title} loading="lazy" /><span>{film.title}</span></button>)}</div></div>
           </article>
         </div>
       </div>
+
+      {selectedFilm && <div className="about-film-modal" role="presentation" onClick={() => setSelectedFilm(null)}>
+        <article className="about-film-modal-card" role="dialog" aria-modal="true" aria-label={`Detail ${selectedFilm.title}`} onClick={(event) => event.stopPropagation()}>
+          <button type="button" className="about-film-modal-close" onClick={() => setSelectedFilm(null)} aria-label="Tutup detail film"><X size={18} /></button>
+          <img src={selectedFilm.image} alt={selectedFilm.title} />
+          <div><span>GENRE</span><h3>{selectedFilm.title}</h3><p>{selectedFilm.genre}</p></div>
+        </article>
+      </div>}
     </section>
   );
 }
