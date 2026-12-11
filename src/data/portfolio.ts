@@ -68,7 +68,6 @@ export const content = {
 
 export const navigation = [
   { label: "Beranda", href: "#home" },
-  { label: "Hobi", href: "#hobbies" },
   { label: "Tentang", href: "#about" },
   { label: "Keahlian", href: "#skills" },
   { label: "Proyek", href: "#projects" },

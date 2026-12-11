@@ -1,4 +1,4 @@
-import { ArrowUpRight, Mail, MapPin, Music2, Phone } from "lucide-react";
+import { ArrowUpRight, Mail, Music2, Phone } from "lucide-react";
 import { content, profile } from "../data/portfolio";
 
 function GithubMark() {
@@ -35,9 +35,6 @@ export default function Contact() {
             </a>
             <a href={profile.tiktok} target="_blank" rel="noreferrer" className="contact-reference-link contact-brand-tiktok">
               <span className="contact-reference-icon"><Music2 size={17} /></span><span><small>TikTok</small>@kalivaro67</span><ArrowUpRight size={16} />
-            </a>
-            <a href={profile.locationUrl} target="_blank" rel="noreferrer" className="contact-reference-link contact-brand-location">
-              <span className="contact-reference-icon"><MapPin size={17} /></span><span><small>{content.sections.contact.locationLabel}</small>{profile.shortLocation}</span><ArrowUpRight size={16} />
             </a>
           </div>
         </div>
