@@ -69,6 +69,7 @@ export async function loadProfile(): Promise<PortfolioProfile> {
     instagram: text(row, "instagram") ?? fallbackProfile.instagram,
     tiktok: text(row, "tiktok") ?? fallbackProfile.tiktok,
     description: text(row, "description") ?? fallbackProfile.description,
+    about: list(row.about, fallbackProfile.about),
     avatar: text(row, "avatar_url", "avatar")
   };
 }

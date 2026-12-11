@@ -21,23 +21,23 @@ export const profile = {
   description:
     "Junior Web Developer dan siswa Rekayasa Perangkat Lunak yang memiliki ketertarikan dalam pengembangan aplikasi web, khususnya frontend dan backend development. Saya senang membangun aplikasi web yang responsif, fungsional, dan mudah digunakan.",
   about: [
-    "Saya Ahmad Nouval Alvino, siswa kelas XI Rekayasa Perangkat Lunak di SMK PGRI Wlingi. Saya memiliki ketertarikan dalam pengembangan aplikasi web, khususnya frontend dan backend development.",
-    "Saya telah mempelajari HTML, CSS, JavaScript, TypeScript, PHP, Laravel, React, dan database MySQL. Melalui berbagai proyek pribadi dan tugas pembelajaran, saya terus mengembangkan kemampuan dalam membangun aplikasi web yang responsif, fungsional, dan mudah digunakan."
+    "Saya Ahmad Nouval Alvino, siswa Rekayasa Perangkat Lunak di SMK PGRI Wlingi yang sedang membangun dasar sebagai Junior Web Developer. Saya tertarik memahami bagaimana sebuah website dirancang, dikembangkan, dan digunakan.",
+    "Di sekolah, saya sudah mempelajari PHP, Laravel, routing, template, dan database MySQL. Saat menjalani PKL, saya sedang memperdalam TypeScript, React.js, dan Tailwind CSS melalui latihan serta proyek yang dikerjakan secara bertahap."
   ],
-  aboutIntroduction: "Hello! I'm Ahmad Nouval Alvino, a Software Engineering student with a strong interest in web development and technology. I enjoy learning new technologies, building websites, and turning ideas into functional digital experiences.",
+  aboutIntroduction: "Saya adalah siswa RPL yang sedang belajar menjadi Junior Web Developer. Setelah mempelajari Laravel dan dasar backend di sekolah, sekarang saya menggunakan pengalaman PKL untuk belajar TypeScript, React.js, dan Tailwind CSS secara lebih nyata.",
   journey: [
-    { label: "Started Learning", title: "HTML & CSS basics", description: "Mengenal dasar-dasar struktur halaman dan styling untuk membangun tampilan web." },
-    { label: "Web Development", title: "Building websites", description: "Mulai membuat dan mengembangkan website melalui tugas sekolah serta proyek mandiri." },
-    { label: "Backend Development", title: "Laravel & databases", description: "Mempelajari Laravel, routing, template, dan pengelolaan database untuk aplikasi web." },
-    { label: "Continuous Learning", title: "Exploring new ideas", description: "Terus meningkatkan kemampuan melalui proyek dan eksplorasi teknologi baru." }
+    { label: "Dasar Web", title: "HTML, CSS & JavaScript", description: "Mempelajari struktur halaman, styling, dan logika dasar untuk membuat website interaktif." },
+    { label: "Backend", title: "PHP, Laravel & MySQL", description: "Mempelajari routing, template, autentikasi, dan pengelolaan database untuk aplikasi web." },
+    { label: "Project Practice", title: "Membangun aplikasi web", description: "Menerapkan pembelajaran melalui tugas sekolah, proyek pribadi, dan eksperimen kecil." },
+    { label: "PKL", title: "TypeScript, React.js & Tailwind", description: "Saat PKL, memperdalam frontend modern dengan TypeScript, React.js, dan Tailwind CSS." }
   ],
   technicalInterests: [
-    { title: "Frontend Development", description: "Membuat antarmuka web yang responsif, jelas, dan mudah digunakan.", status: "Currently learning" },
-    { title: "Backend Development", description: "Memahami logika aplikasi, routing, dan proses data di balik layar.", status: "Currently learning" },
-    { title: "Database Management", description: "Menyusun dan mengelola data agar aplikasi tetap terorganisir.", status: "Familiar" },
-    { title: "UI/UX Design", description: "Mengeksplorasi hierarki visual dan pengalaman pengguna yang lebih baik.", status: "Exploring" }
+    { title: "TypeScript & React.js", description: "Sedang belajar membangun komponen frontend yang terstruktur dan mudah dikembangkan saat PKL.", status: "PKL learning" },
+    { title: "Tailwind CSS", description: "Mempelajari cara menyusun UI yang responsif dan konsisten dengan utility class.", status: "PKL learning" },
+    { title: "Laravel & Backend", description: "Sudah mempelajari routing, template, proses data, dan dasar pembuatan aplikasi dengan Laravel.", status: "Learned" },
+    { title: "Database Management", description: "Menyusun dan mengelola data agar aplikasi tetap terorganisir.", status: "Familiar" }
   ],
-  vision: "My goal is to become a professional Web Developer, continuously improve my technical skills, and create meaningful digital solutions that can make a positive impact."
+  vision: "Target saya adalah terus menguatkan dasar frontend dan backend, menyelesaikan lebih banyak proyek, serta berkembang menjadi Web Developer yang mampu membuat solusi digital yang bermanfaat."
 };
 
 export const content = {
@@ -55,12 +55,12 @@ export const content = {
     learningCaption: "Building New Things"
   },
   sections: {
-    about: { label: "01 / TENTANG", title: "Tentang", highlight: "Saya", description: "Deskripsi Mengenai Perjalanan Saya dalam Jurusan Rekayasa Perangkat Lunak." },
+    about: { label: "01 / TENTANG", title: "Tentang", highlight: "Saya", description: "Perjalanan saya belajar membangun antarmuka, logika aplikasi, dan solusi web yang bermanfaat." },
     skills: { label: "02 / KEAHLIAN", title: "Keahlian", highlight: "Saya", description: "Teknologi yang sedang saya pelajari dan gunakan." },
-    projects: { label: "03 / PROYEK TERPILIH", title: "Hal-hal yang", highlight: "pernah saya buat.", description: "Eksperimen kecil yang terus berkembang menjadi pengalaman." },
-    education: { label: "04 / PENDIDIKAN", title: "Riwayat Pendidikan", highlight: "Saya" },
-    experience: { label: "05 / PENGALAMAN", title: "Pengalaman", highlight: "Saya" },
-    contact: { label: "06 / KONTAK", title: "Hubungi Saya.", description: "Punya pertanyaan, peluang kerja sama, atau ingin berdiskusi? Silakan hubungi saya melalui email.", cta: "Kirim Email", informationTitle: "Kontak Saya", followTitle: "Sosial Media Saya", emailLabel: "Email", phoneLabel: "Telepon", locationLabel: "Lokasi" }
+    projects: { label: "02 / KEAHLIAN & KARYA", title: "Keahlian & proyek", highlight: "pilihan saya.", description: "Teknologi yang saya gunakan dan eksperimen yang terus berkembang menjadi pengalaman." },
+    education: { label: "03 / PENDIDIKAN", title: "Riwayat Pendidikan", highlight: "Saya" },
+    experience: { label: "04 / PENGALAMAN", title: "Pengalaman", highlight: "Saya" },
+    contact: { label: "05 / KONTAK", title: "Hubungi Saya.", description: "Punya pertanyaan, peluang kerja sama, atau ingin berdiskusi? Silakan hubungi saya melalui email.", cta: "Kirim Email", informationTitle: "Kontak Saya", followTitle: "Sosial Media Saya", emailLabel: "Email", phoneLabel: "Telepon", locationLabel: "Lokasi" }
   },
   projects: { filterAll: "Semua", caseStudy: "LIHAT STUDI KASUS ↗", modal: "STUDI KASUS" },
   aboutHeading: ""
@@ -68,10 +68,9 @@ export const content = {
 
 export const navigation = [
   { label: "Beranda", href: "#home" },
-  { label: "Hobi", href: "#hobbies" },
   { label: "Tentang", href: "#about" },
-  { label: "Keahlian", href: "#skills" },
-  { label: "Proyek", href: "#projects" },
+  { label: "Karya", href: "#projects" },
+  { label: "Pendidikan", href: "#education" },
   { label: "Pengalaman", href: "#experience" },
   { label: "Kontak", href: "#contact" }
 ];
@@ -87,6 +86,26 @@ export const hobbies = [
   { title: "Bermain Game", image: "/hobby-game.webp" },
   { title: "Bermain Sepak Bola", image: "/hobby-sepakbola.webp" },
   { title: "Voli", image: "/hobby-voli.webp" }
+];
+
+export const favoriteGames = [
+  { title: "Mobile Legends: Bang Bang", image: "/game-mobile-legends.webp" },
+  { title: "eFootball", image: "/game-efootball.webp" },
+  { title: "Haikyuu!! Fly High", image: "/game-haikyuu-fly-high.webp" }
+];
+
+export const favoriteSongs = [
+  { title: "Night Changes", artist: "One Direction", image: "/song-night-changes.webp" },
+  { title: "Payphone", artist: "Maroon 5 feat. Wiz Khalifa", image: "/song-payphone.webp" },
+  { title: "Somebody's Pleasure", artist: "Aziz Hedra", image: "/song-somebodys-pleasure.webp" }
+];
+
+export const favoriteFilms = [
+  { title: "Godzilla: King of the Monsters", genre: "Action · Sci-Fi", description: "Pertarungan para Titan untuk menentukan penguasa dunia, dengan Godzilla menghadapi ancaman besar yang mengancam keseimbangan alam.", image: "/film-godzilla.webp" },
+  { title: "Transformers: The Last Knight", genre: "Action · Sci-Fi", description: "Autobot dan manusia kembali bekerja sama mengungkap hubungan rahasia antara sejarah Transformers dan masa lalu bumi.", image: "/film-transformers.webp" },
+  { title: "Uncharted", genre: "Action · Adventure", description: "Nathan Drake memulai perburuan harta karun legendaris sambil menghadapi teka-teki, rival berbahaya, dan petualangan di berbagai tempat.", image: "/film-uncharted.webp" },
+  { title: "Spider-Man: No Way Home", genre: "Action · Superhero", description: "Peter Parker harus menghadapi dampak terbongkarnya identitasnya dan ancaman dari dunia lain setelah sebuah mantra mengubah realitas.", image: "/film-spider-man.webp" },
+  { title: "Sunshine Through the Rain", genre: "Romance · Drama", description: "Serial drama remaja berlatar kehidupan kampus tentang pertemuan, persahabatan, dan tumbuhnya kisah cinta pertama.", image: "/film-sunshine-through-rain.webp" }
 ];
 
 const devIcon = (name: string) =>
@@ -160,16 +179,19 @@ export const education = [
     school: "SD Negeri Jugo 03",
     major: "Kelas : 1-6",
     year: "2016-2022",
+    icon: "/school-sd-negeri-jugo-03.png",
   },
   {
     school: "SMP Negeri 1 Kesamben",
     major: "Kelas : 7-9",
     year: "2022-2025",
+    icon: "/school-smpn-1-kesamben.png",
   },
   {
     school: "SMK PGRI Wlingi",
     major: "Kelas XI",
     year: "2025 - Saat Ini",
     description: "Jurusan: Rekayasa Perangkat Lunak 1",
+    icon: "/school-smk-pgri-wlingi.png",
   }
 ];
