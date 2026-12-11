@@ -1023,3 +1023,99 @@ nav.sticky > button { flex-shrink: 0; }
   background-size: 24px 24px !important;
   backdrop-filter: none;
 }
+
+/* Light theme surfaces: keep every newer portfolio section readable and consistent. */
+[data-theme="light"] {
+  --portfolio-bg: #f4f5f2;
+  --portfolio-panel: #ffffff;
+  --portfolio-gold: #c58f00;
+  --portfolio-text: #172033;
+  --portfolio-muted: #526074;
+  --portfolio-border: #d6d9de;
+  --lime: var(--portfolio-gold);
+  --paper: var(--portfolio-bg);
+  --ink: var(--portfolio-text);
+  --muted: var(--portfolio-muted);
+  --line: var(--portfolio-border);
+  --panel: var(--portfolio-panel);
+}
+
+[data-theme="light"] body,
+[data-theme="light"] .site-shell { background: var(--portfolio-bg); color: var(--portfolio-text); }
+[data-theme="light"] #hobbies,
+[data-theme="light"] #about,
+[data-theme="light"] #skills,
+[data-theme="light"] #projects,
+[data-theme="light"] #education,
+[data-theme="light"] #contact {
+  background-image: radial-gradient(circle, rgba(23, 32, 51, .12) 1px, transparent 1px) !important;
+  background-size: 24px 24px !important;
+}
+[data-theme="light"] .about-developer-card,
+[data-theme="light"] .about-reference-card,
+[data-theme="light"] .about-reference-photo,
+[data-theme="light"] .about-reference-facts,
+[data-theme="light"] .about-reference-identity,
+[data-theme="light"] .skills-group-card,
+[data-theme="light"] #projects article,
+[data-theme="light"] #contact > div > div,
+[data-theme="light"] .contact-reference-layout {
+  background: #ffffff !important;
+  background-image: none !important;
+  border-color: var(--portfolio-border) !important;
+  color: var(--portfolio-text);
+  box-shadow: 0 14px 32px rgba(15, 23, 42, .06);
+}
+[data-theme="light"] .about-developer-card h3,
+[data-theme="light"] .about-taste-copy h4,
+[data-theme="light"] .about-journey-item strong,
+[data-theme="light"] .about-focus-item strong,
+[data-theme="light"] .about-direction-line,
+[data-theme="light"] .skills-group-card h3,
+[data-theme="light"] .skills-item h4,
+[data-theme="light"] #projects article h3,
+[data-theme="light"] #contact h3,
+[data-theme="light"] .contact-reference-link {
+  color: var(--portfolio-text) !important;
+}
+[data-theme="light"] .about-developer-intro p,
+[data-theme="light"] .about-journey-item span,
+[data-theme="light"] .about-focus-item span,
+[data-theme="light"] .about-direction-copy,
+[data-theme="light"] .about-taste-heading p,
+[data-theme="light"] .about-hobby-gallery figcaption,
+[data-theme="light"] .about-song-item small,
+[data-theme="light"] .about-film-card span,
+[data-theme="light"] .skills-group-card p,
+[data-theme="light"] .skills-item p,
+[data-theme="light"] #projects article p,
+[data-theme="light"] #contact strong,
+[data-theme="light"] .contact-reference-link small,
+[data-theme="light"] .contact-reference-link > svg {
+  color: var(--portfolio-muted) !important;
+}
+[data-theme="light"] .about-journey-item,
+[data-theme="light"] .about-focus-item,
+[data-theme="light"] .about-game-item,
+[data-theme="light"] .about-song-item,
+[data-theme="light"] .skills-item { border-color: var(--portfolio-border); }
+[data-theme="light"] .about-game-item b,
+[data-theme="light"] .about-taste-index,
+[data-theme="light"] .about-taste-copy > span,
+[data-theme="light"] .about-developer-kicker,
+[data-theme="light"] .about-developer-card-heading > span,
+[data-theme="light"] .about-focus-item small { color: var(--portfolio-gold); }
+[data-theme="light"] #projects article > div:first-child { background: #eef0f2 !important; }
+[data-theme="light"] #projects article > div:first-child span { color: var(--portfolio-gold) !important; border-color: var(--portfolio-border); }
+[data-theme="light"] #projects article > div:last-child { background: transparent !important; }
+[data-theme="light"] #projects article img { filter: none; }
+[data-theme="light"] #projects article > div:last-child span { color: var(--portfolio-text) !important; }
+[data-theme="light"] #projects article > div:last-child span[class*="text-\[#a3a3a3\]"] { color: var(--portfolio-muted) !important; }
+[data-theme="light"] .contact-reference-link { background: #f8f9fa; border-color: var(--portfolio-border); }
+[data-theme="light"] .contact-reference-link:hover { background: #fff8df; border-color: var(--portfolio-gold); }
+[data-theme="light"] .about-film-modal-card { background: #ffffff; border-color: var(--portfolio-border); }
+[data-theme="light"] .about-film-modal-close { background: #172033; color: #ffffff; }
+[data-theme="light"] #education article { color: var(--portfolio-text); }
+[data-theme="light"] #education article p { color: var(--portfolio-muted); }
+[data-theme="light"] #experience .experience-list { background: #ffffff; border-color: var(--portfolio-border); }
+[data-theme="light"] #experience .experience-card { background: transparent !important; }
