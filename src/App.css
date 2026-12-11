@@ -505,6 +505,12 @@ nav.sticky > button { color: var(--portfolio-gold); }
 #projects article span { border-radius: 2px; }
 #projects button:hover, #projects button[class*="bg-\[\#ff6b3d\]"] { background: var(--portfolio-gold); border-color: var(--portfolio-gold); color: var(--portfolio-bg); }
 #education article > div:first-child { background: var(--portfolio-gold) !important; }
+.education-logo-wrap { display: grid; width: 48px; height: 48px; flex: 0 0 48px; place-items: center; }
+#education article > .education-logo-wrap { background: transparent !important; }
+.education-logo { width: 40px; height: 40px; object-fit: contain; filter: grayscale(1) brightness(1.7); transition: filter .3s ease, transform .3s ease; }
+#education article:hover .education-logo { transform: scale(1.08); filter: grayscale(0) brightness(1); }
+[data-theme="light"] .education-logo { filter: grayscale(.8) brightness(.72); }
+[data-theme="light"] #education article:hover .education-logo { filter: grayscale(0) brightness(1); }
 #contact > div > div { box-shadow: none; }
 #contact a:hover { color: var(--portfolio-gold); }
 footer { background: var(--portfolio-bg); border-color: var(--portfolio-border); }

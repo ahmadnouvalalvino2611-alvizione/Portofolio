@@ -160,16 +160,19 @@ export const education = [
     school: "SD Negeri Jugo 03",
     major: "Kelas : 1-6",
     year: "2016-2022",
+    icon: "/school-sd-negeri-jugo-03.png",
   },
   {
     school: "SMP Negeri 1 Kesamben",
     major: "Kelas : 7-9",
     year: "2022-2025",
+    icon: "/school-smpn-1-kesamben.png",
   },
   {
     school: "SMK PGRI Wlingi",
     major: "Kelas XI",
     year: "2025 - Saat Ini",
     description: "Jurusan: Rekayasa Perangkat Lunak 1",
+    icon: "/school-smk-pgri-wlingi.png",
   }
 ];
