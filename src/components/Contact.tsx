@@ -24,7 +24,7 @@ export default function Contact() {
             <a href={profile.github} target="_blank" rel="noreferrer" className="contact-reference-link contact-brand-github">
               <span className="contact-reference-icon"><GithubMark /></span><span><small>GitHub</small>{profile.github.split("/").filter(Boolean).pop()}</span><ArrowUpRight size={16} />
             </a>
-            <a href={`mailto:${profile.email}`} className="contact-reference-link">
+            <a href={`mailto:${profile.email}`} className="contact-reference-link contact-brand-email">
               <span className="contact-reference-icon"><Mail size={17} /></span><span><small>{content.sections.contact.emailLabel}</small>{profile.email}</span><ArrowUpRight size={16} />
             </a>
             <a href={`https://wa.me/${profile.phone.replace(/\D/g, "")}`} target="_blank" rel="noreferrer" className="contact-reference-link contact-brand-whatsapp">
@@ -36,7 +36,7 @@ export default function Contact() {
             <a href={profile.tiktok} target="_blank" rel="noreferrer" className="contact-reference-link contact-brand-tiktok">
               <span className="contact-reference-icon"><Music2 size={17} /></span><span><small>TikTok</small>@kalivaro67</span><ArrowUpRight size={16} />
             </a>
-            <a href={profile.locationUrl} target="_blank" rel="noreferrer" className="contact-reference-link">
+            <a href={profile.locationUrl} target="_blank" rel="noreferrer" className="contact-reference-link contact-brand-location">
               <span className="contact-reference-icon"><MapPin size={17} /></span><span><small>{content.sections.contact.locationLabel}</small>{profile.shortLocation}</span><ArrowUpRight size={16} />
             </a>
           </div>
