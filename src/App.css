@@ -276,7 +276,7 @@ html.theme-transition div {
 ::view-transition-new(root) {
   z-index: 2;
   clip-path: circle(0 at var(--theme-origin-x) var(--theme-origin-y));
-  animation: theme-reveal .6s cubic-bezier(.22, 1, .36, 1) forwards;
+  animation: theme-reveal .32s cubic-bezier(.22, 1, .36, 1) forwards;
 }
 
 ::view-transition-old(root) {
