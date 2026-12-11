@@ -3,6 +3,12 @@ import { ArrowUpRight, ExternalLink, GitBranch, X } from "lucide-react";
 import { content, projects as fallbackProjects, skills as fallbackSkills } from "../data/portfolio";
 import { loadProjects, loadSkills, type PortfolioProject, type PortfolioSkill } from "../lib/portfolioService";
 
+const skillGroups = [
+  { number: "01", title: "Frontend", description: "Membangun tampilan web yang rapi dan responsif.", category: "Frontend" },
+  { number: "02", title: "Backend", description: "Mengolah logika aplikasi dan data di balik layar.", category: "Backend" },
+  { number: "03", title: "Tools", description: "Tools yang membantu proses belajar dan pengembangan.", category: "Tools" },
+];
+
 export default function Projects() {
   const [projects, setProjects] = useState<PortfolioProject[]>(fallbackProjects);
   const [skills, setSkills] = useState<PortfolioSkill[]>(fallbackSkills);
@@ -45,17 +51,28 @@ export default function Projects() {
       <div className={`projects-skills mb-10 ${showcaseTab === "stack" ? "" : "hidden"}`}>
         <div className="mb-5 flex items-end justify-between gap-4">
           <div>
-            <span className="font-mono text-xs tracking-[.2em] text-[#f6d45a]">KEAHLIAN YANG DIGUNAKAN</span>
-            <h3 className="mt-2 text-2xl font-medium text-white md:text-3xl">Tools untuk membangun.</h3>
+            <span className="font-mono text-xs tracking-[.2em] text-[#f6d45a]">KEAHLIAN TEKNIS SAYA</span>
+            <h3 className="mt-2 text-2xl font-medium text-white md:text-3xl">Teknologi yang saya gunakan.</h3>
           </div>
           <span className="hidden font-mono text-xs text-[#91a0b6] sm:block">{skills.length} teknologi</span>
         </div>
-        <div className="projects-skills-grid">
-          {skills.map((skill) => (
-            <div className="projects-skill-item" key={skill.name}>
-              <img src={skill.icon} alt={`${skill.name} logo`} loading="lazy" />
-              <span>{skill.name}</span>
-            </div>
+        <div className="projects-skill-groups">
+          {skillGroups.map((group) => (
+            <article className="projects-skill-group" key={group.title}>
+              <div className="projects-skill-group-heading">
+                <span>{group.number} / {group.title}</span>
+                <h4>{group.title}</h4>
+                <p>{group.description}</p>
+              </div>
+              <div className="projects-skill-items">
+                {skills.filter((skill) => skill.category === group.category).map((skill) => (
+                  <div className="projects-skill-item" key={skill.name}>
+                    <img src={skill.icon} alt={`${skill.name} logo`} loading="lazy" />
+                    <span>{skill.name}</span>
+                  </div>
+                ))}
+              </div>
+            </article>
           ))}
         </div>
       </div>

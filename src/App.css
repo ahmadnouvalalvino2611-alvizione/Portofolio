@@ -309,8 +309,13 @@ html.theme-transition div {
 [data-theme="light"] .contact-brand-github .contact-reference-icon img { filter: invert(1); }
 [data-theme="light"] .contact-brand-location .contact-reference-icon { color: #2563eb; }
 
-.projects-skills-grid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); border-left: 1px solid var(--portfolio-border); border-top: 1px solid var(--portfolio-border); }
-.projects-skill-item { display: flex; min-width: 0; align-items: center; gap: 10px; border-right: 1px solid var(--portfolio-border); border-bottom: 1px solid var(--portfolio-border); padding: 12px 14px; color: var(--portfolio-muted); font-size: 12px; transition: background-color .25s ease, color .25s ease; }
+.projects-skill-groups { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.projects-skill-group { min-width: 0; border: 1px solid var(--portfolio-border); border-radius: 14px; background: var(--portfolio-panel); padding: 20px; }
+.projects-skill-group-heading > span { color: var(--portfolio-gold); font: 10px var(--mono); letter-spacing: .16em; text-transform: uppercase; }
+.projects-skill-group-heading h4 { margin-top: 8px; color: var(--portfolio-text); font-size: 1.45rem; font-weight: 650; letter-spacing: -.04em; }
+.projects-skill-group-heading p { margin-top: 6px; color: var(--portfolio-muted); font-size: 12px; line-height: 1.6; }
+.projects-skill-items { margin-top: 18px; border-top: 1px solid var(--portfolio-border); }
+.projects-skill-item { display: flex; min-width: 0; align-items: center; gap: 10px; border-bottom: 1px solid var(--portfolio-border); padding: 12px 0; color: var(--portfolio-muted); font-size: 12px; transition: background-color .25s ease, color .25s ease; }
 .projects-skill-item:hover { background: var(--portfolio-panel); color: var(--portfolio-text); }
 .projects-skill-item img { width: 24px; height: 24px; flex: 0 0 auto; object-fit: contain; }
 [data-theme="light"] .projects-skill-item img { filter: grayscale(.8) brightness(.72); }
@@ -319,8 +324,8 @@ html.theme-transition div {
 .projects-showcase-tabs button { border: 1px solid var(--portfolio-border); border-radius: 8px; padding: 10px 18px; color: var(--portfolio-muted); font: 11px var(--mono); letter-spacing: .08em; text-transform: uppercase; transition: border-color .25s ease, background-color .25s ease, color .25s ease; }
 .projects-showcase-tabs button:hover { border-color: var(--portfolio-gold); color: var(--portfolio-text); }
 .projects-showcase-tabs button.is-active { border-color: var(--portfolio-gold); background: var(--portfolio-gold); color: var(--portfolio-bg); }
-@media (max-width: 900px) { .projects-skills-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
-@media (max-width: 520px) { .projects-skills-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 900px) { .projects-skill-groups { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 520px) { .projects-skill-groups { grid-template-columns: 1fr; } }
 .navbar .nav-cta { border-color: var(--ink); color: var(--ink); }.navbar .nav-cta:hover { background: var(--lime); border-color: var(--lime); color: var(--ink); }
 .section { width: min(1180px, 100%); padding: 120px 38px; }
 .hero { min-height: 700px; padding-top: 90px; border-bottom: 1px solid var(--line); }
