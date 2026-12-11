@@ -59,7 +59,8 @@ export const content = {
     skills: { label: "02 / KEAHLIAN", title: "Keahlian", highlight: "Saya", description: "Teknologi yang sedang saya pelajari dan gunakan." },
     projects: { label: "03 / PROYEK TERPILIH", title: "Hal-hal yang", highlight: "pernah saya buat.", description: "Eksperimen kecil yang terus berkembang menjadi pengalaman." },
     education: { label: "04 / PENDIDIKAN", title: "Riwayat Pendidikan", highlight: "Saya" },
-    contact: { label: "05 / KONTAK", title: "Hubungi Saya.", description: "Punya pertanyaan, peluang kerja sama, atau ingin berdiskusi? Silakan hubungi saya melalui email.", cta: "Kirim Email", informationTitle: "Kontak Saya", followTitle: "Sosial Media Saya", emailLabel: "Email", phoneLabel: "Telepon", locationLabel: "Lokasi" }
+    experience: { label: "05 / PENGALAMAN", title: "Pengalaman", highlight: "Saya" },
+    contact: { label: "06 / KONTAK", title: "Hubungi Saya.", description: "Punya pertanyaan, peluang kerja sama, atau ingin berdiskusi? Silakan hubungi saya melalui email.", cta: "Kirim Email", informationTitle: "Kontak Saya", followTitle: "Sosial Media Saya", emailLabel: "Email", phoneLabel: "Telepon", locationLabel: "Lokasi" }
   },
   projects: { filterAll: "Semua", caseStudy: "LIHAT STUDI KASUS ↗", modal: "STUDI KASUS" },
   aboutHeading: ""
@@ -71,6 +72,8 @@ export const navigation = [
   { label: "Tentang", href: "#about" },
   { label: "Keahlian", href: "#skills" },
   { label: "Proyek", href: "#projects" },
+  { label: "Pendidikan", href: "#education" },
+  { label: "Pengalaman", href: "#experience" },
   { label: "Kontak", href: "#contact" }
 ];
 
@@ -158,16 +161,19 @@ export const education = [
     school: "SD Negeri Jugo 03",
     major: "Kelas : 1-6",
     year: "2016-2022",
+    icon: "/school-sd-negeri-jugo-03.png",
   },
   {
     school: "SMP Negeri 1 Kesamben",
     major: "Kelas : 7-9",
     year: "2022-2025",
+    icon: "/school-smpn-1-kesamben.png",
   },
   {
     school: "SMK PGRI Wlingi",
     major: "Kelas XI",
     year: "2025 - Saat Ini",
     description: "Jurusan: Rekayasa Perangkat Lunak 1",
+    icon: "/school-smk-pgri-wlingi.png",
   }
 ];

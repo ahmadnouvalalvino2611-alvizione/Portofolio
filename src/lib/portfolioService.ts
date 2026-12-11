@@ -5,6 +5,15 @@ export type PortfolioProfile = typeof fallbackProfile & { avatar?: string };
 export type PortfolioProject = (typeof fallbackProjects)[number];
 export type PortfolioSkill = (typeof fallbackSkills)[number];
 export type PortfolioHobby = (typeof fallbackHobbies)[number] & { description?: string };
+export type PortfolioExperience = {
+  id: number;
+  position: string;
+  organization: string;
+  location: string;
+  startDate: string;
+  endDate: string;
+  description: string;
+};
 
 type Row = Record<string, unknown>;
 
@@ -101,6 +110,22 @@ export async function loadHobbies(): Promise<PortfolioHobby[]> {
     image: text(row, "image_url", "image") ?? "",
     description: text(row, "description") ?? ""
   }));
+}
+
+export async function loadExperiences(): Promise<PortfolioExperience[]> {
+  const rows = await selectRows("experiences");
+  return rows
+    .filter((row) => row.published !== false)
+    .sort((a, b) => Number(a.sort_order ?? 0) - Number(b.sort_order ?? 0))
+    .map((row, index) => ({
+      id: Number(row.id ?? index + 1),
+      position: text(row, "position") ?? "Pengalaman",
+      organization: text(row, "organization") ?? "",
+      location: text(row, "location") ?? "",
+      startDate: text(row, "start_date", "startDate") ?? "",
+      endDate: text(row, "end_date", "endDate") ?? "",
+      description: text(row, "description") ?? ""
+    }));
 }
 
 export async function uploadPortfolioImage(file: File) {
