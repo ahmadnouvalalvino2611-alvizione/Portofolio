@@ -4,7 +4,6 @@ import Navbar from "./components/Navbar";
 import Hero from "./components/Hero";
 import TechMarquee from "./components/TechMarquee";
 import About from "./components/About";
-import Skills from "./components/Skills";
 import Projects from "./components/Projects";
 import Education from "./components/Education";
 import Experience from "./components/Experience";
@@ -48,7 +47,6 @@ function PortfolioApp() {
         <Hero />
         <TechMarquee />
         <About />
-        <Skills />
         <Projects />
         <Education />
         <Experience />

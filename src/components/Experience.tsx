@@ -1,5 +1,4 @@
 import { useEffect, useState } from "react";
-import { BriefcaseBusiness } from "lucide-react";
 import { content } from "../data/portfolio";
 import { loadExperiences, type PortfolioExperience } from "../lib/portfolioService";
 
@@ -22,7 +21,7 @@ export default function Experience() {
         {experiences.map((item) => (
           <article className="experience-card border border-white/10 bg-[#111] p-6" key={item.id}>
             <div className="mb-5 flex items-start justify-between gap-4">
-              <div className="grid size-11 shrink-0 place-items-center rounded-full bg-[#f6d45a] text-[#080808]"><BriefcaseBusiness size={19} /></div>
+              <div className="experience-company-logo"><img src="/arre-technology.png" alt="Logo ARRE Technology" /></div>
               <span className="font-mono text-xs text-[#a5a39b]">{item.startDate}{item.endDate ? ` — ${item.endDate}` : " — Sekarang"}</span>
             </div>
             <h3 className="text-xl font-bold text-white">{item.position}</h3>

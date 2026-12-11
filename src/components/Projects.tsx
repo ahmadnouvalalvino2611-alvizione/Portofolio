@@ -1,10 +1,11 @@
 import { useEffect, useState } from "react";
 import { ArrowUpRight, ExternalLink, GitBranch, X } from "lucide-react";
-import { content, projects as fallbackProjects } from "../data/portfolio";
-import { loadProjects, type PortfolioProject } from "../lib/portfolioService";
+import { content, projects as fallbackProjects, skills as fallbackSkills } from "../data/portfolio";
+import { loadProjects, loadSkills, type PortfolioProject, type PortfolioSkill } from "../lib/portfolioService";
 
 export default function Projects() {
   const [projects, setProjects] = useState<PortfolioProject[]>(fallbackProjects);
+  const [skills, setSkills] = useState<PortfolioSkill[]>(fallbackSkills);
   const [filter, setFilter] = useState(content.projects.filterAll);
   const [selectedId, setSelectedId] = useState<number | null>(null);
   const filters = [content.projects.filterAll, ...new Set(projects.flatMap((project) => project.tech))];
@@ -13,6 +14,7 @@ export default function Projects() {
 
   useEffect(() => {
     void loadProjects().then(setProjects);
+    void loadSkills().then(setSkills);
   }, []);
 
   useEffect(() => {
@@ -32,6 +34,24 @@ export default function Projects() {
         <span className="font-mono text-xs tracking-[.2em] text-[#f6d45a]">{content.sections.projects.label}</span>
         <h2 className="mt-4 font-serif text-5xl font-medium leading-none tracking-tight md:text-7xl">Hal-hal yang<br /><span className="text-[#f6d45a]">pernah saya buat.</span></h2>
         <p className="mt-4 max-w-2xl text-[#a3a3a3]">Proyek pembelajaran dan eksperimen yang menunjukkan proses saya dalam membangun aplikasi web.</p>
+      </div>
+
+      <div className="projects-skills mb-10">
+        <div className="mb-5 flex items-end justify-between gap-4">
+          <div>
+            <span className="font-mono text-xs tracking-[.2em] text-[#f6d45a]">KEAHLIAN YANG DIGUNAKAN</span>
+            <h3 className="mt-2 text-2xl font-medium text-white md:text-3xl">Tools untuk membangun.</h3>
+          </div>
+          <span className="hidden font-mono text-xs text-[#91a0b6] sm:block">{skills.length} teknologi</span>
+        </div>
+        <div className="projects-skills-grid">
+          {skills.map((skill) => (
+            <div className="projects-skill-item" key={skill.name}>
+              <img src={skill.icon} alt={`${skill.name} logo`} loading="lazy" />
+              <span>{skill.name}</span>
+            </div>
+          ))}
+        </div>
       </div>
 
       <div className="mb-8 flex flex-wrap gap-2" aria-label="Filter proyek">

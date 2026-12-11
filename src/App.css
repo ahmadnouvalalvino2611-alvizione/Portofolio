@@ -290,15 +290,15 @@ html.theme-transition div {
 /* Keep every rendered portfolio element aligned with the reference typography. */
 #root, #root * { font-family: "Outfit", sans-serif; }
 
-.contact-reference-layout { width: 100%; max-width: none; border: 1px solid var(--portfolio-border); border-radius: 14px; background: var(--portfolio-panel); padding: clamp(1.25rem, 3vw, 2rem); }
-.contact-reference-links { display: grid; gap: 8px; }
-.contact-reference-link { display: grid; grid-template-columns: 23px minmax(0, 1fr) 16px; align-items: center; gap: 10px; min-width: 0; border: 1px solid var(--portfolio-border); background: var(--portfolio-panel); padding: 8px 12px; color: var(--portfolio-text); transition: border-color .25s ease, background-color .25s ease, color .25s ease, transform .25s ease; }
+.contact-reference-layout { width: 100%; max-width: none; border: 1px solid var(--portfolio-border); border-radius: 18px; background: var(--portfolio-panel); padding: clamp(1.5rem, 4vw, 3rem); }
+.contact-reference-links { display: grid; gap: 12px; padding-inline: 4px; }
+.contact-reference-link { display: grid; grid-template-columns: 32px minmax(0, 1fr) 16px; align-items: center; gap: 14px; min-width: 0; border: 1px solid var(--portfolio-border); border-radius: 10px; background: color-mix(in srgb, var(--portfolio-panel) 88%, var(--portfolio-text)); padding: 13px 16px; color: var(--portfolio-text); transition: border-color .25s ease, background-color .25s ease, color .25s ease, transform .25s ease; }
 .contact-reference-link:hover { border-color: var(--portfolio-text); background: color-mix(in srgb, var(--portfolio-panel) 88%, var(--portfolio-text)); transform: translateX(3px); }
 .contact-reference-link > span:nth-child(2) { display: flex; min-width: 0; flex-direction: column; gap: 2px; overflow-wrap: anywhere; text-align: left; font-size: 14px; }
 .contact-reference-link small { color: var(--portfolio-muted); font-size: 10px; letter-spacing: .08em; text-transform: uppercase; }
 .contact-reference-link > svg { color: var(--portfolio-muted); }
-.contact-reference-icon { display: grid; width: 23px; height: 23px; place-items: center; color: var(--portfolio-muted); }
-.contact-reference-icon svg { width: 20px; height: 20px; }
+.contact-reference-icon { display: grid; width: 32px; height: 32px; place-items: center; color: var(--portfolio-muted); }
+.contact-reference-icon svg, .contact-reference-icon img { width: 22px; height: 22px; object-fit: contain; }
 .contact-brand-github .contact-reference-icon { color: #f5f5f5; }
 .contact-brand-email .contact-reference-icon { color: #ea4335; }
 .contact-brand-location .contact-reference-icon { color: #60a5fa; }
@@ -306,6 +306,7 @@ html.theme-transition div {
 .contact-brand-instagram .contact-reference-icon { color: #e4405f; }
 .contact-brand-tiktok .contact-reference-icon { color: #25f4ee; }
 [data-theme="light"] .contact-brand-github .contact-reference-icon { color: #181717; }
+[data-theme="light"] .contact-brand-github .contact-reference-icon img { filter: invert(1); }
 [data-theme="light"] .contact-brand-location .contact-reference-icon { color: #2563eb; }
 
 .about-hobbies { margin-top: clamp(3rem, 7vw, 6rem); }
@@ -316,6 +317,14 @@ html.theme-transition div {
 .about-hobbies .hobby-card > p { color: var(--portfolio-muted); }
 @media (max-width: 900px) { .about-hobbies-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 520px) { .about-hobbies-grid { grid-template-columns: 1fr; } }
+
+.projects-skills-grid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); border-left: 1px solid var(--portfolio-border); border-top: 1px solid var(--portfolio-border); }
+.projects-skill-item { display: flex; min-width: 0; align-items: center; gap: 10px; border-right: 1px solid var(--portfolio-border); border-bottom: 1px solid var(--portfolio-border); padding: 12px 14px; color: var(--portfolio-muted); font-size: 12px; transition: background-color .25s ease, color .25s ease; }
+.projects-skill-item:hover { background: var(--portfolio-panel); color: var(--portfolio-text); }
+.projects-skill-item img { width: 24px; height: 24px; flex: 0 0 auto; object-fit: contain; }
+[data-theme="light"] .projects-skill-item img { filter: grayscale(.8) brightness(.72); }
+@media (max-width: 900px) { .projects-skills-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 520px) { .projects-skills-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 .navbar .nav-cta { border-color: var(--ink); color: var(--ink); }.navbar .nav-cta:hover { background: var(--lime); border-color: var(--lime); color: var(--ink); }
 .section { width: min(1180px, 100%); padding: 120px 38px; }
 .hero { min-height: 700px; padding-top: 90px; border-bottom: 1px solid var(--line); }
@@ -593,7 +602,8 @@ footer { background: var(--portfolio-bg); border-color: var(--portfolio-border);
 #home.hero-editorial .hero-editorial__stats strong { color: var(--portfolio-gold); font-size: clamp(32px, 4vw, 48px); }
 #home.hero-editorial .hero-editorial__stats span { font-size: 11px; }
 #home.hero-editorial .hero-editorial__role:not(.hero-editorial__role--typewriter) { display: none; }
-#home.hero-editorial .hero-editorial__role--typewriter { font-family: "Outfit", sans-serif; font-weight: 600; letter-spacing: -.035em; }
+#home.hero-editorial .hero-editorial__role--typewriter { display: block; height: 2.2em; overflow: hidden; font-family: "Outfit", sans-serif; font-weight: 600; letter-spacing: -.035em; }
+@media (max-width: 650px) { #home.hero-editorial .hero-editorial__role--typewriter { height: 4.4em; } }
 .hero-editorial__typewriter-cursor { display: inline-block; width: 2px; height: 1em; margin-left: 6px; vertical-align: -.08em; background: var(--portfolio-gold); animation: typewriter-cursor-blink .8s steps(1) infinite; }
 @keyframes typewriter-cursor-blink { 50% { opacity: 0; } }
 #skills > div:first-child { animation: skills-heading-reveal .65s ease both; }
@@ -960,6 +970,9 @@ nav.sticky > button { flex-shrink: 0; }
   box-shadow: none;
   transition: background-color .25s ease;
 }
+
+.experience-company-logo { display: grid; width: 112px; height: 58px; flex: 0 0 auto; place-items: center; overflow: hidden; background: transparent; }
+.experience-company-logo img { display: block; width: 100%; height: 100%; object-fit: contain; }
 
 #experience .experience-card + .experience-card {
   border-top: 1px solid var(--portfolio-border) !important;
