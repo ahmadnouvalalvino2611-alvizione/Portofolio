@@ -15,7 +15,7 @@ body {
 [data-theme="light"] body {
   background: #f4f5f2;
   color: #172033;
-  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-family: "Outfit", sans-serif;
 }
 [data-theme="light"] #root > div { background: #f4f5f2 !important; color: #172033 !important; }
 [data-theme="light"] #root p,
@@ -112,7 +112,7 @@ nav.sticky > a:first-child > span:first-child > span { color: var(--refresh-cyan
 #projects button[class*="bg-\\[\\#ff6b3d\\]"] { background: var(--refresh-orange); }
 #projects article > div:first-child { background: linear-gradient(135deg, #14532d, #166534) !important; color: #dcfce7; }
 #projects a { color: var(--refresh-cyan); }
-#education article > div:first-child { background: var(--refresh-orange) !important; }
+#education article > div:first-child:not(.education-logo-wrap) { background: var(--refresh-orange) !important; }
 #contact .text-cyan-300 { color: var(--refresh-cyan) !important; }
 #contact span[class*="border-cyan"] { border-color: rgba(134, 239, 172, .3); background: rgba(34, 197, 94, .1); }
 #contact a:hover { color: var(--refresh-cyan); }

@@ -57,10 +57,10 @@ export const content = {
   sections: {
     about: { label: "01 / TENTANG", title: "Tentang", highlight: "Saya", description: "Deskripsi Mengenai Perjalanan Saya dalam Jurusan Rekayasa Perangkat Lunak." },
     skills: { label: "02 / KEAHLIAN", title: "Keahlian", highlight: "Saya", description: "Teknologi yang sedang saya pelajari dan gunakan." },
-    projects: { label: "03 / PROYEK TERPILIH", title: "Hal-hal yang", highlight: "pernah saya buat.", description: "Eksperimen kecil yang terus berkembang menjadi pengalaman." },
-    education: { label: "04 / PENDIDIKAN", title: "Riwayat Pendidikan", highlight: "Saya" },
-    experience: { label: "05 / PENGALAMAN", title: "Pengalaman", highlight: "Saya" },
-    contact: { label: "06 / KONTAK", title: "Hubungi Saya.", description: "Punya pertanyaan, peluang kerja sama, atau ingin berdiskusi? Silakan hubungi saya melalui email.", cta: "Kirim Email", informationTitle: "Kontak Saya", followTitle: "Sosial Media Saya", emailLabel: "Email", phoneLabel: "Telepon", locationLabel: "Lokasi" }
+    projects: { label: "02 / KEAHLIAN & KARYA", title: "Keahlian & proyek", highlight: "pilihan saya.", description: "Teknologi yang saya gunakan dan eksperimen yang terus berkembang menjadi pengalaman." },
+    education: { label: "03 / PENDIDIKAN", title: "Riwayat Pendidikan", highlight: "Saya" },
+    experience: { label: "04 / PENGALAMAN", title: "Pengalaman", highlight: "Saya" },
+    contact: { label: "05 / KONTAK", title: "Hubungi Saya.", description: "Punya pertanyaan, peluang kerja sama, atau ingin berdiskusi? Silakan hubungi saya melalui email.", cta: "Kirim Email", informationTitle: "Kontak Saya", followTitle: "Sosial Media Saya", emailLabel: "Email", phoneLabel: "Telepon", locationLabel: "Lokasi" }
   },
   projects: { filterAll: "Semua", caseStudy: "LIHAT STUDI KASUS ↗", modal: "STUDI KASUS" },
   aboutHeading: ""
@@ -68,10 +68,9 @@ export const content = {
 
 export const navigation = [
   { label: "Beranda", href: "#home" },
-  { label: "Hobi", href: "#hobbies" },
   { label: "Tentang", href: "#about" },
-  { label: "Keahlian", href: "#skills" },
-  { label: "Proyek", href: "#projects" },
+  { label: "Karya", href: "#projects" },
+  { label: "Pendidikan", href: "#education" },
   { label: "Pengalaman", href: "#experience" },
   { label: "Kontak", href: "#contact" }
 ];
@@ -87,6 +86,26 @@ export const hobbies = [
   { title: "Bermain Game", image: "/hobby-game.webp" },
   { title: "Bermain Sepak Bola", image: "/hobby-sepakbola.webp" },
   { title: "Voli", image: "/hobby-voli.webp" }
+];
+
+export const favoriteGames = [
+  { title: "Mobile Legends: Bang Bang", image: "/game-mobile-legends.webp" },
+  { title: "eFootball", image: "/game-efootball.webp" },
+  { title: "Haikyuu!! Fly High", image: "/game-haikyuu-fly-high.webp" }
+];
+
+export const favoriteSongs = [
+  { title: "Night Changes", artist: "One Direction", image: "/song-night-changes.webp" },
+  { title: "Payphone", artist: "Maroon 5 feat. Wiz Khalifa", image: "/song-payphone.webp" },
+  { title: "Somebody's Pleasure", artist: "Aziz Hedra", image: "/song-somebodys-pleasure.webp" }
+];
+
+export const favoriteFilms = [
+  { title: "Godzilla: King of the Monsters", image: "/film-godzilla.webp" },
+  { title: "Transformers: The Last Knight", image: "/film-transformers.webp" },
+  { title: "Uncharted", image: "/film-uncharted.webp" },
+  { title: "Spider-Man: No Way Home", image: "/film-spider-man.webp" },
+  { title: "Sunshine Through the Rain", image: "/film-sunshine-through-rain.webp" }
 ];
 
 const devIcon = (name: string) =>
@@ -160,16 +179,19 @@ export const education = [
     school: "SD Negeri Jugo 03",
     major: "Kelas : 1-6",
     year: "2016-2022",
+    icon: "/school-sd-negeri-jugo-03.png",
   },
   {
     school: "SMP Negeri 1 Kesamben",
     major: "Kelas : 7-9",
     year: "2022-2025",
+    icon: "/school-smpn-1-kesamben.png",
   },
   {
     school: "SMK PGRI Wlingi",
     major: "Kelas XI",
     year: "2025 - Saat Ini",
     description: "Jurusan: Rekayasa Perangkat Lunak 1",
+    icon: "/school-smk-pgri-wlingi.png",
   }
 ];
