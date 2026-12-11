@@ -89,23 +89,23 @@ export const hobbies = [
 ];
 
 export const favoriteGames = [
-  { title: "Mobile Legends: Bang Bang", image: "/game-mobile-legends.png" },
-  { title: "eFootball", image: "/game-efootball.png" },
-  { title: "Haikyuu!! Fly High", image: "/game-haikyuu-fly-high.png" }
+  { title: "Mobile Legends: Bang Bang", image: "/game-mobile-legends.webp" },
+  { title: "eFootball", image: "/game-efootball.webp" },
+  { title: "Haikyuu!! Fly High", image: "/game-haikyuu-fly-high.webp" }
 ];
 
 export const favoriteSongs = [
-  { title: "Night Changes", artist: "One Direction", image: "/song-night-changes.png" },
-  { title: "Payphone", artist: "Maroon 5 feat. Wiz Khalifa", image: "/song-payphone.png" },
-  { title: "Somebody's Pleasure", artist: "Aziz Hedra", image: "/song-somebodys-pleasure.png" }
+  { title: "Night Changes", artist: "One Direction", image: "/song-night-changes.webp" },
+  { title: "Payphone", artist: "Maroon 5 feat. Wiz Khalifa", image: "/song-payphone.webp" },
+  { title: "Somebody's Pleasure", artist: "Aziz Hedra", image: "/song-somebodys-pleasure.webp" }
 ];
 
 export const favoriteFilms = [
-  { title: "Godzilla: King of the Monsters", image: "/film-godzilla.png" },
-  { title: "Transformers: The Last Knight", image: "/film-transformers.png" },
-  { title: "Uncharted", image: "/film-uncharted.png" },
-  { title: "Spider-Man: No Way Home", image: "/film-spider-man.png" },
-  { title: "Sunshine Through the Rain", image: "/film-sunshine-through-rain.png" }
+  { title: "Godzilla: King of the Monsters", image: "/film-godzilla.webp" },
+  { title: "Transformers: The Last Knight", image: "/film-transformers.webp" },
+  { title: "Uncharted", image: "/film-uncharted.webp" },
+  { title: "Spider-Man: No Way Home", image: "/film-spider-man.webp" },
+  { title: "Sunshine Through the Rain", image: "/film-sunshine-through-rain.webp" }
 ];
 
 const devIcon = (name: string) =>
