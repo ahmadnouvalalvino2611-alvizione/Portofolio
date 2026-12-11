@@ -806,6 +806,11 @@ nav.sticky > button { flex-shrink: 0; }
 .about-taste-copy h4 { margin: 8px 0 18px; color: var(--portfolio-text); font-size: clamp(1.15rem, 2.2vw, 1.6rem); font-weight: 650; letter-spacing: -.04em; }
 .about-hobby-tags { display: flex; flex-wrap: wrap; gap: 8px; }
 .about-hobby-tags span { border: 1px solid var(--portfolio-border); border-radius: 999px; padding: 8px 12px; color: var(--portfolio-text); font-size: 12px; }
+.about-hobby-gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin-bottom: 12px; }
+.about-hobby-gallery figure { min-width: 0; }
+.about-hobby-gallery img { display: block; width: 100%; height: 74px; border-radius: 5px; object-fit: cover; filter: saturate(.78); transition: filter .25s ease, transform .25s ease; }
+.about-hobby-gallery figure:hover img { filter: saturate(1); transform: translateY(-3px); }
+.about-hobby-gallery figcaption { overflow: hidden; margin-top: 5px; color: var(--portfolio-muted); font-size: 9px; line-height: 1.2; text-overflow: ellipsis; white-space: nowrap; }
 .about-game-list, .about-song-list { display: grid; gap: 8px; }
 .about-game-item, .about-song-item { display: flex; align-items: center; gap: 12px; min-height: 52px; border-top: 1px solid var(--portfolio-border); padding: 8px 0; }
 .about-game-item b { width: 22px; color: var(--portfolio-gold); font: 10px var(--mono); }

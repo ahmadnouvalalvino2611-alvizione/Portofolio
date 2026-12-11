@@ -54,7 +54,7 @@ export default function About() {
         <div className="about-taste-list">
           <article className="about-taste-row about-taste-hobbies">
             <div className="about-taste-index">01</div>
-            <div className="about-taste-copy"><span>AKTIVITAS</span><h4>Yang saya lakukan</h4><div className="about-hobby-tags">{hobbies.map((hobby) => <span key={hobby.title}>{hobby.title}</span>)}</div></div>
+            <div className="about-taste-copy"><span>AKTIVITAS</span><h4>Yang saya lakukan</h4><div className="about-hobby-gallery">{hobbies.map((hobby) => <figure key={hobby.title}><img src={hobby.image} alt={hobby.title} loading="lazy" /><figcaption>{hobby.title}</figcaption></figure>)}</div><div className="about-hobby-tags">{hobbies.map((hobby) => <span key={hobby.title}>{hobby.title}</span>)}</div></div>
           </article>
 
           <article className="about-taste-row">
