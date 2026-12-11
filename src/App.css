@@ -971,7 +971,7 @@ nav.sticky > button { flex-shrink: 0; }
   transition: background-color .25s ease;
 }
 
-.experience-company-logo { display: grid; width: 112px; height: 58px; flex: 0 0 auto; place-items: center; overflow: hidden; border: 1px solid rgba(255, 255, 255, .16); border-radius: 8px; background: #3d5b8f; }
+.experience-company-logo { display: grid; width: 112px; height: 58px; flex: 0 0 auto; place-items: center; overflow: hidden; background: transparent; }
 .experience-company-logo img { display: block; width: 100%; height: 100%; object-fit: contain; }
 
 #experience .experience-card + .experience-card {
