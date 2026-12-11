@@ -1133,9 +1133,10 @@ nav.sticky > button { flex-shrink: 0; }
 }
 
 /* Keep the taste map flat in light mode, matching the dark theme layout. */
-[data-theme="light"] #about > .about-taste-map {
+[data-theme="light"] #about > div.about-taste-map:last-child {
   background: transparent !important;
   border: 0 !important;
+  border-radius: 0 !important;
   box-shadow: none !important;
   padding: 0 !important;
 }
