@@ -3,7 +3,6 @@ import { Navigate, Route, Routes } from "react-router-dom";
 import Navbar from "./components/Navbar";
 import Hero from "./components/Hero";
 import TechMarquee from "./components/TechMarquee";
-import Hobbies from "./components/Hobbies";
 import About from "./components/About";
 import Skills from "./components/Skills";
 import Projects from "./components/Projects";
@@ -48,7 +47,6 @@ function PortfolioApp() {
       <main id="main-content" className="pt-20">
         <Hero />
         <TechMarquee />
-        <Hobbies />
         <About />
         <Skills />
         <Projects />
