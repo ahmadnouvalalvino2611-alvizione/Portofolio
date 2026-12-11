@@ -734,16 +734,11 @@ nav.sticky > button { flex-shrink: 0; }
 }
 
 /* Developer profile layer: learning journey, current focus and next direction. */
-.about-developer-intro { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(280px, .8fr); gap: 32px; align-items: end; margin-top: clamp(4rem, 8vw, 7rem); border-top: 1px solid var(--portfolio-border); border-bottom: 1px solid var(--portfolio-border); padding: 30px 0; }
+.about-developer-intro { margin-top: clamp(4rem, 8vw, 7rem); border-top: 1px solid var(--portfolio-border); border-bottom: 1px solid var(--portfolio-border); padding: 30px 0; }
 .about-developer-kicker, .about-developer-card-heading > span { color: var(--portfolio-gold); font: 10px var(--mono); letter-spacing: .16em; }
 .about-developer-intro h3 { margin-top: 12px; color: var(--portfolio-text); font-size: clamp(2rem, 4vw, 3.8rem); font-weight: 700; letter-spacing: -.07em; line-height: .95; }
 .about-developer-intro h3 em { color: var(--portfolio-gold); font-style: normal; }
 .about-developer-intro p { max-width: 650px; margin-top: 16px; color: var(--portfolio-muted); font-size: 14px; line-height: 1.75; }
-.about-developer-metrics { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
-.about-developer-metrics div { display: flex; min-height: 104px; flex-direction: column; align-items: center; justify-content: center; border: 1px solid var(--portfolio-border); border-radius: 14px; background: var(--portfolio-panel); padding: 14px 10px; text-align: center; transition: border-color .25s ease, transform .25s ease; }
-.about-developer-metrics div:hover { border-color: var(--portfolio-gold); transform: translateY(-3px); }
-.about-developer-metrics strong { display: block; color: var(--portfolio-gold); font-size: 2.35rem; font-weight: 750; letter-spacing: -.08em; line-height: 1; }
-.about-developer-metrics span { display: block; margin-top: 9px; color: var(--portfolio-muted); font: 9px var(--mono); letter-spacing: .08em; text-transform: uppercase; }
 .about-developer-grid { display: grid; grid-template-columns: 1.15fr 1fr 1fr; gap: 16px; margin-top: 16px; }
 .about-developer-card { min-width: 0; border: 1px solid var(--portfolio-border); border-radius: 14px; background: var(--portfolio-panel); padding: 22px; }
 .about-developer-card-heading h3 { margin-top: 10px; color: var(--portfolio-text); font-size: 1.35rem; font-weight: 650; letter-spacing: -.04em; }
@@ -759,12 +754,10 @@ nav.sticky > button { flex-shrink: 0; }
 .about-direction-line { display: flex; align-items: center; gap: 9px; margin-top: 32px; color: var(--portfolio-text); font: 10px var(--mono); letter-spacing: .08em; text-transform: uppercase; }
 .about-direction-line i { display: block; width: 28px; height: 1px; background: var(--portfolio-gold); }
 @media (max-width: 900px) {
-  .about-developer-intro { grid-template-columns: 1fr; gap: 24px; }
   .about-developer-grid { grid-template-columns: 1fr 1fr; }
   .about-direction-card { grid-column: 1 / -1; }
 }
 @media (max-width: 600px) {
-  .about-developer-metrics { max-width: 360px; }
   .about-developer-grid { grid-template-columns: 1fr; }
   .about-direction-card { grid-column: auto; }
 }

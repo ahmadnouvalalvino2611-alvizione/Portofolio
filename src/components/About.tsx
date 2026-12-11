@@ -1,6 +1,6 @@
 import { CalendarDays, X } from "lucide-react";
 import { useEffect, useState } from "react";
-import { content, favoriteFilms, favoriteGames, favoriteSongs, hobbies as fallbackHobbies, profile as fallbackProfile, skills as fallbackSkills } from "../data/portfolio";
+import { content, favoriteFilms, favoriteGames, favoriteSongs, hobbies as fallbackHobbies, profile as fallbackProfile } from "../data/portfolio";
 import { loadHobbies, loadProfile, type PortfolioHobby, type PortfolioProfile } from "../lib/portfolioService";
 
 export default function About() {
@@ -61,11 +61,6 @@ export default function About() {
           <span className="about-developer-kicker">JUNIOR WEB DEVELOPER / RPL STUDENT</span>
           <h3>Belajar lewat <em>proyek nyata.</em></h3>
           <p>{profile.aboutIntroduction}</p>
-        </div>
-        <div className="about-developer-metrics" aria-label="Ringkasan perkembangan">
-          <div><strong>{profile.journey.length}</strong><span>Tahap belajar</span></div>
-          <div><strong>{profile.technicalInterests.length}</strong><span>Fokus teknis</span></div>
-          <div><strong>{fallbackSkills.length}</strong><span>Teknologi</span></div>
         </div>
       </div>
 
