@@ -90,7 +90,7 @@ export default function About() {
         <article className="about-film-modal-card" role="dialog" aria-modal="true" aria-label={`Detail ${selectedFilm.title}`} onClick={(event) => event.stopPropagation()}>
           <button type="button" className="about-film-modal-close" onClick={() => setSelectedFilm(null)} aria-label="Tutup detail film"><X size={18} /></button>
           <img src={selectedFilm.image} alt={selectedFilm.title} />
-          <div><span>GENRE</span><h3>{selectedFilm.title}</h3><p>{selectedFilm.genre}</p></div>
+          <div><span>{selectedFilm.genre}</span><h3>{selectedFilm.title}</h3><p>{selectedFilm.description}</p></div>
         </article>
       </div>}
     </section>
