@@ -54,7 +54,7 @@ export default function About() {
         <div className="about-taste-list">
           <article className="about-taste-row about-taste-hobbies">
             <div className="about-taste-index">01</div>
-            <div className="about-taste-copy"><span>AKTIVITAS</span><h4>Yang saya lakukan</h4><div className="about-hobby-gallery">{hobbies.map((hobby) => <figure key={hobby.title}><img src={hobby.image} alt={hobby.title} loading="lazy" /><figcaption>{hobby.title}</figcaption></figure>)}</div><div className="about-hobby-tags">{hobbies.map((hobby) => <span key={hobby.title}>{hobby.title}</span>)}</div></div>
+            <div className="about-taste-copy"><span>HOBI</span><h4>Aktivitas yang sering saya lakukan</h4><div className="about-hobby-gallery">{hobbies.map((hobby) => <figure key={hobby.title}><img src={hobby.image} alt={hobby.title} loading="lazy" /><figcaption>{hobby.title}</figcaption></figure>)}</div></div>
           </article>
 
           <article className="about-taste-row">
@@ -69,7 +69,7 @@ export default function About() {
 
           <article className="about-taste-row about-taste-films">
             <div className="about-taste-index">04</div>
-            <div className="about-taste-copy"><span>CERITA FAVORIT</span><h4>Film yang saya suka</h4><div className="about-film-strip">{favoriteFilms.map((film) => <figure key={film.title}><img src={film.image} alt={film.title} loading="lazy" /><figcaption>{film.title}</figcaption></figure>)}</div></div>
+            <div className="about-taste-copy"><span>CERITA FAVORIT</span><h4>Film & Serial Favorit</h4><div className="about-film-strip">{favoriteFilms.map((film) => <figure key={film.title}><img src={film.image} alt={film.title} loading="lazy" /><figcaption>{film.title}</figcaption></figure>)}</div></div>
           </article>
         </div>
       </div>
