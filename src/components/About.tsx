@@ -1,14 +1,7 @@
 import { CalendarDays } from "lucide-react";
 import { useEffect, useState } from "react";
-import { content, hobbies as fallbackHobbies, profile as fallbackProfile } from "../data/portfolio";
+import { content, favoriteFilms, favoriteGames, favoriteSongs, hobbies as fallbackHobbies, profile as fallbackProfile } from "../data/portfolio";
 import { loadHobbies, loadProfile, type PortfolioHobby, type PortfolioProfile } from "../lib/portfolioService";
-
-const hobbyDescriptions: Record<string, string> = {
-  Berlari: "Menjaga energi dan melatih konsistensi di luar.",
-  "Bermain Game": "Mencari inspirasi dari cara game membangun interaksi dan cerita.",
-  "Bermain Sepak Bola": "Belajar kerja sama, komunikasi, dan membaca situasi dengan cepat.",
-  Voli: "Aktivitas ringan yang mengajarkan ritme dan kekompakan bersama tim.",
-};
 
 export default function About() {
   const [profile, setProfile] = useState<PortfolioProfile>(fallbackProfile);
@@ -51,24 +44,33 @@ export default function About() {
         </div>
       </div>
 
-      <div className="about-hobbies">
-        <div className="mb-7 flex items-end justify-between gap-5">
-          <div>
-            <span className="font-mono text-xs tracking-[.2em] text-[#f6d45a]">DI LUAR KODE</span>
-            <h3 className="mt-3 font-serif text-4xl font-medium tracking-tight md:text-6xl">Hobi <span className="text-[#f6d45a]">saya.</span></h3>
-          </div>
+      <div className="about-taste-map">
+        <div className="about-taste-heading">
+          <span className="font-mono text-xs tracking-[.2em] text-[#f6d45a]">DI LUAR KODE</span>
+          <h3 className="mt-3 font-serif text-4xl font-medium tracking-tight md:text-6xl">Peta <span className="text-[#f6d45a]">selera saya.</span></h3>
+          <p>Hal-hal kecil yang menemani waktu luang, memberi inspirasi, dan membuat saya tetap bersemangat.</p>
         </div>
-        <div className="about-hobbies-grid">
-          {hobbies.map((hobby) => (
-            <article className="hobby-card group relative flex min-w-0 flex-col overflow-hidden" key={hobby.title}>
-              <figure className="relative aspect-[4/5] overflow-hidden bg-[#111d30]">
-                <img src={hobby.image} alt={hobby.title} className="h-full w-full object-cover grayscale transition duration-700 group-hover:scale-110 group-hover:grayscale-0" loading="lazy" />
-                <div className="absolute inset-0 bg-gradient-to-t from-[#07101d] via-transparent to-transparent opacity-90" />
-                <figcaption className="absolute inset-x-5 bottom-5"><span className="mb-3 block h-px w-10 bg-[#f6d45a] transition-all duration-300 group-hover:w-20" /><h4 className="text-lg font-bold uppercase leading-tight tracking-wide text-white">{hobby.title}</h4></figcaption>
-              </figure>
-              <p className="flex-1 p-5 text-sm leading-6">{hobby.description || hobbyDescriptions[hobby.title] || "Aktivitas yang membantu saya terus berkembang."}</p>
-            </article>
-          ))}
+
+        <div className="about-taste-list">
+          <article className="about-taste-row about-taste-hobbies">
+            <div className="about-taste-index">01</div>
+            <div className="about-taste-copy"><span>AKTIVITAS</span><h4>Yang saya lakukan</h4><div className="about-hobby-tags">{hobbies.map((hobby) => <span key={hobby.title}>{hobby.title}</span>)}</div></div>
+          </article>
+
+          <article className="about-taste-row">
+            <div className="about-taste-index">02</div>
+            <div className="about-taste-copy"><span>YANG SEDANG DIMAINKAN</span><h4>Game pilihan</h4><div className="about-game-list">{favoriteGames.map((game, index) => <div className="about-game-item" key={game.title}><b>0{index + 1}</b><img src={game.image} alt="" loading="lazy" /><strong>{game.title}</strong></div>)}</div></div>
+          </article>
+
+          <article className="about-taste-row">
+            <div className="about-taste-index">03</div>
+            <div className="about-taste-copy"><span>SOUNDTRACK HARIAN</span><h4>Lagu yang sering diputar</h4><div className="about-song-list">{favoriteSongs.map((song) => <div className="about-song-item" key={song.title}><img src={song.image} alt="" loading="lazy" /><span><strong>{song.title}</strong><small>{song.artist}</small></span></div>)}</div></div>
+          </article>
+
+          <article className="about-taste-row about-taste-films">
+            <div className="about-taste-index">04</div>
+            <div className="about-taste-copy"><span>CERITA FAVORIT</span><h4>Film yang saya suka</h4><div className="about-film-strip">{favoriteFilms.map((film) => <figure key={film.title}><img src={film.image} alt={film.title} loading="lazy" /><figcaption>{film.title}</figcaption></figure>)}</div></div>
+          </article>
         </div>
       </div>
     </section>
