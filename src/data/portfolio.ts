@@ -101,11 +101,11 @@ export const favoriteSongs = [
 ];
 
 export const favoriteFilms = [
-  { title: "Godzilla: King of the Monsters", image: "/film-godzilla.webp" },
-  { title: "Transformers: The Last Knight", image: "/film-transformers.webp" },
-  { title: "Uncharted", image: "/film-uncharted.webp" },
-  { title: "Spider-Man: No Way Home", image: "/film-spider-man.webp" },
-  { title: "Sunshine Through the Rain", image: "/film-sunshine-through-rain.webp" }
+  { title: "Godzilla: King of the Monsters", genre: "Action · Sci-Fi", description: "Pertarungan para Titan untuk menentukan penguasa dunia, dengan Godzilla menghadapi ancaman besar yang mengancam keseimbangan alam.", image: "/film-godzilla.webp" },
+  { title: "Transformers: The Last Knight", genre: "Action · Sci-Fi", description: "Autobot dan manusia kembali bekerja sama mengungkap hubungan rahasia antara sejarah Transformers dan masa lalu bumi.", image: "/film-transformers.webp" },
+  { title: "Uncharted", genre: "Action · Adventure", description: "Nathan Drake memulai perburuan harta karun legendaris sambil menghadapi teka-teki, rival berbahaya, dan petualangan di berbagai tempat.", image: "/film-uncharted.webp" },
+  { title: "Spider-Man: No Way Home", genre: "Action · Superhero", description: "Peter Parker harus menghadapi dampak terbongkarnya identitasnya dan ancaman dari dunia lain setelah sebuah mantra mengubah realitas.", image: "/film-spider-man.webp" },
+  { title: "Sunshine Through the Rain", genre: "Romance · Drama", description: "Serial drama remaja berlatar kehidupan kampus tentang pertemuan, persahabatan, dan tumbuhnya kisah cinta pertama.", image: "/film-sunshine-through-rain.webp" }
 ];
 
 const devIcon = (name: string) =>
