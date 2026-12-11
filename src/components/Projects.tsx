@@ -39,10 +39,10 @@ export default function Projects() {
 
   return (
     <section id="projects" className="scroll-text-reveal mx-auto w-full px-6 py-16 md:px-[6vw] md:py-20">
-      <div className="projects-showcase-header mb-10 text-center">
+      <div className="projects-showcase-header mb-10 text-left">
         <span className="font-mono text-xs tracking-[.2em] text-[#f6d45a]">{content.sections.projects.label}</span>
         <h2 className="mt-4 font-serif text-5xl font-medium leading-none tracking-tight md:text-7xl">Portfolio <span className="text-[#f6d45a]">Showcase</span></h2>
-        <p className="mx-auto mt-4 max-w-2xl text-[#a3a3a3]">Jelajahi proyek dan teknologi yang saya gunakan untuk terus berkembang.</p>
+        <p className="mt-4 max-w-2xl text-[#a3a3a3]">Jelajahi proyek dan teknologi yang saya gunakan untuk terus berkembang.</p>
       </div>
 
       <div className="projects-showcase-tabs mb-10" role="tablist" aria-label="Kategori showcase">
