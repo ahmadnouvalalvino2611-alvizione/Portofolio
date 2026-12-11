@@ -21,23 +21,23 @@ export const profile = {
   description:
     "Junior Web Developer dan siswa Rekayasa Perangkat Lunak yang memiliki ketertarikan dalam pengembangan aplikasi web, khususnya frontend dan backend development. Saya senang membangun aplikasi web yang responsif, fungsional, dan mudah digunakan.",
   about: [
-    "Saya Ahmad Nouval Alvino, siswa kelas XI Rekayasa Perangkat Lunak di SMK PGRI Wlingi. Saya memiliki ketertarikan dalam pengembangan aplikasi web, khususnya frontend dan backend development.",
-    "Saya telah mempelajari HTML, CSS, JavaScript, TypeScript, PHP, Laravel, React, dan database MySQL. Melalui berbagai proyek pribadi dan tugas pembelajaran, saya terus mengembangkan kemampuan dalam membangun aplikasi web yang responsif, fungsional, dan mudah digunakan."
+    "Saya Ahmad Nouval Alvino, siswa Rekayasa Perangkat Lunak di SMK PGRI Wlingi yang sedang membangun dasar sebagai Junior Web Developer. Saya tertarik memahami bagaimana sebuah website dirancang, dikembangkan, dan digunakan.",
+    "Di sekolah, saya sudah mempelajari PHP, Laravel, routing, template, dan database MySQL. Saat menjalani PKL, saya sedang memperdalam TypeScript, React.js, dan Tailwind CSS melalui latihan serta proyek yang dikerjakan secara bertahap."
   ],
-  aboutIntroduction: "Hello! I'm Ahmad Nouval Alvino, a Software Engineering student with a strong interest in web development and technology. I enjoy learning new technologies, building websites, and turning ideas into functional digital experiences.",
+  aboutIntroduction: "Saya adalah siswa RPL yang sedang belajar menjadi Junior Web Developer. Setelah mempelajari Laravel dan dasar backend di sekolah, sekarang saya menggunakan pengalaman PKL untuk belajar TypeScript, React.js, dan Tailwind CSS secara lebih nyata.",
   journey: [
-    { label: "Started Learning", title: "HTML & CSS basics", description: "Mengenal dasar-dasar struktur halaman dan styling untuk membangun tampilan web." },
-    { label: "Web Development", title: "Building websites", description: "Mulai membuat dan mengembangkan website melalui tugas sekolah serta proyek mandiri." },
-    { label: "Backend Development", title: "Laravel & databases", description: "Mempelajari Laravel, routing, template, dan pengelolaan database untuk aplikasi web." },
-    { label: "Continuous Learning", title: "Exploring new ideas", description: "Terus meningkatkan kemampuan melalui proyek dan eksplorasi teknologi baru." }
+    { label: "Dasar Web", title: "HTML, CSS & JavaScript", description: "Mempelajari struktur halaman, styling, dan logika dasar untuk membuat website interaktif." },
+    { label: "Backend", title: "PHP, Laravel & MySQL", description: "Mempelajari routing, template, autentikasi, dan pengelolaan database untuk aplikasi web." },
+    { label: "Project Practice", title: "Membangun aplikasi web", description: "Menerapkan pembelajaran melalui tugas sekolah, proyek pribadi, dan eksperimen kecil." },
+    { label: "PKL", title: "TypeScript, React.js & Tailwind", description: "Saat PKL, memperdalam frontend modern dengan TypeScript, React.js, dan Tailwind CSS." }
   ],
   technicalInterests: [
-    { title: "Frontend Development", description: "Membuat antarmuka web yang responsif, jelas, dan mudah digunakan.", status: "Currently learning" },
-    { title: "Backend Development", description: "Memahami logika aplikasi, routing, dan proses data di balik layar.", status: "Currently learning" },
-    { title: "Database Management", description: "Menyusun dan mengelola data agar aplikasi tetap terorganisir.", status: "Familiar" },
-    { title: "UI/UX Design", description: "Mengeksplorasi hierarki visual dan pengalaman pengguna yang lebih baik.", status: "Exploring" }
+    { title: "TypeScript & React.js", description: "Sedang belajar membangun komponen frontend yang terstruktur dan mudah dikembangkan saat PKL.", status: "PKL learning" },
+    { title: "Tailwind CSS", description: "Mempelajari cara menyusun UI yang responsif dan konsisten dengan utility class.", status: "PKL learning" },
+    { title: "Laravel & Backend", description: "Sudah mempelajari routing, template, proses data, dan dasar pembuatan aplikasi dengan Laravel.", status: "Learned" },
+    { title: "Database Management", description: "Menyusun dan mengelola data agar aplikasi tetap terorganisir.", status: "Familiar" }
   ],
-  vision: "My goal is to become a professional Web Developer, continuously improve my technical skills, and create meaningful digital solutions that can make a positive impact."
+  vision: "Target saya adalah terus menguatkan dasar frontend dan backend, menyelesaikan lebih banyak proyek, serta berkembang menjadi Web Developer yang mampu membuat solusi digital yang bermanfaat."
 };
 
 export const content = {
