@@ -1,24 +1,29 @@
-import { CalendarDays } from "lucide-react";
+import { CalendarDays, X } from "lucide-react";
 import { useEffect, useState } from "react";
-import { content, hobbies as fallbackHobbies, profile as fallbackProfile } from "../data/portfolio";
+import { content, favoriteFilms, favoriteGames, favoriteSongs, hobbies as fallbackHobbies, profile as fallbackProfile } from "../data/portfolio";
 import { loadHobbies, loadProfile, type PortfolioHobby, type PortfolioProfile } from "../lib/portfolioService";
-
-const hobbyDescriptions: Record<string, string> = {
-  Berlari: "Menjaga energi dan melatih konsistensi di luar.",
-  "Bermain Game": "Mencari inspirasi dari cara game membangun interaksi dan cerita.",
-  "Bermain Sepak Bola": "Belajar kerja sama, komunikasi, dan membaca situasi dengan cepat.",
-  Voli: "Aktivitas ringan yang mengajarkan ritme dan kekompakan bersama tim.",
-};
 
 export default function About() {
   const [profile, setProfile] = useState<PortfolioProfile>(fallbackProfile);
   const [hobbies, setHobbies] = useState<PortfolioHobby[]>(fallbackHobbies);
+  const [selectedFilm, setSelectedFilm] = useState<(typeof favoriteFilms)[number] | null>(null);
   const aboutSection = content.sections.about;
 
   useEffect(() => {
     void loadProfile().then(setProfile);
     void loadHobbies().then(setHobbies);
   }, []);
+
+  useEffect(() => {
+    if (!selectedFilm) return;
+    const closeOnEscape = (event: KeyboardEvent) => event.key === "Escape" && setSelectedFilm(null);
+    document.addEventListener("keydown", closeOnEscape);
+    document.body.style.overflow = "hidden";
+    return () => {
+      document.removeEventListener("keydown", closeOnEscape);
+      document.body.style.overflow = "";
+    };
+  }, [selectedFilm]);
 
   return (
     <section id="about" className="about-section scroll-text-reveal mx-auto w-full px-6 py-16 md:px-[6vw] md:py-20">
@@ -51,26 +56,73 @@ export default function About() {
         </div>
       </div>
 
-      <div className="about-hobbies">
-        <div className="mb-7 flex items-end justify-between gap-5">
-          <div>
-            <span className="font-mono text-xs tracking-[.2em] text-[#f6d45a]">DI LUAR KODE</span>
-            <h3 className="mt-3 font-serif text-4xl font-medium tracking-tight md:text-6xl">Hobi <span className="text-[#f6d45a]">saya.</span></h3>
-          </div>
-        </div>
-        <div className="about-hobbies-grid">
-          {hobbies.map((hobby) => (
-            <article className="hobby-card group relative flex min-w-0 flex-col overflow-hidden" key={hobby.title}>
-              <figure className="relative aspect-[4/5] overflow-hidden bg-[#111d30]">
-                <img src={hobby.image} alt={hobby.title} className="h-full w-full object-cover grayscale transition duration-700 group-hover:scale-110 group-hover:grayscale-0" loading="lazy" />
-                <div className="absolute inset-0 bg-gradient-to-t from-[#07101d] via-transparent to-transparent opacity-90" />
-                <figcaption className="absolute inset-x-5 bottom-5"><span className="mb-3 block h-px w-10 bg-[#f6d45a] transition-all duration-300 group-hover:w-20" /><h4 className="text-lg font-bold uppercase leading-tight tracking-wide text-white">{hobby.title}</h4></figcaption>
-              </figure>
-              <p className="flex-1 p-5 text-sm leading-6">{hobby.description || hobbyDescriptions[hobby.title] || "Aktivitas yang membantu saya terus berkembang."}</p>
-            </article>
-          ))}
+      <div className="about-developer-intro">
+        <div>
+          <span className="about-developer-kicker">JUNIOR WEB DEVELOPER / RPL STUDENT</span>
+          <h3>Belajar lewat <em>proyek nyata.</em></h3>
+          <p>{profile.aboutIntroduction}</p>
         </div>
       </div>
+
+      <div className="about-developer-grid">
+        <article className="about-developer-card about-journey-card">
+          <div className="about-developer-card-heading"><span>01 / JOURNEY</span><h3>Perjalanan belajar</h3></div>
+          <div className="about-journey-list">
+            {profile.journey.map((step, index) => <div className="about-journey-item" key={step.title}><b>0{index + 1}</b><div><strong>{step.title}</strong><span>{step.description}</span></div></div>)}
+          </div>
+        </article>
+
+        <article className="about-developer-card about-focus-card">
+          <div className="about-developer-card-heading"><span>02 / CURRENT FOCUS</span><h3>Yang sedang saya dalami</h3></div>
+          <div className="about-focus-list">
+            {profile.technicalInterests.map((interest) => <div className="about-focus-item" key={interest.title}><div><strong>{interest.title}</strong><span>{interest.description}</span></div><small>{interest.status}</small></div>)}
+          </div>
+        </article>
+
+        <article className="about-developer-card about-direction-card">
+          <div className="about-developer-card-heading"><span>03 / NEXT DIRECTION</span><h3>Arah berikutnya</h3></div>
+          <p className="about-direction-copy">{profile.vision}</p>
+          <div className="about-direction-line"><i />Terus membangun, belajar, dan berkembang.</div>
+        </article>
+      </div>
+
+      <div className="about-taste-map">
+        <div className="about-taste-heading">
+          <span className="font-mono text-xs tracking-[.2em] text-[#f6d45a]">DI LUAR KODE</span>
+          <h3 className="mt-3 font-serif text-4xl font-medium tracking-tight md:text-6xl">Peta <span className="text-[#f6d45a]">selera saya.</span></h3>
+          <p>Hal-hal kecil yang menemani waktu luang, memberi inspirasi, dan membuat saya tetap bersemangat.</p>
+        </div>
+
+        <div className="about-taste-list">
+          <article className="about-taste-row about-taste-hobbies">
+            <div className="about-taste-index">01</div>
+            <div className="about-taste-copy"><span>HOBI</span><h4>Aktivitas yang sering saya lakukan</h4><div className="about-hobby-gallery">{hobbies.map((hobby) => <figure key={hobby.title}><img src={hobby.image} alt={hobby.title} loading="lazy" /><figcaption>{hobby.title}</figcaption></figure>)}</div></div>
+          </article>
+
+          <article className="about-taste-row">
+            <div className="about-taste-index">02</div>
+            <div className="about-taste-copy"><span>YANG SEDANG DIMAINKAN</span><h4>Game pilihan</h4><div className="about-game-list">{favoriteGames.map((game, index) => <div className="about-game-item" key={game.title}><b>0{index + 1}</b><img src={game.image} alt="" loading="lazy" /><strong>{game.title}</strong></div>)}</div></div>
+          </article>
+
+          <article className="about-taste-row">
+            <div className="about-taste-index">03</div>
+            <div className="about-taste-copy"><span>SOUNDTRACK HARIAN</span><h4>Lagu yang sering diputar</h4><div className="about-song-list">{favoriteSongs.map((song) => <div className="about-song-item" key={song.title}><img src={song.image} alt="" loading="lazy" /><span><strong>{song.title}</strong><small>{song.artist}</small></span></div>)}</div></div>
+          </article>
+
+          <article className="about-taste-row about-taste-films">
+            <div className="about-taste-index">04</div>
+            <div className="about-taste-copy"><span>CERITA FAVORIT</span><h4>Film & Serial Favorit</h4><div className="about-film-strip">{favoriteFilms.map((film) => <button type="button" className="about-film-card" key={film.title} onClick={() => setSelectedFilm(film)}><img src={film.image} alt={film.title} loading="lazy" /><span>{film.title}</span></button>)}</div></div>
+          </article>
+        </div>
+      </div>
+
+      {selectedFilm && <div className="about-film-modal" role="presentation" onClick={() => setSelectedFilm(null)}>
+        <article className="about-film-modal-card" role="dialog" aria-modal="true" aria-label={`Detail ${selectedFilm.title}`} onClick={(event) => event.stopPropagation()}>
+          <button type="button" className="about-film-modal-close" onClick={() => setSelectedFilm(null)} aria-label="Tutup detail film"><X size={18} /></button>
+          <img src={selectedFilm.image} alt={selectedFilm.title} />
+          <div><span>{selectedFilm.genre}</span><h3>{selectedFilm.title}</h3><p>{selectedFilm.description}</p></div>
+        </article>
+      </div>}
     </section>
   );
 }
