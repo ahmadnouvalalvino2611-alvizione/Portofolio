@@ -593,7 +593,8 @@ footer { background: var(--portfolio-bg); border-color: var(--portfolio-border);
 #home.hero-editorial .hero-editorial__stats strong { color: var(--portfolio-gold); font-size: clamp(32px, 4vw, 48px); }
 #home.hero-editorial .hero-editorial__stats span { font-size: 11px; }
 #home.hero-editorial .hero-editorial__role:not(.hero-editorial__role--typewriter) { display: none; }
-#home.hero-editorial .hero-editorial__role--typewriter { font-family: "Outfit", sans-serif; font-weight: 600; letter-spacing: -.035em; }
+#home.hero-editorial .hero-editorial__role--typewriter { display: block; height: 2.2em; overflow: hidden; font-family: "Outfit", sans-serif; font-weight: 600; letter-spacing: -.035em; }
+@media (max-width: 650px) { #home.hero-editorial .hero-editorial__role--typewriter { height: 4.4em; } }
 .hero-editorial__typewriter-cursor { display: inline-block; width: 2px; height: 1em; margin-left: 6px; vertical-align: -.08em; background: var(--portfolio-gold); animation: typewriter-cursor-blink .8s steps(1) infinite; }
 @keyframes typewriter-cursor-blink { 50% { opacity: 0; } }
 #skills > div:first-child { animation: skills-heading-reveal .65s ease both; }
