@@ -734,16 +734,11 @@ nav.sticky > button { flex-shrink: 0; }
 }
 
 /* Developer profile layer: learning journey, current focus and next direction. */
-.about-developer-intro { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(280px, .8fr); gap: 32px; align-items: end; margin-top: clamp(4rem, 8vw, 7rem); border-top: 1px solid var(--portfolio-border); border-bottom: 1px solid var(--portfolio-border); padding: 30px 0; }
+.about-developer-intro { margin-top: clamp(4rem, 8vw, 7rem); border-top: 1px solid var(--portfolio-border); border-bottom: 1px solid var(--portfolio-border); padding: 30px 0; }
 .about-developer-kicker, .about-developer-card-heading > span { color: var(--portfolio-gold); font: 10px var(--mono); letter-spacing: .16em; }
 .about-developer-intro h3 { margin-top: 12px; color: var(--portfolio-text); font-size: clamp(2rem, 4vw, 3.8rem); font-weight: 700; letter-spacing: -.07em; line-height: .95; }
 .about-developer-intro h3 em { color: var(--portfolio-gold); font-style: normal; }
 .about-developer-intro p { max-width: 650px; margin-top: 16px; color: var(--portfolio-muted); font-size: 14px; line-height: 1.75; }
-.about-developer-metrics { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
-.about-developer-metrics div { display: flex; min-height: 104px; flex-direction: column; align-items: center; justify-content: center; border: 1px solid var(--portfolio-border); border-radius: 14px; background: var(--portfolio-panel); padding: 14px 10px; text-align: center; transition: border-color .25s ease, transform .25s ease; }
-.about-developer-metrics div:hover { border-color: var(--portfolio-gold); transform: translateY(-3px); }
-.about-developer-metrics strong { display: block; color: var(--portfolio-gold); font-size: 2.35rem; font-weight: 750; letter-spacing: -.08em; line-height: 1; }
-.about-developer-metrics span { display: block; margin-top: 9px; color: var(--portfolio-muted); font: 9px var(--mono); letter-spacing: .08em; text-transform: uppercase; }
 .about-developer-grid { display: grid; grid-template-columns: 1.15fr 1fr 1fr; gap: 16px; margin-top: 16px; }
 .about-developer-card { min-width: 0; border: 1px solid var(--portfolio-border); border-radius: 14px; background: var(--portfolio-panel); padding: 22px; }
 .about-developer-card-heading h3 { margin-top: 10px; color: var(--portfolio-text); font-size: 1.35rem; font-weight: 650; letter-spacing: -.04em; }
@@ -759,12 +754,10 @@ nav.sticky > button { flex-shrink: 0; }
 .about-direction-line { display: flex; align-items: center; gap: 9px; margin-top: 32px; color: var(--portfolio-text); font: 10px var(--mono); letter-spacing: .08em; text-transform: uppercase; }
 .about-direction-line i { display: block; width: 28px; height: 1px; background: var(--portfolio-gold); }
 @media (max-width: 900px) {
-  .about-developer-intro { grid-template-columns: 1fr; gap: 24px; }
   .about-developer-grid { grid-template-columns: 1fr 1fr; }
   .about-direction-card { grid-column: 1 / -1; }
 }
 @media (max-width: 600px) {
-  .about-developer-metrics { max-width: 360px; }
   .about-developer-grid { grid-template-columns: 1fr; }
   .about-direction-card { grid-column: auto; }
 }
@@ -773,11 +766,12 @@ nav.sticky > button { flex-shrink: 0; }
 .about-taste-map { margin-top: clamp(5rem, 10vw, 9rem); }
 .about-taste-heading { max-width: 620px; }
 .about-taste-heading p { max-width: 440px; margin-top: 18px; color: var(--portfolio-muted); font-size: 13px; line-height: 1.7; }
-.about-taste-list { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; margin-top: 42px; }
-.about-taste-row { min-width: 0; border-top: 1px solid var(--portfolio-border); padding: 18px 0 0; }
+.about-taste-list { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; margin-top: 42px; align-items: stretch; }
+.about-taste-row { display: flex; min-width: 0; min-height: 390px; flex-direction: column; border-top: 1px solid var(--portfolio-border); padding: 18px 0 0; }
 .about-taste-index { color: var(--portfolio-gold); font: 11px var(--mono); letter-spacing: .12em; }
-.about-taste-copy > span { color: var(--portfolio-muted); font: 10px var(--mono); letter-spacing: .14em; }
-.about-taste-copy h4 { margin: 8px 0 18px; color: var(--portfolio-text); font-size: clamp(1.15rem, 2.2vw, 1.6rem); font-weight: 650; letter-spacing: -.04em; }
+.about-taste-copy { display: flex; flex: 1; flex-direction: column; }
+.about-taste-copy > span { margin-top: 16px; color: var(--portfolio-muted); font: 10px var(--mono); letter-spacing: .14em; }
+.about-taste-copy h4 { min-height: 3.2em; margin: 8px 0 18px; color: var(--portfolio-text); font-size: clamp(1.15rem, 2.2vw, 1.6rem); font-weight: 650; letter-spacing: -.04em; line-height: 1.1; }
 .about-hobby-gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin-bottom: 12px; }
 .about-hobby-gallery figure { min-width: 0; }
 .about-hobby-gallery img { display: block; width: 100%; height: 74px; border-radius: 5px; object-fit: cover; filter: saturate(.78); transition: filter .25s ease, transform .25s ease; }
@@ -810,6 +804,7 @@ nav.sticky > button { flex-shrink: 0; }
 }
 @media (max-width: 480px) {
   .about-taste-list { grid-template-columns: 1fr; }
+  .about-taste-row { min-height: auto; }
   .about-film-modal-card { grid-template-columns: 110px minmax(0, 1fr); gap: 14px; }
   .about-film-modal-card > img { width: 110px; height: 160px; }
 }
@@ -1027,4 +1022,124 @@ nav.sticky > button { flex-shrink: 0; }
   background-image: radial-gradient(circle, rgba(23, 32, 51, .12) 1px, transparent 1px) !important;
   background-size: 24px 24px !important;
   backdrop-filter: none;
+}
+
+/* Light theme surfaces: keep every newer portfolio section readable and consistent. */
+[data-theme="light"] {
+  --portfolio-bg: #f4f5f2;
+  --portfolio-panel: #ffffff;
+  --portfolio-gold: #c58f00;
+  --portfolio-text: #172033;
+  --portfolio-muted: #526074;
+  --portfolio-border: #d6d9de;
+  --lime: var(--portfolio-gold);
+  --paper: var(--portfolio-bg);
+  --ink: var(--portfolio-text);
+  --muted: var(--portfolio-muted);
+  --line: var(--portfolio-border);
+  --panel: var(--portfolio-panel);
+}
+
+[data-theme="light"] body,
+[data-theme="light"] .site-shell { background: var(--portfolio-bg); color: var(--portfolio-text); }
+[data-theme="light"] #hobbies,
+[data-theme="light"] #about,
+[data-theme="light"] #skills,
+[data-theme="light"] #projects,
+[data-theme="light"] #education,
+[data-theme="light"] #contact {
+  background-image: radial-gradient(circle, rgba(23, 32, 51, .12) 1px, transparent 1px) !important;
+  background-size: 24px 24px !important;
+}
+[data-theme="light"] .about-developer-card,
+[data-theme="light"] .about-reference-card,
+[data-theme="light"] .about-reference-photo,
+[data-theme="light"] .about-reference-facts,
+[data-theme="light"] .about-reference-identity,
+[data-theme="light"] .skills-group-card,
+[data-theme="light"] #projects article,
+[data-theme="light"] #contact > div > div,
+[data-theme="light"] .contact-reference-layout {
+  background: #ffffff !important;
+  background-image: none !important;
+  border-color: var(--portfolio-border) !important;
+  color: var(--portfolio-text);
+  box-shadow: 0 14px 32px rgba(15, 23, 42, .06);
+}
+[data-theme="light"] .about-developer-card h3,
+[data-theme="light"] .about-taste-copy h4,
+[data-theme="light"] .about-journey-item strong,
+[data-theme="light"] .about-focus-item strong,
+[data-theme="light"] .about-direction-line,
+[data-theme="light"] .skills-group-card h3,
+[data-theme="light"] .skills-item h4,
+[data-theme="light"] #projects article h3,
+[data-theme="light"] #contact h3,
+[data-theme="light"] .contact-reference-link {
+  color: var(--portfolio-text) !important;
+}
+[data-theme="light"] .about-developer-intro p,
+[data-theme="light"] .about-journey-item span,
+[data-theme="light"] .about-focus-item span,
+[data-theme="light"] .about-direction-copy,
+[data-theme="light"] .about-taste-heading p,
+[data-theme="light"] .about-hobby-gallery figcaption,
+[data-theme="light"] .about-song-item small,
+[data-theme="light"] .about-film-card span,
+[data-theme="light"] .skills-group-card p,
+[data-theme="light"] .skills-item p,
+[data-theme="light"] #projects article p,
+[data-theme="light"] #contact strong,
+[data-theme="light"] .contact-reference-link small,
+[data-theme="light"] .contact-reference-link > svg {
+  color: var(--portfolio-muted) !important;
+}
+[data-theme="light"] .about-journey-item,
+[data-theme="light"] .about-focus-item,
+[data-theme="light"] .about-game-item,
+[data-theme="light"] .about-song-item,
+[data-theme="light"] .skills-item { border-color: var(--portfolio-border); }
+[data-theme="light"] .about-game-item b,
+[data-theme="light"] .about-taste-index,
+[data-theme="light"] .about-taste-copy > span,
+[data-theme="light"] .about-developer-kicker,
+[data-theme="light"] .about-developer-card-heading > span,
+[data-theme="light"] .about-focus-item small { color: var(--portfolio-gold); }
+[data-theme="light"] #projects article > div:first-child { background: #eef0f2 !important; }
+[data-theme="light"] #projects article > div:first-child span { color: var(--portfolio-gold) !important; border-color: var(--portfolio-border); }
+[data-theme="light"] #projects article > div:last-child { background: transparent !important; }
+[data-theme="light"] #projects article img { filter: none; }
+[data-theme="light"] #projects article > div:last-child span { color: var(--portfolio-text) !important; }
+[data-theme="light"] #projects article > div:last-child span[class*="text-\[#a3a3a3\]"] { color: var(--portfolio-muted) !important; }
+[data-theme="light"] .contact-reference-link { background: #f8f9fa; border-color: var(--portfolio-border); }
+[data-theme="light"] .contact-reference-link:hover { background: #fff8df; border-color: var(--portfolio-gold); }
+[data-theme="light"] .about-film-modal-card { background: #ffffff; border-color: var(--portfolio-border); }
+[data-theme="light"] .about-film-modal-close { background: #172033; color: #ffffff; }
+[data-theme="light"] #education article { color: var(--portfolio-text); }
+[data-theme="light"] #education article p { color: var(--portfolio-muted); }
+[data-theme="light"] #experience .experience-list { background: #ffffff; border-color: var(--portfolio-border); }
+[data-theme="light"] #experience .experience-card { background: transparent !important; }
+
+/* The tech-stack group heading is content, not a separate preview panel. */
+#projects .projects-skill-group > .projects-skill-group-heading {
+  background: transparent !important;
+  background-image: none !important;
+}
+
+/* Give the hobby gallery enough breathing room so its captions never touch the card edge. */
+.about-taste-row {
+  min-height: 430px;
+  padding-bottom: 28px;
+}
+
+/* Keep the taste map flat in light mode, matching the dark theme layout. */
+[data-theme="light"] #about > .about-taste-map {
+  background: transparent !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  padding: 0 !important;
+}
+
+@media (max-width: 480px) {
+  .about-taste-row { min-height: auto; padding-bottom: 0; }
 }
