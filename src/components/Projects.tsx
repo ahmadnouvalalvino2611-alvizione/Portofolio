@@ -9,6 +9,8 @@ const skillGroups = [
   { number: "03", title: "Tools", description: "Tools yang membantu proses belajar dan pengembangan.", category: "Tools" },
 ];
 
+const categoryKey = (value: string) => value.toLowerCase().replace(/[^a-z]/g, "");
+
 export default function Projects() {
   const [projects, setProjects] = useState<PortfolioProject[]>(fallbackProjects);
   const [skills, setSkills] = useState<PortfolioSkill[]>(fallbackSkills);
@@ -65,7 +67,7 @@ export default function Projects() {
                 <p>{group.description}</p>
               </div>
               <div className="projects-skill-items">
-                {skills.filter((skill) => skill.category === group.category).map((skill) => (
+                {skills.filter((skill) => categoryKey(skill.category) === categoryKey(group.category)).map((skill) => (
                   <div className="projects-skill-item" key={skill.name}>
                     <img src={skill.icon} alt={`${skill.name} logo`} loading="lazy" />
                     <span>{skill.name}</span>
