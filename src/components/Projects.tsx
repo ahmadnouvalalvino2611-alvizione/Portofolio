@@ -6,6 +6,7 @@ import { loadProjects, loadSkills, type PortfolioProject, type PortfolioSkill } 
 export default function Projects() {
   const [projects, setProjects] = useState<PortfolioProject[]>(fallbackProjects);
   const [skills, setSkills] = useState<PortfolioSkill[]>(fallbackSkills);
+  const [showcaseTab, setShowcaseTab] = useState<"projects" | "stack">("projects");
   const [filter, setFilter] = useState(content.projects.filterAll);
   const [selectedId, setSelectedId] = useState<number | null>(null);
   const filters = [content.projects.filterAll, ...new Set(projects.flatMap((project) => project.tech))];
@@ -30,13 +31,18 @@ export default function Projects() {
 
   return (
     <section id="projects" className="scroll-text-reveal mx-auto w-full px-6 py-16 md:px-[6vw] md:py-20">
-      <div className="mb-12 text-left">
+      <div className="projects-showcase-header mb-10 text-center">
         <span className="font-mono text-xs tracking-[.2em] text-[#f6d45a]">{content.sections.projects.label}</span>
-        <h2 className="mt-4 font-serif text-5xl font-medium leading-none tracking-tight md:text-7xl">Hal-hal yang<br /><span className="text-[#f6d45a]">pernah saya buat.</span></h2>
-        <p className="mt-4 max-w-2xl text-[#a3a3a3]">Proyek pembelajaran dan eksperimen yang menunjukkan proses saya dalam membangun aplikasi web.</p>
+        <h2 className="mt-4 font-serif text-5xl font-medium leading-none tracking-tight md:text-7xl">Portfolio <span className="text-[#f6d45a]">Showcase</span></h2>
+        <p className="mx-auto mt-4 max-w-2xl text-[#a3a3a3]">Jelajahi proyek dan teknologi yang saya gunakan untuk terus berkembang.</p>
       </div>
 
-      <div className="projects-skills mb-10">
+      <div className="projects-showcase-tabs mb-10" role="tablist" aria-label="Kategori showcase">
+        <button type="button" role="tab" aria-selected={showcaseTab === "projects"} className={showcaseTab === "projects" ? "is-active" : ""} onClick={() => setShowcaseTab("projects")}>Projects</button>
+        <button type="button" role="tab" aria-selected={showcaseTab === "stack"} className={showcaseTab === "stack" ? "is-active" : ""} onClick={() => setShowcaseTab("stack")}>Tech Stack</button>
+      </div>
+
+      <div className={`projects-skills mb-10 ${showcaseTab === "stack" ? "" : "hidden"}`}>
         <div className="mb-5 flex items-end justify-between gap-4">
           <div>
             <span className="font-mono text-xs tracking-[.2em] text-[#f6d45a]">KEAHLIAN YANG DIGUNAKAN</span>
@@ -54,6 +60,7 @@ export default function Projects() {
         </div>
       </div>
 
+      <div className={showcaseTab === "projects" ? "" : "hidden"}>
       <div className="mb-8 flex flex-wrap gap-2" aria-label="Filter proyek">
         {filters.map((item) => <button type="button" className={`border px-3 py-2 text-xs transition ${filter === item ? "border-[#f6d45a] bg-[#f6d45a] text-[#080808]" : "border-white/15 text-[#a5a39b] hover:border-[#f6d45a]"}`} onClick={() => setFilter(item)} key={item}>{item}</button>)}
       </div>
@@ -107,6 +114,7 @@ export default function Projects() {
           </div>
         </article>
       </div>}
+      </div>
     </section>
   );
 }
