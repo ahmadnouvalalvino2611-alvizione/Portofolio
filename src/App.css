@@ -1119,3 +1119,9 @@ nav.sticky > button { flex-shrink: 0; }
 [data-theme="light"] #education article p { color: var(--portfolio-muted); }
 [data-theme="light"] #experience .experience-list { background: #ffffff; border-color: var(--portfolio-border); }
 [data-theme="light"] #experience .experience-card { background: transparent !important; }
+
+/* The tech-stack group heading is content, not a separate preview panel. */
+#projects .projects-skill-group > .projects-skill-group-heading {
+  background: transparent !important;
+  background-image: none !important;
+}
