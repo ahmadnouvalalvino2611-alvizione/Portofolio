@@ -265,6 +265,27 @@ html.theme-transition strong,
 html.theme-transition div {
   transition: background-color .4s ease, color .4s ease, border-color .4s ease, box-shadow .4s ease, opacity .25s ease;
 }
+
+/* Use the toggle button as the origin of the theme reveal when supported. */
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation: none;
+  mix-blend-mode: normal;
+}
+
+::view-transition-new(root) {
+  z-index: 2;
+  clip-path: circle(0 at var(--theme-origin-x) var(--theme-origin-y));
+  animation: theme-reveal .6s cubic-bezier(.22, 1, .36, 1) forwards;
+}
+
+::view-transition-old(root) {
+  z-index: 1;
+}
+
+@keyframes theme-reveal {
+  to { clip-path: circle(150vmax at var(--theme-origin-x) var(--theme-origin-y)); }
+}
 .navbar .nav-cta { border-color: var(--ink); color: var(--ink); }.navbar .nav-cta:hover { background: var(--lime); border-color: var(--lime); color: var(--ink); }
 .section { width: min(1180px, 100%); padding: 120px 38px; }
 .hero { min-height: 700px; padding-top: 90px; border-bottom: 1px solid var(--line); }

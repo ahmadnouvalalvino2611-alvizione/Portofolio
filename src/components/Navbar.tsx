@@ -1,5 +1,6 @@
 
-import { useEffect, useState } from "react";
+import { useEffect, useState, type MouseEvent } from "react";
+import { flushSync } from "react-dom";
 import { Menu, Moon, Sun, X } from "lucide-react";
 import { navigation } from "../data/portfolio";
 
@@ -7,10 +8,32 @@ export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
   const [isDark, setIsDark] = useState(() => localStorage.getItem("portfolio-theme") !== "light");
 
-  const toggleTheme = () => {
-    document.documentElement.classList.add("theme-transition");
-    setIsDark((current) => !current);
-    window.setTimeout(() => document.documentElement.classList.remove("theme-transition"), 450);
+  const toggleTheme = (event: MouseEvent<HTMLButtonElement>) => {
+    const root = document.documentElement;
+    const button = event.currentTarget.getBoundingClientRect();
+    const nextIsDark = !isDark;
+    root.style.setProperty("--theme-origin-x", `${button.left + button.width / 2}px`);
+    root.style.setProperty("--theme-origin-y", `${button.top + button.height / 2}px`);
+    root.style.setProperty("--theme-transition-color", nextIsDark ? "#080808" : "#f4f5f2");
+
+    const startViewTransition = (document as Document & {
+      startViewTransition?: (update: () => void) => { ready: Promise<void>; finished: Promise<void> };
+    }).startViewTransition;
+
+    if (!startViewTransition) {
+      root.classList.add("theme-transition");
+      setIsDark(nextIsDark);
+      window.setTimeout(() => root.classList.remove("theme-transition"), 450);
+      return;
+    }
+
+    const transition = startViewTransition(() => flushSync(() => setIsDark(nextIsDark)));
+    void transition.ready.catch(() => undefined);
+    void transition.finished.finally(() => {
+      root.style.removeProperty("--theme-origin-x");
+      root.style.removeProperty("--theme-origin-y");
+      root.style.removeProperty("--theme-transition-color");
+    });
   };
 
   useEffect(() => {
