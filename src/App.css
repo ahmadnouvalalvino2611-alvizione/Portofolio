@@ -507,10 +507,8 @@ nav.sticky > button { color: var(--portfolio-gold); }
 #education article > div:first-child:not(.education-logo-wrap) { background: var(--portfolio-gold) !important; }
 .education-logo-wrap { display: grid; width: 58px; height: 58px; flex: 0 0 58px; place-items: center; background: transparent !important; }
 #education article > .education-logo-wrap { background: transparent !important; }
-.education-logo { width: 56px; height: 56px; object-fit: contain; filter: grayscale(1) brightness(1.7); transition: filter .3s ease, transform .3s ease; }
-#education article:hover .education-logo { transform: scale(1.08); filter: grayscale(0) brightness(1); }
-[data-theme="light"] .education-logo { filter: grayscale(.8) brightness(.72); }
-[data-theme="light"] #education article:hover .education-logo { filter: grayscale(0) brightness(1); }
+.education-logo { width: 56px; height: 56px; object-fit: contain; transition: transform .3s ease; }
+#education article:hover .education-logo { transform: scale(1.08); }
 #contact > div > div { box-shadow: none; }
 #contact a:hover { color: var(--portfolio-gold); }
 footer { background: var(--portfolio-bg); border-color: var(--portfolio-border); }
