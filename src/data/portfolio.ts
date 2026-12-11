@@ -57,7 +57,7 @@ export const content = {
   sections: {
     about: { label: "01 / TENTANG", title: "Tentang", highlight: "Saya", description: "Deskripsi Mengenai Perjalanan Saya dalam Jurusan Rekayasa Perangkat Lunak." },
     skills: { label: "02 / KEAHLIAN", title: "Keahlian", highlight: "Saya", description: "Teknologi yang sedang saya pelajari dan gunakan." },
-    projects: { label: "03 / PROYEK TERPILIH", title: "Hal-hal yang", highlight: "pernah saya buat.", description: "Eksperimen kecil yang terus berkembang menjadi pengalaman." },
+    projects: { label: "03 / KARYA", title: "Keahlian & proyek", highlight: "pilihan saya.", description: "Teknologi yang saya gunakan dan eksperimen yang terus berkembang menjadi pengalaman." },
     education: { label: "04 / PENDIDIKAN", title: "Riwayat Pendidikan", highlight: "Saya" },
     experience: { label: "05 / PENGALAMAN", title: "Pengalaman", highlight: "Saya" },
     contact: { label: "06 / KONTAK", title: "Hubungi Saya.", description: "Punya pertanyaan, peluang kerja sama, atau ingin berdiskusi? Silakan hubungi saya melalui email.", cta: "Kirim Email", informationTitle: "Kontak Saya", followTitle: "Sosial Media Saya", emailLabel: "Email", phoneLabel: "Telepon", locationLabel: "Lokasi" }
@@ -69,8 +69,7 @@ export const content = {
 export const navigation = [
   { label: "Beranda", href: "#home" },
   { label: "Tentang", href: "#about" },
-  { label: "Keahlian", href: "#skills" },
-  { label: "Proyek", href: "#projects" },
+  { label: "Karya", href: "#projects" },
   { label: "Pendidikan", href: "#education" },
   { label: "Pengalaman", href: "#experience" },
   { label: "Kontak", href: "#contact" }
