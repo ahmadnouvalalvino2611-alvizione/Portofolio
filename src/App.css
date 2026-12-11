@@ -289,6 +289,20 @@ html.theme-transition div {
 
 /* Keep every rendered portfolio element aligned with the reference typography. */
 #root, #root * { font-family: "Outfit", sans-serif; }
+
+.contact-reference-layout { width: min(100%, 720px); }
+.contact-reference-links { display: grid; gap: 8px; }
+.contact-reference-link { display: grid; grid-template-columns: 23px minmax(0, 1fr) 16px; align-items: center; gap: 10px; min-width: 0; border: 1px solid var(--portfolio-border); background: var(--portfolio-panel); padding: 8px 12px; color: var(--portfolio-text); transition: border-color .25s ease, background-color .25s ease, color .25s ease, transform .25s ease; }
+.contact-reference-link:hover { border-color: var(--portfolio-gold); background: color-mix(in srgb, var(--portfolio-panel) 86%, var(--portfolio-gold)); transform: translateX(3px); }
+.contact-reference-link > span:nth-child(2) { display: flex; min-width: 0; flex-direction: column; gap: 2px; overflow-wrap: anywhere; text-align: left; font-size: 14px; }
+.contact-reference-link small { color: var(--portfolio-muted); font-size: 10px; letter-spacing: .08em; text-transform: uppercase; }
+.contact-reference-link > svg { color: var(--portfolio-muted); }
+.contact-reference-icon { display: grid; width: 23px; height: 23px; place-items: center; color: var(--portfolio-gold); }
+.contact-reference-icon svg { width: 20px; height: 20px; }
+.contact-brand-github .contact-reference-icon { color: #777; }
+.contact-brand-instagram .contact-reference-icon { color: #e4405f; }
+.contact-brand-tiktok .contact-reference-icon { color: #25f4ee; }
+.contact-brand-whatsapp .contact-reference-icon { color: #25d366; }
 .navbar .nav-cta { border-color: var(--ink); color: var(--ink); }.navbar .nav-cta:hover { background: var(--lime); border-color: var(--lime); color: var(--ink); }
 .section { width: min(1180px, 100%); padding: 120px 38px; }
 .hero { min-height: 700px; padding-top: 90px; border-bottom: 1px solid var(--line); }
