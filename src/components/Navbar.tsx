@@ -20,20 +20,28 @@ export default function Navbar() {
       startViewTransition?: (update: () => void) => { ready: Promise<void>; finished: Promise<void> };
     }).startViewTransition;
 
-    if (!startViewTransition) {
-      root.classList.add("theme-transition");
-      setIsDark(nextIsDark);
-      window.setTimeout(() => root.classList.remove("theme-transition"), 320);
-      return;
-    }
-
-    const transition = startViewTransition(() => flushSync(() => setIsDark(nextIsDark)));
-    void transition.ready.catch(() => undefined);
-    void transition.finished.finally(() => {
+    const clearTransition = () => {
+      root.classList.remove("theme-transition");
       root.style.removeProperty("--theme-origin-x");
       root.style.removeProperty("--theme-origin-y");
       root.style.removeProperty("--theme-transition-color");
-    });
+    };
+
+    if (!startViewTransition) {
+      root.classList.add("theme-transition");
+      setIsDark(nextIsDark);
+      window.setTimeout(clearTransition, 320);
+      return;
+    }
+
+    try {
+      const transition = startViewTransition(() => flushSync(() => setIsDark(nextIsDark)));
+      void transition.finished.then(clearTransition, clearTransition);
+    } catch {
+      root.classList.add("theme-transition");
+      setIsDark(nextIsDark);
+      window.setTimeout(clearTransition, 320);
+    }
   };
 
   useEffect(() => {
@@ -42,7 +50,7 @@ export default function Navbar() {
   }, [isDark]);
 
   return (
-    <nav className="sticky top-0 z-20 flex min-h-20 items-center gap-4 border-b border-white/10 bg-[#0b1220]/90 px-6 backdrop-blur md:px-[8vw]" aria-label="Navigasi utama">
+    <nav className="sticky top-0 z-40 flex min-h-20 items-center gap-4 border-b border-white/10 bg-[#0b1220]/90 px-6 backdrop-blur md:px-[8vw]" aria-label="Navigasi utama">
       <a
         href="#home"
         className="mr-auto flex items-center gap-3"
@@ -80,9 +88,10 @@ export default function Navbar() {
 
       <button
         type="button"
-        className="theme-toggle order-2 grid size-9 place-items-center rounded-full border border-white/15 text-[#f6d45a] transition hover:border-[#f6d45a] hover:text-[#f6d45a] md:order-none"
+        className="theme-toggle relative z-50 order-2 grid size-9 cursor-pointer place-items-center rounded-full border border-white/15 text-[#f6d45a] transition hover:border-[#f6d45a] hover:text-[#f6d45a] md:order-none"
         onClick={toggleTheme}
         aria-label={isDark ? "Aktifkan light mode" : "Aktifkan dark mode"}
+        aria-pressed={isDark}
         title={isDark ? "Light mode" : "Dark mode"}
       >
         {isDark ? <Sun size={16} /> : <Moon size={16} />}
