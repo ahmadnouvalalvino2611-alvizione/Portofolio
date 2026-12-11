@@ -350,7 +350,7 @@ nav.sticky > button { color: #f6d45a; border-color: rgba(255,255,255,.24); }
 #projects button:hover, #projects button[class*="bg-\[\#ff6b3d\]"] { background: #f6d45a; border-color: #f6d45a; color: #090909; }
 #education > div, #skills > div, #projects > div { border-color: rgba(255,255,255,.14); }
 #education article { background: transparent; border-radius: 0; }
-#education article > div:first-child { background: #f6d45a !important; color: #090909; }
+#education article > div:first-child:not(.education-logo-wrap) { background: #f6d45a !important; color: #090909; }
 #contact > div > div { box-shadow: none; }
 #contact span[class*="border-cyan"] { color: #f6d45a; border-color: rgba(246,212,90,.35); background: rgba(246,212,90,.08); }
 footer { background: #090909; border-color: rgba(255,255,255,.14); }
@@ -504,7 +504,7 @@ nav.sticky > button { color: var(--portfolio-gold); }
 #projects article > div:first-child { background: rgba(12,12,12,.35) !important; }
 #projects article span { border-radius: 2px; }
 #projects button:hover, #projects button[class*="bg-\[\#ff6b3d\]"] { background: var(--portfolio-gold); border-color: var(--portfolio-gold); color: var(--portfolio-bg); }
-#education article > div:first-child { background: var(--portfolio-gold) !important; }
+#education article > div:first-child:not(.education-logo-wrap) { background: var(--portfolio-gold) !important; }
 .education-logo-wrap { display: grid; width: 58px; height: 58px; flex: 0 0 58px; place-items: center; background: transparent !important; }
 #education article > .education-logo-wrap { background: transparent !important; }
 .education-logo { width: 56px; height: 56px; object-fit: contain; filter: grayscale(1) brightness(1.7); transition: filter .3s ease, transform .3s ease; }
