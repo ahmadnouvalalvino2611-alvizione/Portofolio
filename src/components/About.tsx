@@ -1,6 +1,6 @@
 import { CalendarDays, X } from "lucide-react";
 import { useEffect, useState } from "react";
-import { content, favoriteFilms, favoriteGames, favoriteSongs, hobbies as fallbackHobbies, profile as fallbackProfile } from "../data/portfolio";
+import { content, favoriteFilms, favoriteGames, favoriteSongs, hobbies as fallbackHobbies, profile as fallbackProfile, skills as fallbackSkills } from "../data/portfolio";
 import { loadHobbies, loadProfile, type PortfolioHobby, type PortfolioProfile } from "../lib/portfolioService";
 
 export default function About() {
@@ -54,6 +54,41 @@ export default function About() {
             <div><h3>{profile.name}</h3><p>{profile.description}</p></div>
           </div>
         </div>
+      </div>
+
+      <div className="about-developer-intro">
+        <div>
+          <span className="about-developer-kicker">JUNIOR WEB DEVELOPER / RPL STUDENT</span>
+          <h3>Belajar lewat <em>proyek nyata.</em></h3>
+          <p>{profile.aboutIntroduction}</p>
+        </div>
+        <div className="about-developer-metrics" aria-label="Ringkasan perkembangan">
+          <div><strong>{profile.journey.length}</strong><span>Tahap belajar</span></div>
+          <div><strong>{profile.technicalInterests.length}</strong><span>Fokus teknis</span></div>
+          <div><strong>{fallbackSkills.length}</strong><span>Teknologi</span></div>
+        </div>
+      </div>
+
+      <div className="about-developer-grid">
+        <article className="about-developer-card about-journey-card">
+          <div className="about-developer-card-heading"><span>01 / JOURNEY</span><h3>Perjalanan belajar</h3></div>
+          <div className="about-journey-list">
+            {profile.journey.map((step, index) => <div className="about-journey-item" key={step.title}><b>0{index + 1}</b><div><strong>{step.title}</strong><span>{step.description}</span></div></div>)}
+          </div>
+        </article>
+
+        <article className="about-developer-card about-focus-card">
+          <div className="about-developer-card-heading"><span>02 / CURRENT FOCUS</span><h3>Yang sedang saya dalami</h3></div>
+          <div className="about-focus-list">
+            {profile.technicalInterests.map((interest) => <div className="about-focus-item" key={interest.title}><div><strong>{interest.title}</strong><span>{interest.description}</span></div><small>{interest.status}</small></div>)}
+          </div>
+        </article>
+
+        <article className="about-developer-card about-direction-card">
+          <div className="about-developer-card-heading"><span>03 / NEXT DIRECTION</span><h3>Arah berikutnya</h3></div>
+          <p className="about-direction-copy">{profile.vision}</p>
+          <div className="about-direction-line"><i />Terus membangun, belajar, dan berkembang.</div>
+        </article>
       </div>
 
       <div className="about-taste-map">

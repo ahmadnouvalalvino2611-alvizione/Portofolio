@@ -55,7 +55,7 @@ export const content = {
     learningCaption: "Building New Things"
   },
   sections: {
-    about: { label: "01 / TENTANG", title: "Tentang", highlight: "Saya", description: "Deskripsi Mengenai Perjalanan Saya dalam Jurusan Rekayasa Perangkat Lunak." },
+    about: { label: "01 / TENTANG", title: "Tentang", highlight: "Saya", description: "Perjalanan saya belajar membangun antarmuka, logika aplikasi, dan solusi web yang bermanfaat." },
     skills: { label: "02 / KEAHLIAN", title: "Keahlian", highlight: "Saya", description: "Teknologi yang sedang saya pelajari dan gunakan." },
     projects: { label: "02 / KEAHLIAN & KARYA", title: "Keahlian & proyek", highlight: "pilihan saya.", description: "Teknologi yang saya gunakan dan eksperimen yang terus berkembang menjadi pengalaman." },
     education: { label: "03 / PENDIDIKAN", title: "Riwayat Pendidikan", highlight: "Saya" },

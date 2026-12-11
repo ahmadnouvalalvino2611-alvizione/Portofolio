@@ -733,6 +733,41 @@ nav.sticky > button { flex-shrink: 0; }
   .about-reference-identity { align-items: flex-start; flex-direction: column; }
 }
 
+/* Developer profile layer: learning journey, current focus and next direction. */
+.about-developer-intro { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(280px, .8fr); gap: 32px; align-items: end; margin-top: clamp(4rem, 8vw, 7rem); border-top: 1px solid var(--portfolio-border); border-bottom: 1px solid var(--portfolio-border); padding: 30px 0; }
+.about-developer-kicker, .about-developer-card-heading > span { color: var(--portfolio-gold); font: 10px var(--mono); letter-spacing: .16em; }
+.about-developer-intro h3 { margin-top: 12px; color: var(--portfolio-text); font-size: clamp(2rem, 4vw, 3.8rem); font-weight: 700; letter-spacing: -.07em; line-height: .95; }
+.about-developer-intro h3 em { color: var(--portfolio-gold); font-style: normal; }
+.about-developer-intro p { max-width: 650px; margin-top: 16px; color: var(--portfolio-muted); font-size: 14px; line-height: 1.75; }
+.about-developer-metrics { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.about-developer-metrics div { border-left: 1px solid var(--portfolio-border); padding-left: 14px; }
+.about-developer-metrics strong { display: block; color: var(--portfolio-text); font-size: 1.8rem; letter-spacing: -.06em; }
+.about-developer-metrics span { display: block; margin-top: 3px; color: var(--portfolio-muted); font: 9px var(--mono); letter-spacing: .08em; text-transform: uppercase; }
+.about-developer-grid { display: grid; grid-template-columns: 1.15fr 1fr 1fr; gap: 16px; margin-top: 16px; }
+.about-developer-card { min-width: 0; border: 1px solid var(--portfolio-border); border-radius: 14px; background: var(--portfolio-panel); padding: 22px; }
+.about-developer-card-heading h3 { margin-top: 10px; color: var(--portfolio-text); font-size: 1.35rem; font-weight: 650; letter-spacing: -.04em; }
+.about-journey-list, .about-focus-list { margin-top: 22px; }
+.about-journey-item { display: grid; grid-template-columns: 28px minmax(0, 1fr); gap: 10px; border-top: 1px solid var(--portfolio-border); padding: 13px 0; }
+.about-journey-item b { color: var(--portfolio-gold); font: 10px var(--mono); }
+.about-journey-item strong, .about-focus-item strong { display: block; color: var(--portfolio-text); font-size: 12px; }
+.about-journey-item span, .about-focus-item span { display: block; margin-top: 4px; color: var(--portfolio-muted); font-size: 11px; line-height: 1.5; }
+.about-focus-item { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; border-top: 1px solid var(--portfolio-border); padding: 13px 0; }
+.about-focus-item small { flex: 0 0 auto; color: var(--portfolio-gold); font: 9px var(--mono); text-transform: uppercase; }
+.about-direction-card { display: flex; flex-direction: column; justify-content: space-between; }
+.about-direction-copy { margin-top: 24px; color: var(--portfolio-muted); font-size: 14px; line-height: 1.8; }
+.about-direction-line { display: flex; align-items: center; gap: 9px; margin-top: 32px; color: var(--portfolio-text); font: 10px var(--mono); letter-spacing: .08em; text-transform: uppercase; }
+.about-direction-line i { display: block; width: 28px; height: 1px; background: var(--portfolio-gold); }
+@media (max-width: 900px) {
+  .about-developer-intro { grid-template-columns: 1fr; gap: 24px; }
+  .about-developer-grid { grid-template-columns: 1fr 1fr; }
+  .about-direction-card { grid-column: 1 / -1; }
+}
+@media (max-width: 600px) {
+  .about-developer-metrics { max-width: 360px; }
+  .about-developer-grid { grid-template-columns: 1fr; }
+  .about-direction-card { grid-column: auto; }
+}
+
 /* Horizontal editorial taste map: one heading above four aligned categories. */
 .about-taste-map { margin-top: clamp(5rem, 10vw, 9rem); }
 .about-taste-heading { max-width: 620px; }
