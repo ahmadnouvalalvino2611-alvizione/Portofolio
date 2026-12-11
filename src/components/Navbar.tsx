@@ -1,11 +1,40 @@
 
-import { useEffect, useState } from "react";
+import { useEffect, useState, type MouseEvent } from "react";
+import { flushSync } from "react-dom";
 import { Menu, Moon, Sun, X } from "lucide-react";
-import { navigation, profile } from "../data/portfolio";
+import { navigation } from "../data/portfolio";
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
   const [isDark, setIsDark] = useState(() => localStorage.getItem("portfolio-theme") !== "light");
+
+  const toggleTheme = (event: MouseEvent<HTMLButtonElement>) => {
+    const root = document.documentElement;
+    const button = event.currentTarget.getBoundingClientRect();
+    const nextIsDark = !isDark;
+    root.style.setProperty("--theme-origin-x", `${button.left + button.width / 2}px`);
+    root.style.setProperty("--theme-origin-y", `${button.top + button.height / 2}px`);
+    root.style.setProperty("--theme-transition-color", nextIsDark ? "#080808" : "#f4f5f2");
+
+    const startViewTransition = (document as Document & {
+      startViewTransition?: (update: () => void) => { ready: Promise<void>; finished: Promise<void> };
+    }).startViewTransition;
+
+    if (!startViewTransition) {
+      root.classList.add("theme-transition");
+      setIsDark(nextIsDark);
+      window.setTimeout(() => root.classList.remove("theme-transition"), 320);
+      return;
+    }
+
+    const transition = startViewTransition(() => flushSync(() => setIsDark(nextIsDark)));
+    void transition.ready.catch(() => undefined);
+    void transition.finished.finally(() => {
+      root.style.removeProperty("--theme-origin-x");
+      root.style.removeProperty("--theme-origin-y");
+      root.style.removeProperty("--theme-transition-color");
+    });
+  };
 
   useEffect(() => {
     document.documentElement.dataset.theme = isDark ? "dark" : "light";
@@ -19,10 +48,7 @@ export default function Navbar() {
         className="mr-auto flex items-center gap-3"
         onClick={() => setIsOpen(false)}
       >
-        <span className="text-lg font-bold tracking-tight text-[#f8fafc]">{profile.firstName}<span className="text-[#f6d45a]">.</span></span>
-        <span className="flex flex-col leading-tight">
-          <small className="hidden text-[10px] text-[#a5a39b] sm:block">{profile.major} · {profile.school}</small>
-        </span>
+        <span className="text-lg font-bold tracking-tight text-[#f8fafc]">Web Portofolio</span>
       </a>
 
       <button
@@ -54,8 +80,8 @@ export default function Navbar() {
 
       <button
         type="button"
-        className="order-2 grid size-9 place-items-center rounded-full border border-white/15 text-[#f6d45a] transition hover:border-[#f6d45a] hover:text-[#f6d45a] md:order-none"
-        onClick={() => setIsDark((current) => !current)}
+        className="theme-toggle order-2 grid size-9 place-items-center rounded-full border border-white/15 text-[#f6d45a] transition hover:border-[#f6d45a] hover:text-[#f6d45a] md:order-none"
+        onClick={toggleTheme}
         aria-label={isDark ? "Aktifkan light mode" : "Aktifkan dark mode"}
         title={isDark ? "Light mode" : "Dark mode"}
       >
