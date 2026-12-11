@@ -290,15 +290,15 @@ html.theme-transition div {
 /* Keep every rendered portfolio element aligned with the reference typography. */
 #root, #root * { font-family: "Outfit", sans-serif; }
 
-.contact-reference-layout { width: 100%; max-width: none; border: 1px solid var(--portfolio-border); border-radius: 14px; background: var(--portfolio-panel); padding: clamp(1.25rem, 3vw, 2rem); }
-.contact-reference-links { display: grid; gap: 8px; }
-.contact-reference-link { display: grid; grid-template-columns: 23px minmax(0, 1fr) 16px; align-items: center; gap: 10px; min-width: 0; border: 1px solid var(--portfolio-border); background: var(--portfolio-panel); padding: 8px 12px; color: var(--portfolio-text); transition: border-color .25s ease, background-color .25s ease, color .25s ease, transform .25s ease; }
+.contact-reference-layout { width: 100%; max-width: none; border: 1px solid var(--portfolio-border); border-radius: 18px; background: var(--portfolio-panel); padding: clamp(1.5rem, 4vw, 3rem); }
+.contact-reference-links { display: grid; gap: 12px; padding-inline: 4px; }
+.contact-reference-link { display: grid; grid-template-columns: 32px minmax(0, 1fr) 16px; align-items: center; gap: 14px; min-width: 0; border: 1px solid var(--portfolio-border); border-radius: 10px; background: color-mix(in srgb, var(--portfolio-panel) 88%, var(--portfolio-text)); padding: 13px 16px; color: var(--portfolio-text); transition: border-color .25s ease, background-color .25s ease, color .25s ease, transform .25s ease; }
 .contact-reference-link:hover { border-color: var(--portfolio-text); background: color-mix(in srgb, var(--portfolio-panel) 88%, var(--portfolio-text)); transform: translateX(3px); }
 .contact-reference-link > span:nth-child(2) { display: flex; min-width: 0; flex-direction: column; gap: 2px; overflow-wrap: anywhere; text-align: left; font-size: 14px; }
 .contact-reference-link small { color: var(--portfolio-muted); font-size: 10px; letter-spacing: .08em; text-transform: uppercase; }
 .contact-reference-link > svg { color: var(--portfolio-muted); }
-.contact-reference-icon { display: grid; width: 23px; height: 23px; place-items: center; color: var(--portfolio-muted); }
-.contact-reference-icon svg { width: 20px; height: 20px; }
+.contact-reference-icon { display: grid; width: 32px; height: 32px; place-items: center; color: var(--portfolio-muted); }
+.contact-reference-icon svg, .contact-reference-icon img { width: 22px; height: 22px; object-fit: contain; }
 .contact-brand-github .contact-reference-icon { color: #f5f5f5; }
 .contact-brand-email .contact-reference-icon { color: #ea4335; }
 .contact-brand-location .contact-reference-icon { color: #60a5fa; }
@@ -306,6 +306,7 @@ html.theme-transition div {
 .contact-brand-instagram .contact-reference-icon { color: #e4405f; }
 .contact-brand-tiktok .contact-reference-icon { color: #25f4ee; }
 [data-theme="light"] .contact-brand-github .contact-reference-icon { color: #181717; }
+[data-theme="light"] .contact-brand-github .contact-reference-icon img { filter: invert(1); }
 [data-theme="light"] .contact-brand-location .contact-reference-icon { color: #2563eb; }
 
 .about-hobbies { margin-top: clamp(3rem, 7vw, 6rem); }
