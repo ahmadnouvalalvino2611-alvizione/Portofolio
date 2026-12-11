@@ -72,6 +72,7 @@ export const navigation = [
   { label: "Tentang", href: "#about" },
   { label: "Keahlian", href: "#skills" },
   { label: "Proyek", href: "#projects" },
+  { label: "Pendidikan", href: "#education" },
   { label: "Pengalaman", href: "#experience" },
   { label: "Kontak", href: "#contact" }
 ];
