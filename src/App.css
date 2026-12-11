@@ -1125,3 +1125,13 @@ nav.sticky > button { flex-shrink: 0; }
   background: transparent !important;
   background-image: none !important;
 }
+
+/* Give the hobby gallery enough breathing room so its captions never touch the card edge. */
+.about-taste-row {
+  min-height: 430px;
+  padding-bottom: 28px;
+}
+
+@media (max-width: 480px) {
+  .about-taste-row { min-height: auto; padding-bottom: 0; }
+}
