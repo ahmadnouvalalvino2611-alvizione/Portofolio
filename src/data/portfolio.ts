@@ -171,7 +171,20 @@ export const projects = [
     repo: "",
     demo: "",
     featured: false,
-  }
+  },
+  {
+    id: 4,
+    title: "Undangan Wedding",
+    description: "Undangan pernikahan digital bernuansa Jawa.",
+    detail: "Saya menggunakan HTML untuk menyusun isi undangan dan CSS untuk menata tampilannya.",
+    features: ["Undangan digital", "Tampilan bernuansa Jawa"],
+    image: "/UndanganWedding.webp",
+    tech: ["HTML", "CSS"],
+    status: "Demo tersedia",
+    repo: "https://github.com/ahmadnouvalalvino2611-alvizione/Undangan-Wedding",
+    demo: "https://undangan-wedding-jawa.vercel.app/",
+    featured: false,
+  },
 ];
 
 export const education = [
