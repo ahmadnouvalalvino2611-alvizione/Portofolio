@@ -178,7 +178,7 @@ export const projects = [
     description: "Undangan pernikahan digital bernuansa Jawa.",
     detail: "Saya menggunakan HTML untuk menyusun isi undangan dan CSS untuk menata tampilannya.",
     features: ["Undangan digital", "Tampilan bernuansa Jawa"],
-    image: "",
+    image: "/UndanganWedding.png",
     tech: ["HTML", "CSS"],
     status: "Demo tersedia",
     repo: "https://github.com/ahmadnouvalalvino2611-alvizione/Undangan-Wedding",
