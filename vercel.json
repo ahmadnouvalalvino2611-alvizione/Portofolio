@@ -1,6 +1,10 @@
 {
   "rewrites": [
     {
+      "source": "/:asset(UndanganWedding|arre-technology|school-sd-negeri-jugo-03|school-smk-pgri-wlingi|school-smpn-1-kesamben).png",
+      "destination": "/:asset.webp"
+    },
+    {
       "source": "/(.*)",
       "destination": "/index.html"
     }
