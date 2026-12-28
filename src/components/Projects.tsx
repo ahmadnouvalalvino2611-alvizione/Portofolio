@@ -22,7 +22,14 @@ export default function Projects() {
   const selectedProject = projects.find((project) => project.id === selectedId);
 
   useEffect(() => {
-    void loadProjects().then(setProjects);
+    void loadProjects().then((rows) => {
+      const wedding = fallbackProjects.find((project) => project.title === "Undangan Wedding");
+      const exists = wedding && rows.some((project) =>
+        project.repo === wedding.repo || project.demo === wedding.demo ||
+        project.title.trim().toLowerCase() === wedding.title.toLowerCase()
+      );
+      setProjects(wedding && !exists ? [...rows, { ...wedding, id: Math.max(0, ...rows.map((project) => project.id)) + 1 }] : rows);
+    });
     void loadSkills().then(setSkills);
   }, []);
 
