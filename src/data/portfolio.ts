@@ -109,7 +109,7 @@ export const favoriteFilms = [
 ];
 
 const devIcon = (name: string) =>
-  `https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/${name}/${name}-original.svg`;
+  `/icons/${name}.webp`;
 
 export const skills = [
   { name: "HTML", category: "Frontend", level: "Intermediate", icon: devIcon("html5") },
@@ -178,7 +178,7 @@ export const projects = [
     description: "Undangan pernikahan digital bernuansa Jawa.",
     detail: "Saya menggunakan HTML untuk menyusun isi undangan dan CSS untuk menata tampilannya.",
     features: ["Undangan digital", "Tampilan bernuansa Jawa"],
-    image: "/UndanganWedding.png",
+    image: "/UndanganWedding.webp",
     tech: ["HTML", "CSS"],
     status: "Demo tersedia",
     repo: "https://github.com/ahmadnouvalalvino2611-alvizione/Undangan-Wedding",
@@ -192,19 +192,19 @@ export const education = [
     school: "SD Negeri Jugo 03",
     major: "Kelas : 1-6",
     year: "2016-2022",
-    icon: "/school-sd-negeri-jugo-03.png",
+    icon: "/school-sd-negeri-jugo-03.webp",
   },
   {
     school: "SMP Negeri 1 Kesamben",
     major: "Kelas : 7-9",
     year: "2022-2025",
-    icon: "/school-smpn-1-kesamben.png",
+    icon: "/school-smpn-1-kesamben.webp",
   },
   {
     school: "SMK PGRI Wlingi",
     major: "Kelas XI",
     year: "2025 - Saat Ini",
     description: "Jurusan: Rekayasa Perangkat Lunak 1",
-    icon: "/school-smk-pgri-wlingi.png",
+    icon: "/school-smk-pgri-wlingi.webp",
   }
 ];
