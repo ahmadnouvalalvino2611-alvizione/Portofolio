@@ -11,6 +11,7 @@ export default function About() {
       <div className="max-w-4xl mx-auto text-center">
         <h3 className="text-3xl font-bold text-[#f8fafc] md:text-4xl">{content.aboutHeading}</h3>
         {profile.about.map((paragraph) => <p className="mt-5 max-w-3xl mx-auto text-base leading-relaxed text-[#a5a39b] md:text-lg" key={paragraph}>{paragraph}</p>)}
+        <p className="mt-5 text-[#a5a39b]">Salah satu proyek saya adalah <a className="underline" href="https://undangan-wedding-jawa.vercel.app/" target="_blank" rel="noreferrer">Undangan Wedding</a>, undangan pernikahan digital yang saya buat dengan HTML dan CSS. <a className="underline" href="https://github.com/ahmadnouvalalvino2611-alvizione/Undangan-Wedding" target="_blank" rel="noreferrer">Lihat kode di GitHub</a>.</p>
       </div>
     </section>
   );

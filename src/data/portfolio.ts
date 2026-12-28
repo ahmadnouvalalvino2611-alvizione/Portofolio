@@ -119,6 +119,19 @@ export const projects = [
     image: "/GameConstruct.png",
     tech: ["Construct 3"],
     status: "Project Latihan",
+  },
+  {
+    id: 4,
+    title: "Undangan Wedding",
+    description: "Undangan pernikahan digital bernuansa Jawa.",
+    detail: "Saya menggunakan HTML untuk menyusun isi undangan dan CSS untuk menata tampilannya.",
+    features: ["Undangan digital", "Tampilan bernuansa Jawa"],
+    image: "",
+    tech: ["HTML", "CSS"],
+    status: "Demo tersedia",
+    repo: "https://github.com/ahmadnouvalalvino2611-alvizione/Undangan-Wedding",
+    demo: "https://undangan-wedding-jawa.vercel.app/",
+    featured: false,
   }
 ];
 
