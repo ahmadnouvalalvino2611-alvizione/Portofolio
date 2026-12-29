@@ -122,10 +122,24 @@ export default function Projects() {
                   <span className="border border-white/10 bg-white/[0.04] px-2 py-1 text-xs text-[#d4d4d4]" key={tech}>{tech}</span>
                 ))}
               </div>
-              <div className="mt-6 flex flex-wrap gap-3">
-                {project.demo && <a href={project.demo} target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 bg-[#f6d45a] px-3 py-2 text-xs font-bold text-[#080808] transition hover:bg-white">Lihat demo <ExternalLink size={14} /></a>}
-                {project.repo && <a href={project.repo} target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 border border-[#f6d45a] px-3 py-2 text-xs text-[#f6d45a] transition hover:bg-[#f6d45a] hover:text-[#080808]"><GitBranch size={14} /> Kode sumber</a>}
-                <button type="button" onClick={() => setSelectedId(project.id)} className="inline-flex items-center gap-2 border border-white/15 bg-white/[0.02] px-3 py-2 text-xs text-[#a3a3a3] transition hover:border-[#f6d45a] hover:text-[#f6d45a]">Lihat detail proyek <ArrowUpRight size={14} /></button>
+              <div className="project-actions">
+                {project.demo && (
+                  <a className="project-primary" href={project.demo} target="_blank" rel="noreferrer"
+                    aria-label={`Lihat demo ${project.title}`}>
+                    Demo <ExternalLink size={16} aria-hidden />
+                  </a>
+                )}
+                <button type="button" className={project.demo ? "" : "project-primary"}
+                  aria-label={`Lihat detail proyek ${project.title}`} aria-haspopup="dialog"
+                  onClick={() => setSelectedId(project.id)}>
+                  Detail <ArrowUpRight size={16} aria-hidden />
+                </button>
+                {project.repo && (
+                  <a className="project-source" href={project.repo} target="_blank" rel="noreferrer"
+                    title="Kode sumber" aria-label={`Kode sumber ${project.title}`}>
+                    <GitBranch size={18} aria-hidden />
+                  </a>
+                )}
               </div>
             </div>
           </article>

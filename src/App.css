@@ -1157,8 +1157,58 @@ nav.sticky > button { flex-shrink: 0; }
 [data-theme] #projects article.project-card { background: var(--portfolio-bg) !important; border: 1px solid var(--portfolio-border); border-radius: 1rem; box-shadow: none; backdrop-filter: none; }
 #projects .project-card > div:last-child { padding: clamp(1.25rem, 2.4vw, 2rem); }
 #projects .project-card h3 { letter-spacing: -.035em; line-height: 1.12; }
-#projects .project-card > div:last-child > div:last-child { margin-top: auto; padding-top: 1.5rem; }
-#projects .project-card a, #projects .project-card button { border-radius: .45rem; min-height: 44px; }
+
+#projects .project-card { cursor: default; }
+#projects .project-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: auto;
+  padding-top: 24px;
+}
+#projects .project-actions > :is(a, button),
+#projects .projects-showcase-tabs button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  flex: 1 1 0;
+  min-height: 44px;
+  padding: 0 6px;
+  border: 1px solid var(--portfolio-border);
+  border-radius: 10px;
+  color: var(--portfolio-text) !important;
+  font: inherit;
+  font-size: .875rem;
+  font-weight: 600;
+  letter-spacing: normal;
+  text-transform: none;
+  cursor: pointer;
+  transition: background-color .18s, border-color .18s;
+}
+#projects .project-actions > a.project-source { flex: 0 0 44px; }
+#projects .project-actions > .project-primary,
+#projects .projects-showcase-tabs button.is-active {
+  background: #f6d45a;
+  border-color: transparent;
+  color: #16130a !important;
+}
+#projects .project-actions > :hover,
+#projects .projects-showcase-tabs button:hover { border-color: var(--portfolio-gold); }
+#projects .project-actions > .project-primary:hover { background: #ffe587; }
+#projects .project-actions > :focus-visible,
+#projects .projects-showcase-tabs button:focus-visible {
+  outline: 2px solid var(--portfolio-gold);
+  outline-offset: 3px;
+}
+#projects .projects-showcase-tabs {
+  width: min(100%, 260px);
+  gap: 4px;
+  padding: 4px;
+  border: 1px solid var(--portfolio-border);
+  border-radius: 14px;
+}
+#projects .projects-showcase-tabs button { border-color: transparent; }
+
 @media (min-width: 48rem) {
   .project-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   #projects .project-card--featured { grid-column: 1 / -1; display: grid; grid-template-columns: 1.05fr 1fr; }
