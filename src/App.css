@@ -323,7 +323,7 @@ html.theme-transition div {
 .projects-showcase-tabs { display: flex; justify-content: center; gap: 8px; }
 .projects-showcase-tabs button { border: 1px solid var(--portfolio-border); border-radius: 8px; padding: 10px 18px; color: var(--portfolio-muted); font: 11px var(--mono); letter-spacing: .08em; text-transform: uppercase; transition: border-color .25s ease, background-color .25s ease, color .25s ease; }
 .projects-showcase-tabs button:hover { border-color: var(--portfolio-gold); color: var(--portfolio-text); }
-.projects-showcase-tabs button.is-active { border-color: var(--portfolio-gold); background: var(--portfolio-gold); color: var(--portfolio-bg); }
+#projects .projects-showcase-tabs button.is-active { border-color: #f6d45a; background: #f6d45a; color: #16130a !important; }
 @media (max-width: 900px) { .projects-skill-groups { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 520px) { .projects-skill-groups { grid-template-columns: 1fr; } }
 .navbar .nav-cta { border-color: var(--ink); color: var(--ink); }.navbar .nav-cta:hover { background: var(--lime); border-color: var(--lime); color: var(--ink); }
@@ -1143,3 +1143,25 @@ nav.sticky > button { flex-shrink: 0; }
 @media (max-width: 480px) {
   .about-taste-row { min-height: auto; padding-bottom: 0; }
 }
+
+/* A quiet header, with one stable line for the developer role. */
+#home.hero-editorial .hero-editorial__role--static { display: block !important; max-width: 38ch; text-wrap: balance; }
+#home.hero-editorial .hero-editorial__description { max-width: 55ch; }
+#home.hero-editorial h1 { letter-spacing: -.055em; }
+#projects .projects-showcase-header h2 { font-size: clamp(2.35rem, 5vw, 4.75rem); letter-spacing: -.055em; line-height: 1.05; }
+#projects .projects-showcase-tabs { justify-content: flex-start; margin-bottom: 1.5rem; }
+.project-toolbar { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: .75rem; padding: .85rem 0; margin-bottom: 1.5rem; border-block: 1px solid var(--portfolio-border); font-size: .875rem; }
+.project-toolbar label { display: inline-flex; gap: .65rem; align-items: center; }
+.project-toolbar select { min-height: 44px; padding: .4rem .7rem; border: 1px solid var(--portfolio-border); border-radius: .5rem; background: var(--portfolio-bg); color: var(--portfolio-text); }
+.project-gallery { display: grid; gap: clamp(1rem, 2vw, 2rem); }
+[data-theme] #projects article.project-card { background: var(--portfolio-bg) !important; border: 1px solid var(--portfolio-border); border-radius: 1rem; box-shadow: none; backdrop-filter: none; }
+#projects .project-card > div:last-child { padding: clamp(1.25rem, 2.4vw, 2rem); }
+#projects .project-card h3 { letter-spacing: -.035em; line-height: 1.12; }
+#projects .project-card > div:last-child > div:last-child { margin-top: auto; padding-top: 1.5rem; }
+#projects .project-card a, #projects .project-card button { border-radius: .45rem; min-height: 44px; }
+@media (min-width: 48rem) {
+  .project-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  #projects .project-card--featured { grid-column: 1 / -1; display: grid; grid-template-columns: 1.05fr 1fr; }
+  #projects .project-card--featured > div:first-child { height: 100%; min-height: 18rem; }
+}
+@media (min-width: 72rem) { .project-gallery { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
