@@ -51,7 +51,7 @@ export default function About() {
             <div><span>LAHIR</span><strong><CalendarDays size={15} /> {profile.birthDate}</strong></div>
           </div>
           <div className="about-reference-identity">
-            <div><h3>{profile.name}</h3><p>{profile.description}</p></div>
+            <h3>{profile.name}</h3>
           </div>
         </div>
       </div>

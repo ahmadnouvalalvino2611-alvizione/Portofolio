@@ -23,7 +23,7 @@ export default function Contact() {
             <a href={`mailto:${profile.email}`} className="contact-reference-link contact-brand-email">
               <span className="contact-reference-icon"><Mail size={17} /></span><span><small>{content.sections.contact.emailLabel}</small>{profile.email}</span><ArrowUpRight size={16} />
             </a>
-            <a href={`https://wa.me/${profile.phone.replace(/\D/g, "")}`} target="_blank" rel="noreferrer" className="contact-reference-link contact-brand-whatsapp">
+            <a href={`https://wa.me/${profile.phone.replace(/\D/g, "").replace(/^0/, "62")}`} target="_blank" rel="noreferrer" className="contact-reference-link contact-brand-whatsapp">
               <span className="contact-reference-icon"><BrandIcon name="whatsapp" color="25D366" /></span><span><small>WhatsApp</small>{profile.phone}</span><ArrowUpRight size={16} />
             </a>
             <a href={profile.instagram} target="_blank" rel="noreferrer" className="contact-reference-link contact-brand-instagram">
