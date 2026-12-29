@@ -160,18 +160,31 @@ export const projects = [
   },
   {
     id: 3,
-    title: "Game Susun Kata",
+    title: "The Last Night",
     description:
-      "Game edukasi sederhana untuk melatih kemampuan menyusun huruf menjadi sebuah kata.",
-    detail: "Saya berperan sebagai pengatur logika permainan menggunakan Event Sheet Construct 3. Saya mengatur alur permainan, aturan penyusunan kata, respons terhadap input pemain, serta feedback agar game terasa interaktif, ringan, dan mudah dimainkan.",
-    features: ["Penyusunan huruf menjadi kata", "Kontrol keyboard", "Feedback interaktif"],
-    image: "/GameConstruct.webp",
-    tech: ["Construct 3"],
-    status: "Project Latihan",
-    repo: "",
-    demo: "",
+      "Game horor 3D tentang mencari jalan keluar, dimainkan langsung di browser.",
+    detail: "The Last Night menggunakan Three.js untuk menampilkan dunia permainan dalam 3D. Logika game ditulis dengan TypeScript dan versi web dibangun menggunakan Vite.",
+    features: ["Lingkungan 3D", "Dapat dimainkan di browser"],
+    image: "/the-last-night.webp",
+    tech: ["Three.js", "TypeScript", "Vite"],
+    status: "Demo tersedia",
+    repo: "https://github.com/DonnDwi02/The-Last-Night",
+    demo: "https://donnstarless.itch.io/the-last-night",
     featured: false,
-  }
+  },
+  {
+    id: 4,
+    title: "Undangan Wedding",
+    description: "Undangan pernikahan digital bernuansa Jawa.",
+    detail: "Saya menggunakan HTML untuk menyusun isi undangan dan CSS untuk menata tampilannya.",
+    features: ["Undangan digital", "Tampilan bernuansa Jawa"],
+    image: "/UndanganWedding.webp",
+    tech: ["HTML", "CSS"],
+    status: "Demo tersedia",
+    repo: "https://github.com/ahmadnouvalalvino2611-alvizione/Undangan-Wedding",
+    demo: "https://undangan-wedding-jawa.vercel.app/",
+    featured: false,
+  },
 ];
 
 export const education = [
